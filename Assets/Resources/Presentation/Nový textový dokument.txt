@@ -1,0 +1,1 @@
+PPTXToImages.exe  "D:\VRProjects\CopyStuff - kopie\CopyStuff\VR_Updated_FUTURE\Assets\Resources\Presentation\TestPres.pptx" "D:\VRProjects\CopyStuff - kopie\CopyStuff\VR_Updated_FUTURE\Assets\Resources\Presentation"

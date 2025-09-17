@@ -1,0 +1,17419 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+struct VirtualActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct VirtualActionInvoker2
+{
+	typedef void (*Action)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct VirtualActionInvoker3
+{
+	typedef void (*Action)(void*, T1, T2, T3, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, p3, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct VirtualFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2>
+struct VirtualFuncInvoker2
+{
+	typedef R (*Func)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3, typename T4>
+struct VirtualFuncInvoker4
+{
+	typedef R (*Func)(void*, T1, T2, T3, T4, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3, T4 p4)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, p4, invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct InterfaceActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2>
+struct InterfaceActionInvoker2
+{
+	typedef void (*Action)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InterfaceActionInvoker3
+{
+	typedef void (*Action)(void*, T1, T2, T3, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, p1, p2, p3, invokeData.method);
+	}
+};
+template <typename R>
+struct InterfaceFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct InterfaceFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2>
+struct InterfaceFuncInvoker2
+{
+	typedef R (*Func)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3, typename T4>
+struct InterfaceFuncInvoker4
+{
+	typedef R (*Func)(void*, T1, T2, T3, T4, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj, T1 p1, T2 p2, T3 p3, T4 p4)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, p4, invokeData.method);
+	}
+};
+
+struct IList_1_tDDC3FFA18EA64D141BD8A490F88DCA5704F735E2;
+struct IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C;
+struct List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4;
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+struct List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF;
+struct Task_1_t4C228DE57804012969575431CFF12D57C875552D;
+struct ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA;
+struct UInt64U5BU5DU5BU5D_t2750F026E78BF67F7933578818E40C94896B0C11;
+struct FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+struct UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299;
+struct FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B;
+struct AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380;
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129;
+struct BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B;
+struct BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24;
+struct BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898;
+struct CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A;
+struct CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F;
+struct CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE;
+struct CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822;
+struct CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710;
+struct DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3;
+struct Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2;
+struct Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6;
+struct Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0;
+struct Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875;
+struct EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF;
+struct EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725;
+struct GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70;
+struct GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF;
+struct GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974;
+struct IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F;
+struct IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68;
+struct IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985;
+struct ICipherParameters_t365B2E6F928E8F316920B3343C0F4CB5ACDED6DF;
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+struct IGcmExponentiator_t33202BBD911B38EFEEE649502D2BC5E8912BAC7E;
+struct IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C;
+struct IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6;
+struct ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD;
+struct InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4;
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+struct KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567;
+struct KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9;
+struct KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0;
+struct MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F;
+struct MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2;
+struct OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E;
+struct OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61;
+struct OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0;
+struct ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54;
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+struct SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2;
+struct SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586;
+struct String_t;
+struct StringBuilder_t;
+struct Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC;
+struct Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9;
+struct Tables64kGcmMultiplier_t57BE9907F044432F2FA04E582C34CC9D3082A389;
+struct Tables8kGcmMultiplier_tEE3E9418F4B26B96D4F708D1D23B7F4A79FB5ADC;
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412;
+struct GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58;
+struct ReadWriteTask_t0821BF49EE38596C7734E86E1A6A39D769BE2C05;
+
+IL2CPP_EXTERN_C RuntimeClass* AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IGcmExponentiator_t33202BBD911B38EFEEE649502D2BC5E8912BAC7E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IList_1_tDDC3FFA18EA64D141BD8A490F88DCA5704F735E2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Longs_t3424154B3D734DA3BCC02C8F3C1C42402AFFD649_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Platform_tF9C23619E5FFFC96AC678CFD78D055CEE9CA411F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Streams_t887A84321A9B6C945302CE33070663C833A0E1D7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringBuilder_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral01E187759622701239321907D0B46741BA9B86F5;
+IL2CPP_EXTERN_C String_t* _stringLiteral07057C293AF5E36D3E606C18B5D474CAE01DB34A;
+IL2CPP_EXTERN_C String_t* _stringLiteral0D31594167952A12D5B8E6112BB71DA4C9885660;
+IL2CPP_EXTERN_C String_t* _stringLiteral11D5CB02A6236ACF1A0A6EA12F8CAB5C0C221C7B;
+IL2CPP_EXTERN_C String_t* _stringLiteral12326CDA4F85AD3AF86804E247FCC39F70036FF2;
+IL2CPP_EXTERN_C String_t* _stringLiteral1983E7A90C7F1B994609F90B8C541C307412F740;
+IL2CPP_EXTERN_C String_t* _stringLiteral1A58DB7BFCB1182D82C8575955DE92285B1D9B49;
+IL2CPP_EXTERN_C String_t* _stringLiteral2367BCDD7B214D5EEC78058C7E0F28C2DB18486F;
+IL2CPP_EXTERN_C String_t* _stringLiteral283A7D32B5B4E6B494E6701B8AD8381563ED4FFD;
+IL2CPP_EXTERN_C String_t* _stringLiteral2B727B78FCBFAE5439361EB75523903A4C022DC2;
+IL2CPP_EXTERN_C String_t* _stringLiteral2EFA2E30F19E3F93EF3256C6E6BE9970DF3B4D3E;
+IL2CPP_EXTERN_C String_t* _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2;
+IL2CPP_EXTERN_C String_t* _stringLiteral353A6935FCF15C38C7BF3563764BB2295A273832;
+IL2CPP_EXTERN_C String_t* _stringLiteral38D09B1907F51A21FA890AD1B24D91155B49D4DB;
+IL2CPP_EXTERN_C String_t* _stringLiteral39160B1C294E5C9ED23B6F6B6E3726472D922B3C;
+IL2CPP_EXTERN_C String_t* _stringLiteral41A2189BC076CA51A8306F66C8964C4E63B2B3CE;
+IL2CPP_EXTERN_C String_t* _stringLiteral48A6BEF31FBF27712A87AAD8E28D18B07F6E7724;
+IL2CPP_EXTERN_C String_t* _stringLiteral4901277BD17A5B2F9FD51DCD98D6CE81842202C4;
+IL2CPP_EXTERN_C String_t* _stringLiteral4AEFBB61F65FCA6B5F41F05AB7DEEECF9118783C;
+IL2CPP_EXTERN_C String_t* _stringLiteral4BF2CE86BA69492C7DE55AB9B517CC2DAC4FB810;
+IL2CPP_EXTERN_C String_t* _stringLiteral4C272B1013F6BCFD2376C951EF8457C19DC5E555;
+IL2CPP_EXTERN_C String_t* _stringLiteral4EBDAE183BC30C2AD6BD85811A7DA978BDAB9809;
+IL2CPP_EXTERN_C String_t* _stringLiteral5024526D2ED5A492FD8EFB18EDFB1BE1B965E2A5;
+IL2CPP_EXTERN_C String_t* _stringLiteral508FADA7965A5CC9B9F3F205B9D7F61B002F4352;
+IL2CPP_EXTERN_C String_t* _stringLiteral52398EFA68ACC6FAF0EB6C85C594D6112C3901C6;
+IL2CPP_EXTERN_C String_t* _stringLiteral593CBFE95E3FA15438E893EF8E8CBD31F861CDE1;
+IL2CPP_EXTERN_C String_t* _stringLiteral5C8D150F73CBF493CFD509E2ECDC3D121C7E504A;
+IL2CPP_EXTERN_C String_t* _stringLiteral5D483E54698CA5E96CFC1889581756483DC37FC9;
+IL2CPP_EXTERN_C String_t* _stringLiteral633B32425CF01CC2E1E97B0E9A89A8E20F2503E4;
+IL2CPP_EXTERN_C String_t* _stringLiteral6348AE9AC0D51DA91EE3554B61F63EF74190CB52;
+IL2CPP_EXTERN_C String_t* _stringLiteral6562AD65D688857A1EF16E032C7FA3575BF459B2;
+IL2CPP_EXTERN_C String_t* _stringLiteral65D1B0E1FA928C5674E15C89FEC7B4B01353ACBF;
+IL2CPP_EXTERN_C String_t* _stringLiteral67B684FF757EC3D9F8FF6AC1E114C05BCB9D0E8E;
+IL2CPP_EXTERN_C String_t* _stringLiteral67E8E00439D4DD6F3FF9D3C20F2B3019C9F92ACE;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A97AB369F86F4B2FA00721206E1CD3F3E97A1E5;
+IL2CPP_EXTERN_C String_t* _stringLiteral6D0EE64CE32C708FC928AFC1483BB4A411EFEE2B;
+IL2CPP_EXTERN_C String_t* _stringLiteral6DE84AC4FDE23F1A60950762D258FC808D7B0F13;
+IL2CPP_EXTERN_C String_t* _stringLiteral6DEE1432A308448250498833DE01FE529347140A;
+IL2CPP_EXTERN_C String_t* _stringLiteral6E28B77701E12A1794C995C45F1EF36494F5492C;
+IL2CPP_EXTERN_C String_t* _stringLiteral7D865DD69B8706FF6897C2242747ACF3F6807F3C;
+IL2CPP_EXTERN_C String_t* _stringLiteral7DEB1C823E8104E920B6CFCBA4127F8A45374E76;
+IL2CPP_EXTERN_C String_t* _stringLiteral7F9A983F97E640754D4FF0C422EC4417D6927478;
+IL2CPP_EXTERN_C String_t* _stringLiteral7FFB3CD71BE9EF070986A4E7959BB3A9AD1551EC;
+IL2CPP_EXTERN_C String_t* _stringLiteral8020C7D6696CB083F06538A14CF53AFC87D4339B;
+IL2CPP_EXTERN_C String_t* _stringLiteral847FD1B424B121943944F7D5CC7C03917CB8458C;
+IL2CPP_EXTERN_C String_t* _stringLiteral86676EF5625B07BB6A212B0248104BFAD8CDFD5C;
+IL2CPP_EXTERN_C String_t* _stringLiteral885C1F522AFB0B733EF983628BB641707475502A;
+IL2CPP_EXTERN_C String_t* _stringLiteral891B56C4C0C887D6C4D327807291921380199FCC;
+IL2CPP_EXTERN_C String_t* _stringLiteral8A2FA226E0BD2F452D9FB468B577991FF60938CD;
+IL2CPP_EXTERN_C String_t* _stringLiteral8AB4B05B05C43DB7195FDAA43583F89BCF4CE7D7;
+IL2CPP_EXTERN_C String_t* _stringLiteral8E0BB1099A2BB7E26AB1115B17E7A4107597EBF1;
+IL2CPP_EXTERN_C String_t* _stringLiteral8FE94193A3EF39943F898714AC9062F7EBD96279;
+IL2CPP_EXTERN_C String_t* _stringLiteral9037918EF368FDB9869069C353AC1D0AA985BD83;
+IL2CPP_EXTERN_C String_t* _stringLiteral967BBFBB1AB11E498B0A3D3DC00397F92DC7C342;
+IL2CPP_EXTERN_C String_t* _stringLiteral97A9A868349D6F48CDEEB77E1B607C7ECD80E72E;
+IL2CPP_EXTERN_C String_t* _stringLiteral9B0CB25B31BBDC7E2A881AEB451AE3675FD16B42;
+IL2CPP_EXTERN_C String_t* _stringLiteralA45007D7F3EEE3049CA245286566C5CA15FF403B;
+IL2CPP_EXTERN_C String_t* _stringLiteralA60FCC00D6D4CA6783A659EEC3F2851AEA8D66AD;
+IL2CPP_EXTERN_C String_t* _stringLiteralAC34AC955E18EF99C3847935D228A335BB8CF901;
+IL2CPP_EXTERN_C String_t* _stringLiteralB2C8D3FBAAD06D3594B0F1E444B21F1F2C527617;
+IL2CPP_EXTERN_C String_t* _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED;
+IL2CPP_EXTERN_C String_t* _stringLiteralBC2647BD6DA802D3F62530E32EF626870E784F2C;
+IL2CPP_EXTERN_C String_t* _stringLiteralBC3A5F3D5BB3E7D48E89B51BFD05B4FBE1D09846;
+IL2CPP_EXTERN_C String_t* _stringLiteralBC8251D29BA8DB6132478DCBA316EB17DC929F67;
+IL2CPP_EXTERN_C String_t* _stringLiteralBF84375B917AA7A46F68E6773C61E5853C02EAF4;
+IL2CPP_EXTERN_C String_t* _stringLiteralC1247379A9C42BAF4DAD87F9ABE2F0CB38AF22A2;
+IL2CPP_EXTERN_C String_t* _stringLiteralC18D414929C4A2ACC69D7D2EF4A0C9D467BBFE2F;
+IL2CPP_EXTERN_C String_t* _stringLiteralC611A012636D51B5EBBC7ADEBD3C8631EA8DAF13;
+IL2CPP_EXTERN_C String_t* _stringLiteralC690C3E3484DF59A062AC0913B3AA0F9E608C757;
+IL2CPP_EXTERN_C String_t* _stringLiteralC6B8E7A479BE266CB377B138773E5E798867F697;
+IL2CPP_EXTERN_C String_t* _stringLiteralC8395859B32B7B887C6F2ED68A0C1A5C2784CD17;
+IL2CPP_EXTERN_C String_t* _stringLiteralDD3CC45459A96F58457572A63B4B9F9EFBD4DC7C;
+IL2CPP_EXTERN_C String_t* _stringLiteralDF91F11D46E8807FE33EB79CAE11A89BB6018A3D;
+IL2CPP_EXTERN_C String_t* _stringLiteralE462148122AC8E323B296834F43DAC7F8CDE1005;
+IL2CPP_EXTERN_C String_t* _stringLiteralE91FE173F59B063D620A934CE1A010F2B114C1F3;
+IL2CPP_EXTERN_C String_t* _stringLiteralED443665193280814467D04B48B265709B5BB7BB;
+IL2CPP_EXTERN_C String_t* _stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D;
+IL2CPP_EXTERN_C String_t* _stringLiteralF54C61EA654A453F853B81CE072DEC048FBB4991;
+IL2CPP_EXTERN_C String_t* _stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC;
+IL2CPP_EXTERN_C String_t* _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024;
+IL2CPP_EXTERN_C String_t* _stringLiteralFA1C93C4701E9DEBBB21F7804FB0D557305BF116;
+IL2CPP_EXTERN_C String_t* _stringLiteralFB6E210AA408E20226B69FDE21B264C9083AB9EA;
+IL2CPP_EXTERN_C const RuntimeMethod* CMac_BlockUpdate_mC2A9DCAEAE6AE15AB26193F2CB46985668AAC2E8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CMac_Init_mBE144423AEC7379BAD1DD9F404E2425BA5B422E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CbcBlockCipherMac_BlockUpdate_mC0303F1E8FCAF6F0C55A5AF3EC1EABA68DE52083_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CfbBlockCipherMac_BlockUpdate_mF948131474E22BB61F4E9811FDACEAAB361D238F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CtsBlockCipher_DoFinal_m5B5B5DD4B52CA8A80AEE9BD584CE6AA578906D3D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CtsBlockCipher_ProcessBytes_m866283EABFC29CB63477EF97916DAAB370326D9C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* CtsBlockCipher__ctor_m67249B1CB64245499878A054D05358F1F94F6521_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7564Mac_BlockUpdate_mA16ACE7757E5614D3C9BA10C811238B0576B508E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7564Mac_DoFinal_mB8CC4199A1B25C503BA6F8568D08841BADF65B93_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7564Mac_Init_m4D3362036FE06961058190816632379DFEF5EE7A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7624Mac_BlockUpdate_m5775035709774294575CED2126B4B93CDFD03BA2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7624Mac_DoFinal_m990704B9684ECF0DE6B7530B5DAC6214D1F2E16A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dstu7624Mac_Init_mD36C9703593F827588D472BF2F9B1902558860F5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EaxBlockCipher_DoFinal_m69FF06E8AFC6DB3E0C2FF2AE78ADCF8E7B9F03E5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EaxBlockCipher_Init_m9CA1EE872666BB2108D2AB7A4AD4D38DE89D8A1F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EaxBlockCipher_ProcessAadByte_m0C7D6251300AC7281429B9A743981B42E6938433_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EaxBlockCipher_ProcessAadBytes_m78FC1596FD23CFB55C382270DB3F03D89CA48A98_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* EcbBlockCipher__ctor_m2F57A876337B6775D6F2FDFBBD664E96A921DEDB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GOfbBlockCipher__ctor_mB687E203B82036038F04EA267A637F114530C8C2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher_DoFinal_m348CDCF40E8C538160E78E384E61ECA092BC0E9E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher_ProcessByte_mF71516108AE0B22631457B27B0A723FFE16DD8BD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher_ProcessBytes_mADF31DEC7F3F6DF9C6BE77438CBAC6F8712F3299_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmBlockCipher__ctor_m0DAD7FFD4BD3950B01BC73FE1DC1F988B9B88C10_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher_GetMac_m2CAB8769ED6C9A3937DD44A909A5473B8C9401DB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* GcmSivBlockCipher__ctor_mC046E8D9B9BD7875A7C79DE1FC411E12B7A2A9E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KCcmBlockCipher_Init_mC5DA35898A51F517AFF766A39E1CE32EA3F1C10B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KCcmBlockCipher_ProcessPacket_mC2C78352477C39B4BAD7E58452034D600DBF5628_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KCcmBlockCipher_SetNb_m3BACE89E78D8A74D14120272283FE2016C3CAE19_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* KCtrBlockCipher_Init_mB3976900D1FC600D03E097880BA5B1D1FA2CD2AF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m8070151BA99349188C9F1457EC394480BE0D4ED4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* OcbBlockCipher_DoFinal_m7B8DC5D94DE40A467B8B1FFE58EAC12634CA4EAF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SicBlockCipher_Init_mB68A0C11267E6C49B6EDEF207DEDDA78F7394D4C_RuntimeMethod_var;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4  : public RuntimeObject
+{
+	ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF  : public RuntimeObject
+{
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* ____items;
+	int32_t ____size;
+	int32_t ____version;
+	RuntimeObject* ____syncRoot;
+};
+struct AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___associatedText;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___nonce;
+	KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* ___key;
+	int32_t ___macSize;
+};
+struct BufferedCipherBase_tD63880A3A369065B15E02691FDB57F45ABF53DF9  : public RuntimeObject
+{
+};
+struct CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ZEROES;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___mac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+	int32_t ___bufOff;
+	RuntimeObject* ___m_cipherMode;
+	int32_t ___macSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___L;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Lu;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Lu2;
+};
+struct CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cbcV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cbcNextV;
+	int32_t ___blockSize;
+	RuntimeObject* ___cipher;
+	bool ___encrypting;
+};
+struct CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+	int32_t ___bufOff;
+	RuntimeObject* ___m_cipherMode;
+	RuntimeObject* ___padding;
+	int32_t ___macSize;
+};
+struct CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___mac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Buffer;
+	int32_t ___bufOff;
+	MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* ___cipher;
+	RuntimeObject* ___padding;
+	int32_t ___macSize;
+};
+struct Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2  : public RuntimeObject
+{
+	int32_t ___hashSize;
+	int32_t ___blockSize;
+	int32_t ___columns;
+	int32_t ___rounds;
+	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___state;
+	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___tempState1;
+	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___tempState2;
+	uint64_t ___inputBlocks;
+	int32_t ___bufOff;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+};
+struct Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6  : public RuntimeObject
+{
+	Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* ___engine;
+	int32_t ___macSize;
+	uint64_t ___inputLength;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___paddedKey;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___invertedKey;
+};
+struct Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0  : public RuntimeObject
+{
+	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___internalState;
+	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___workingKey;
+	UInt64U5BU5DU5BU5D_t2750F026E78BF67F7933578818E40C94896B0C11* ___roundKeys;
+	int32_t ___wordsInBlock;
+	int32_t ___wordsInKey;
+	int32_t ___roundsAmount;
+	bool ___forEncryption;
+};
+struct Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875  : public RuntimeObject
+{
+	int32_t ___macSize;
+	Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* ___engine;
+	int32_t ___blockSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___c;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cTemp;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___kDelta;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+	int32_t ___bufOff;
+};
+struct EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF  : public RuntimeObject
+{
+	SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* ___cipher;
+	bool ___forEncryption;
+	int32_t ___blockSize;
+	RuntimeObject* ___mac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___nonceMac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___associatedTextMac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___macBlock;
+	int32_t ___macSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bufBlock;
+	int32_t ___bufOff;
+	bool ___cipherInitialized;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___initialAssociatedText;
+};
+struct EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725  : public RuntimeObject
+{
+	RuntimeObject* ___m_cipher;
+};
+struct GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbOutV;
+	int32_t ___blockSize;
+	RuntimeObject* ___cipher;
+	bool ___firstStep;
+	int32_t ___N3;
+	int32_t ___N4;
+};
+struct GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF  : public RuntimeObject
+{
+	RuntimeObject* ___cipher;
+	RuntimeObject* ___multiplier;
+	RuntimeObject* ___exp;
+	bool ___forEncryption;
+	bool ___initialised;
+	int32_t ___macSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___lastKey;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___nonce;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___initialAssociatedText;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___H;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___J0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bufBlock;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___macBlock;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S_at;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S_atPre;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___counter;
+	uint32_t ___counter32;
+	uint32_t ___blocksRemaining;
+	int32_t ___bufOff;
+	uint64_t ___totalLength;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___atBlock;
+	int32_t ___atBlockPos;
+	uint64_t ___atLength;
+	uint64_t ___atLengthPre;
+};
+struct GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974  : public RuntimeObject
+{
+	RuntimeObject* ___theCipher;
+	RuntimeObject* ___theMultiplier;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theGHash;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theReverse;
+	GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* ___theAEADHasher;
+	GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* ___theDataHasher;
+	GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* ___thePlain;
+	GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* ___theEncData;
+	bool ___forEncryption;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theInitialAEAD;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theNonce;
+	int32_t ___theFlags;
+};
+struct GcmUtilities_tC559CB1EB01A1EDC34AB33A1C03C3B656B816F5F  : public RuntimeObject
+{
+};
+struct ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD  : public RuntimeObject
+{
+};
+struct KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567  : public RuntimeObject
+{
+	RuntimeObject* ___engine;
+	int32_t ___macSize;
+	bool ___forEncryption;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___initialAssociatedText;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___mac;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___macBlock;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___nonce;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___G1;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___s;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___counter;
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* ___associatedText;
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* ___data;
+	int32_t ___Nb_;
+};
+struct KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbOutV;
+	bool ___initialised;
+	int32_t ___byteCount;
+	int32_t ___blockSize;
+	RuntimeObject* ___cipher;
+};
+struct KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___m_key;
+};
+struct MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cfbV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cfbOutV;
+	int32_t ___blockSize;
+	RuntimeObject* ___cipher;
+};
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE  : public RuntimeObject
+{
+	RuntimeObject* ____identity;
+};
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_pinvoke
+{
+	Il2CppIUnknown* ____identity;
+};
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_com
+{
+	Il2CppIUnknown* ____identity;
+};
+struct OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E  : public RuntimeObject
+{
+	RuntimeObject* ___hashCipher;
+	RuntimeObject* ___mainCipher;
+	bool ___forEncryption;
+	int32_t ___macSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___initialAssociatedText;
+	RuntimeObject* ___L;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___L_Asterisk;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___L_Dollar;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___KtopInput;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Stretch;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___OffsetMAIN_0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___hashBlock;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___mainBlock;
+	int32_t ___hashBlockPos;
+	int32_t ___mainBlockPos;
+	int64_t ___hashBlockCount;
+	int64_t ___mainBlockCount;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___OffsetHASH;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Sum;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___OffsetMAIN;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___Checksum;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___macBlock;
+};
+struct OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___ofbOutV;
+	int32_t ___blockSize;
+	RuntimeObject* ___cipher;
+};
+struct OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FR;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FRE;
+	RuntimeObject* ___cipher;
+	int32_t ___blockSize;
+	int32_t ___count;
+	bool ___forEncryption;
+};
+struct ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54  : public RuntimeObject
+{
+	RuntimeObject* ___m_parameters;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___m_iv;
+};
+struct SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586  : public RuntimeObject
+{
+	RuntimeObject* ___cipher;
+	int32_t ___blockSize;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___counter;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___counterOut;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IV;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct StringBuilder_t  : public RuntimeObject
+{
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_ChunkChars;
+	StringBuilder_t* ___m_ChunkPrevious;
+	int32_t ___m_ChunkLength;
+	int32_t ___m_ChunkOffset;
+	int32_t ___m_MaxCapacity;
+};
+struct Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC  : public RuntimeObject
+{
+	RuntimeObject* ___lookupPowX2;
+};
+struct Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___H;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* ___T;
+};
+struct Tables64kGcmMultiplier_t57BE9907F044432F2FA04E582C34CC9D3082A389  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___H;
+	FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* ___T;
+};
+struct Tables8kGcmMultiplier_tEE3E9418F4B26B96D4F708D1D23B7F4A79FB5ADC  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___H;
+	FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* ___T;
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58  : public RuntimeObject
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theBuffer;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___theByte;
+	int32_t ___numActive;
+	uint64_t ___numHashed;
+	GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* ___parent;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898  : public BufferedCipherBase_tD63880A3A369065B15E02691FDB57F45ABF53DF9
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buf;
+	int32_t ___bufOff;
+	bool ___forEncryption;
+	RuntimeObject* ___m_cipherMode;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	int64_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+	ReadWriteTask_t0821BF49EE38596C7734E86E1A6A39D769BE2C05* ____activeReadWriteTask;
+	SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2* ____asyncActiveSemaphore;
+};
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	uint32_t ___m_value;
+};
+struct UInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF 
+{
+	uint64_t ___m_value;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+struct FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 
+{
+	uint64_t ___n0;
+	uint64_t ___n1;
+};
+struct BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B  : public RuntimeObject
+{
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 ___x;
+};
+struct BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24  : public RuntimeObject
+{
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 ___H;
+};
+struct CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710  : public BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898
+{
+	int32_t ___blockSize;
+};
+struct Exception_t  : public RuntimeObject
+{
+	String_t* ____className;
+	String_t* ____message;
+	RuntimeObject* ____data;
+	Exception_t* ____innerException;
+	String_t* ____helpURL;
+	RuntimeObject* ____stackTrace;
+	String_t* ____stackTraceString;
+	String_t* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	RuntimeObject* ____dynamicMethods;
+	int32_t ____HResult;
+	String_t* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className;
+	char* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_pinvoke* ____innerException;
+	char* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	char* ____stackTraceString;
+	char* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	char* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className;
+	Il2CppChar* ____message;
+	RuntimeObject* ____data;
+	Exception_t_marshaled_com* ____innerException;
+	Il2CppChar* ____helpURL;
+	Il2CppIUnknown* ____stackTrace;
+	Il2CppChar* ____stackTraceString;
+	Il2CppChar* ____remoteStackTraceString;
+	int32_t ____remoteStackIndex;
+	Il2CppIUnknown* ____dynamicMethods;
+	int32_t ____HResult;
+	Il2CppChar* ____source;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces;
+	Il2CppSafeArray* ___native_trace_ips;
+	int32_t ___caught_in_unmanaged;
+};
+struct MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____buffer;
+	int32_t ____origin;
+	int32_t ____position;
+	int32_t ____length;
+	int32_t ____capacity;
+	bool ____expandable;
+	bool ____writable;
+	bool ____exposable;
+	bool ____isOpen;
+	Task_1_t4C228DE57804012969575431CFF12D57C875552D* ____lastReadTask;
+};
+struct State_t86DBC8B4509A8FB2A1EEFE7FA8C320A1569E9F9E 
+{
+	int32_t ___value__;
+};
+struct Tag_t396D1E27FB8159533FBF28B64F5B47E63141701A 
+{
+	uint8_t ___value__;
+};
+struct CryptoException_t5642D4C977A522D4030A72AF72BFB5EC3C55082C  : public Exception_t
+{
+};
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+struct GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412  : public MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2
+{
+};
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	String_t* ____paramName;
+};
+struct DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3  : public CryptoException_t5642D4C977A522D4030A72AF72BFB5EC3C55082C
+{
+};
+struct InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4  : public CryptoException_t5642D4C977A522D4030A72AF72BFB5EC3C55082C
+{
+};
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+};
+struct List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4_StaticFields
+{
+	ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* ___s_emptyArray;
+};
+struct List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF_StaticFields
+{
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* ___s_emptyArray;
+};
+struct BufferedCipherBase_tD63880A3A369065B15E02691FDB57F45ABF53DF9_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___EmptyBuffer;
+};
+struct Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S1;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S2;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S3;
+};
+struct Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0_StaticFields
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S1;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S2;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___S3;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___T0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___T1;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___T2;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___T3;
+};
+struct GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields
+{
+	int32_t ___BUFLEN;
+	int32_t ___HALFBUFLEN;
+	int32_t ___NONCELEN;
+	int32_t ___MAX_DATALEN;
+	uint8_t ___MASK;
+	uint8_t ___ADD;
+	int32_t ___INIT;
+	int32_t ___AEAD_COMPLETE;
+};
+struct KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields
+{
+	int32_t ___BYTES_IN_INT;
+	int32_t ___BITS_IN_BYTE;
+	int32_t ___MAX_MAC_BIT_LENGTH;
+	int32_t ___MIN_MAC_BIT_LENGTH;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_StaticFields
+{
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___Null;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B  : public RuntimeArray
+{
+	ALIGN_FIELD (8) FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 m_Items[1];
+
+	inline FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 value)
+	{
+		m_Items[index] = value;
+	}
+};
+struct FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555  : public RuntimeArray
+{
+	ALIGN_FIELD (8) FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* m_Items[1];
+
+	inline FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC_gshared (List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF* __this, int32_t ___0_capacity, const RuntimeMethod* method) ;
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EcbBlockCipher_GetBlockCipherMode_mFC75593BB5C0BB73B75F838B003B7FABF628E57F (RuntimeObject* ___0_blockCipher, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CtsBlockCipher__ctor_m67249B1CB64245499878A054D05358F1F94F6521 (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, RuntimeObject* ___0_cipherMode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BufferedBlockCipher__ctor_mFF8B87E2E0429FF7F2C9F6C35CF5C9D0A25AB550 (BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41 (RuntimeArray* ___0_sourceArray, int32_t ___1_sourceIndex, RuntimeArray* ___2_destinationArray, int32_t ___3_destinationIndex, int32_t ___4_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buf, int32_t ___1_off, int32_t ___2_len, String_t* ___3_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DataLengthException__ctor_mC41D5E4EE1387D5FBC20928BCEDC48A063C7761E (DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac__ctor_mF6812875FACF127FC08DE3CBE4DFCDD97202D742 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SicBlockCipher__ctor_mD624F760F88962677F6DCB47A926AAFC0443F51B (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* SicBlockCipher_get_UnderlyingCipher_mC6090F88B181F8B46A3FC9911727816B0B9F6E38_inline (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA (ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline (ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParametersWithIV__ctor_mC8D6F870B363967B3649ADF02AE07E927FAE7DCF (ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* __this, RuntimeObject* ___0_parameters, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_iv, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_Reset_mC3B502E8F475E0FF24E71BADDEFDA5B860FEDEA1 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, bool ___0_clearMac, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___0_array, int32_t ___1_index, int32_t ___2_length, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_InitCipher_m474FA1A5BEE6D65685E591DCF66B3BF2766C4327 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_Process_mB6BE7F87BF1F0F666C7352E29E55085A3D3897DB (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, uint8_t ___0_b, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_outBytes, int32_t ___2_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_CalculateMac_m439744EFA2FFD7805407DE211EC20C4901469B78 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5 (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* __this, String_t* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EaxBlockCipher_VerifyMac_mF2AAA51A53A00B05E596E136EAAAC887D36F728F (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_mac, int32_t ___1_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR bool Arrays_FixedTimeEquals_m4DE1BED3FE5DD986E6BCE11E17813CF9F696BBA2 (int32_t ___0_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_a, int32_t ___2_aOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_b, int32_t ___4_bOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EcbBlockCipher__ctor_m2F57A876337B6775D6F2FDFBBD664E96A921DEDB (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* __this, String_t* ___0_paramName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicGcmMultiplier_get_IsHardwareAccelerated_mD4BFE17CC1CCEC33AE2EB62DE0CD5919C61299F8 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmMultiplier__ctor_m9E14FEF81151AEC1B189F4E7D9F28DD1ED129B37 (BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables4kGcmMultiplier__ctor_m10E4DC99771C478352A68077E6D1A929C85C1E3F (Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher__ctor_m0DAD7FFD4BD3950B01BC73FE1DC1F988B9B88C10 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, RuntimeObject* ___0_c, RuntimeObject* ___1_m, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GcmBlockCipher_CreateGcmMultiplier_mDFF169F9DB940395EDC3519699E4B5675458E3A9 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_a, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KeyParameter_FixedTimeEquals_m738C93B026A1DA266CA32F20FF6C76DDC2004E59 (KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* KeyParameter_GetKey_m4CF60D78522E0F608DD02E0C8DADE59E5303FA23 (KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASH_m028186DBEE7F414E79A35D3BC35E8189FBFF836E (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_len, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63 (uint64_t ___0_n, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_bs, int32_t ___2_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Pack_BE_To_UInt32_m7BB954A45138AE7773B725CA6F225ED43105C172 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bs, int32_t ___1_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_ProcessAadBytes_mC342C6C31F1F937F588362A8537797136C34AF90 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBytes, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Array_Clone_m66C9D0727C9BAA0995E4142F29B45BC03582E042 (RuntimeArray* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHBlock_m5454BC6A108978F123F4E337E3267F570D9C04E4 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_off, int32_t ___3_len, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_EncryptBlock_mA498AF71CD70C6D2BF39B873C9FD4CF2713E7FE0 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buf, int32_t ___1_off, int32_t ___2_len, String_t* ___3_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_EncryptBlocks2_mAA72B95834097C8A52B54461374FE2FA240A8B62 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_DecryptBlocks2_mD3A809DB0F6392943F7CB62B3AFA16061B8637E6 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_ProcessPartial_m80A97DC72BD24EF483D57C2C181F7BA93C72BF52 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buf, int32_t ___1_off, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmExponentiator__ctor_m0F59EEF1F4E6D82DF2936441BB8C0656A426F633 (BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Multiply_mE077DD04BF23DA843379FD1246A71E2CE0AF9C9B (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR bool Arrays_FixedTimeEquals_mF8AB839AD67FB321705BB75A4ED5D92868CDD155 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_a, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_Reset_m99762D833AFD5DA8461B4F11FF1855DB44B1C7C4 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, bool ___0_clearMac, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buf, uint8_t ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Pack_UInt32_To_BE_m8DE23D6C7E8FB1AD9AA17CF868A8A2ECE246669F (uint32_t ___0_n, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_bs, int32_t ___2_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m3E63BB921F57899504E8DD584CACAE89907B840B (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, int32_t ___1_xOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_y, int32_t ___3_yOff, int32_t ___4_len, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52 (int32_t ___0_val1, int32_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m40F7E1794FCC81D9B1A032B1E0E6F4359BBE74F8 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, int32_t ___2_yOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m1AAE0E35AB2EEFC54852F46A9C88171243799183 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, int32_t ___2_yOff, int32_t ___3_yLen, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* AesUtilities_CreateEngine_mF61AABA724D754603FF18E6F6A1F01362D8594FA (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__ctor_m586B4A4482FF24D997780C6D8BD5B4079B24D368 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, RuntimeObject* ___0_pCipher, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__ctor_mC046E8D9B9BD7875A7C79DE1FC411E12B7A2A9E4 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, RuntimeObject* ___0_pCipher, RuntimeObject* ___1_pMultiplier, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher__ctor_m787F60A2D2AD2422F90BCFB087C717007098C415 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* ___0_parent, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KeyParameter_get_KeyLength_m1413437DE93A7031A5D7CBCB1353A14AE70836FD (KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_DeriveKeys_mCA4D6E9B00BA3DF06E7374E49A0F7834F5441798 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* ___0_pKey, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D_inline (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_completeHash_mA5052320B3280533E5331F856CFDB65AAA7C5DC0 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_UpdateHash_m65D0499919FA812B01A4695001F54A93851C4877 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, uint8_t ___0_pByte, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pBuffer, int32_t ___1_pOffset, int32_t ___2_pLen, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmSivBlockCipher_CalculateTag_m96BCF6596E300D0111E3C527E2D2217E5715E864 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_EncryptPlain_m5AF1E2A9851BB595CD3D51A9A23A23E45900DB58 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pCounter, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pTarget, int32_t ___2_pOffset, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78 (int64_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Streams_WriteBufTo_m05C6B474E3A104090921FA256E7104A5BBF49047 (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* ___0_buf, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, int32_t ___2_offset, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_m1BE9BD198B904AA1D94F4B10DA88077DFD44B7A5 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_Reset_mE2F85F570C452BACD70D1B32576A47326F8245CB (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivCache__ctor_m5485224467B7477F8A534F2CFCD5D23707FA939D (GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Math_Min_mD731E8A02F13C67C1EAC7C1E7F81909FE466F079 (int64_t ___0_val1, int64_t ___1_val2, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_xorBlock_m411ECE58A103BF567FA65BA9B59834611560FE3E (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pLeft, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pRight, int32_t ___2_pOffset, int32_t ___3_pLength, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_incrementCounter_m81E110833C2FF5B759B511BBB00960715E0A252C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pCounter, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Arrays_CopyOfRange_m4793A142C8368F7476B1FACDC7CFB29518F4C65B (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_data, int32_t ___1_from, int32_t ___2_to, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmSivBlockCipher_completePolyVal_m22BED879B26775DE1A916CE6BBFC4D48B1275183 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_gHashLengths_mE64175565A5E18E56A8A829A02E22CC66D3B99DB (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pInput, int32_t ___1_pOffset, int32_t ___2_pLength, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_pOutput, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pNext, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_xorBlock_mB8DDECF178B152606A2E1B6804FBE92E5FEC4D09 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pLeft, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pRight, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KeyParameter__ctor_m6F40CE65781E440BF20F17867ECA04BF6A8A660F (KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_key, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_mulX_mF043C64A02378484380214EF4848B0C4F9A42F9D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GOfbBlockCipher_Reset_m3FE92F9385DD155AEBDBCFDB8CBABF7381477D69 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint32_t Pack_LE_To_UInt32_mD29A82809004F7E328D35274BD077D7BC250209C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bs, int32_t ___1_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Pack_UInt32_To_LE_m5257D54DB27EC5D905B28543D77303149C0BFD45 (uint32_t ___0_n, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_bs, int32_t ___2_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher__ctor_mA15C089C856B47BA07D907243E2D06782C71176D (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, RuntimeObject* ___0_engine, int32_t ___1_Nb, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_SetNb_m3BACE89E78D8A74D14120272283FE2016C3CAE19 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_Nb, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_intToBytes_m2E59B64D51D5BC0F079E547BDA1D73DC6A2900F8 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_num, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_outBytes, int32_t ___2_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t KCcmBlockCipher_getFlag_m8783B5E89622C118BF4C503F7E78773199BE5E7B (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, bool ___0_authTextPresents, int32_t ___1_macSize, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_assocText, int32_t ___1_assocOff, int32_t ___2_assocLen, int32_t ___3_dataLen, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Check_DataLength_m90CCC2AB9714A8B37824E07BCF040902A06A0ECF (bool ___0_condition, String_t* ___1_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_CalculateMac_mED1572685A1339F9F303B8106285F075BEED53A3 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_authText, int32_t ___1_authOff, int32_t ___2_len, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessBlock_m21638CE80407F66AA48AE9C890182FF541C571B2 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_ProcessPacket_mC2C78352477C39B4BAD7E58452034D600DBF5628 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D (StringBuilder_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Convert_ToString_mC3349029FE37EB00B5BFCB1F87022458A3834E35 (int32_t ___0_value, int32_t ___1_toBase, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60 (StringBuilder_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StringBuilder_t* StringBuilder_Insert_mEA426100381DD65FB6A891BA28B5F1208BEDDD29 (StringBuilder_t* __this, int32_t ___0_index, String_t* ___1_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Convert_ToInt32_mD1B3AFBDA26E52D0382434804364FEF8BA241FB4 (String_t* ___0_value, int32_t ___1_fromBase, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_Reset_m3BC1F5FBC7FF70876593563C9DC6AAC093AB374B (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t KCtrBlockCipher_CalculateByte_m745BF1E53CB94B270191912CC17A14371304A9D5 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, uint8_t ___0_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_incrementCounterAt_mF283BE9E333497EB3FDABADE17A816AA162E115C (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, int32_t ___0_pos, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_checkCounter_m89D4C2BADD96EA3F77121B61A65067154BA39591 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCtrBlockCipher_GetBlockSize_m1CC335F0D869B93FCB877B45D6CCCFFBE2869568 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_ProcessBytes_mA7948DD58574EF87BD03255BFC8D0914193D5EC3 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___0_message, String_t* ___1_paramName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D (String_t* __this, String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* OcbBlockCipher_OCB_double_m589BF875B0C2917E521657E2687A8AB9690B7623 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, const RuntimeMethod* method) ;
+inline void List_1__ctor_m8070151BA99349188C9F1457EC394480BE0D4ED4 (List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_OCB_extend_mE86D83AAFC1AF55C5F50017882A70AEC050307F9 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, int32_t ___1_pos, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_val, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_OCB_ntz_m22C4102ACE5A82F1947BABA5F8D9E38EA34350E0 (int64_t ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_ShiftLeft_m9F2587FC71132CB26DC0096CC7029DB569C8B31D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Longs_NumberOfTrailingZeros_m9F8F9542D96304C3F092E16072F44179908D4DE2 (int64_t ___0_i, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Bytes_XorTo_m75C9F2308108D4F67F5F59C3C4BA1AEE7C3AECE1 (int32_t ___0_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OfbBlockCipher_Reset_mAE17B1052D6BABC892B0D50E276B00B67755B43B (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_DecryptBlock_m5F53EA74648C8F351F93CA91D08166EA9B2EF5B2 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_EncryptBlock_m949E12FB6824C9EE414C644C502FCDA7B8F251FF (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenPgpCfbBlockCipher_Reset_m22887A450BE3B78480A4641F9ED0B4C38BBFCC46 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, uint8_t ___0_data, int32_t ___1_blockOff, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_One_mB2CFEC1E95605D1597201F31260AE00813D3DA44 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Square_m1BD651AC0006038BD0D9464651EF771F5257FCE1 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_z, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline (uint64_t ___0_x0, uint64_t ___1_x1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t Pack_BE_To_UInt64_mBAD65F4F2F56020123C739E646EC1732A5AA1847 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bs, int32_t ___1_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B (uint64_t ___0_i, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5 (uint64_t ___0_x, uint64_t ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t Interleave_Expand64To128Rev_m7776F2A3386A68204D19E71807D0B1B08813929B (uint64_t ___0_x, uint64_t* ___1_low, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ValueType_Equals_mCA5344597A8055EC544855AD60A983B10E0EE67D (RuntimeObject* __this, RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+inline void List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC (List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF* __this, int32_t ___0_capacity, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF*, int32_t, const RuntimeMethod*))List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC_gshared)(__this, ___0_capacity, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables1kGcmExponentiator_EnsureAvailable_mDE0DB66A2F1360AA357247F6AF2EE1066B0ED3BA (Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC* __this, int32_t ___0_bit, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP7_m87E5FB300AF6416CBC407B46C1270CC3B252EE58 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_DivideP_m01C0D2A508919060196229B2F93CBA07D85C034E (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_mEE86E2980AB38B9569C01D1CDA465AF01947F501 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP8_m6C201D2665C4D3ACB6B155FC0EAF39705EBC10C6 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_cipher, int32_t ___1_macSizeInBits, RuntimeObject* ___2_padding, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipher__ctor_m4C0C6E1798114618887B4C5ABE88630E2A625FFA (CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac_Reset_m6243C036CAAD73A93B31CCB1BBC5421C98704C99 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_Reset_m8D3451FD5C34942BFEFAF7D47E258AB19B4A70CC (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_CopyTo_mFD42E3443AB3B850ED6F19359698E242A08E1BAB (RuntimeArray* __this, RuntimeArray* ___0_array, int32_t ___1_index, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_cipher, int32_t ___1_cfbBitSize, int32_t ___2_macSizeInBits, RuntimeObject* ___3_padding, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher__ctor_m70CB88AFF849E4DF0EAD45482482E951FC2D5E7F (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, RuntimeObject* ___0_cipher, int32_t ___1_bitBlockSize, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA_inline (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MacCfbBlockCipher_get_AlgorithmName_mAE1299F2B356AF8385F6D88822D778303748169A (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac_Reset_m707234251747FC4B74D6A1F6BB0112A51A832E89 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_Init_mDDA0D7051342C3C68FD7BF24C13D00CC1AF1A755 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_GetMacBlock_m07998682DE84806739711966EC2CAF48A6DA7E81 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_mac, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, RuntimeObject* ___0_cipher, int32_t ___1_macSizeInBits, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CMac_ShiftLeft_mED6525B73057A7FCF97C6918E546B55F3FC1C7F9 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* CMac_DoubleLu_m3A7ADB04B2D7F3282236BA4CD97E009708586A62 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac_Reset_m3C61FAE90CD595E6B97980D03EE12B8F53F19D75 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ISO7816d4Padding__ctor_m77D98509D7925D9892119CF1B99B0D32EDBACA08 (ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ISO7816d4Padding_AddPadding_mDE5DCB69188D7744131CA659195E6ECE9AA4F383 (ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Digest__ctor_m000B56BD48735E5F0305DC181CDD13B8C68C404F (Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* __this, int32_t ___0_hashSizeBits, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Dstu7564Mac_PadKey_m19921451BE50103A93A656C811142DB4574DC040 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Dstu7564Mac_get_AlgorithmName_m74A6C60E14AF2408F4BEA035032A3351869D3236 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_Pad_mDDC2C17A3F6D3370104D41992C294282246249F4 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Pack_UInt64_To_LE_mB44FF8D75991052CA3DD7E7998CECE06565B9D10 (uint64_t ___0_n, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_bs, int32_t ___2_off, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Engine__ctor_mEDA8F827910C611EAB48776D49144FF29533470D (Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* __this, int32_t ___0_blockSizeBits, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Platform_GetTypeName_mAE219F38A7A09C7F3B6FC85DDA460C60675F3A9D (RuntimeObject* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_ProcessBlock_mD00AF4FA84ECFF1CF41ED2BF4FF756304AF4FF2D (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_Xor_mC11927FF4C9420C5E2870F17C353426E1C15398B (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_c, int32_t ___1_cOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_input, int32_t ___3_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___4_xorResult, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CtsBlockCipher__ctor_m0A921320FD9C1429BE52C5C6BA6682A9D2C832AF (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1;
+		L_1 = EcbBlockCipher_GetBlockCipherMode_mFC75593BB5C0BB73B75F838B003B7FABF628E57F(L_0, NULL);
+		CtsBlockCipher__ctor_m67249B1CB64245499878A054D05358F1F94F6521(__this, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CtsBlockCipher__ctor_m67249B1CB64245499878A054D05358F1F94F6521 (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, RuntimeObject* ___0_cipherMode, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		BufferedBlockCipher__ctor_mFF8B87E2E0429FF7F2C9F6C35CF5C9D0A25AB550(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipherMode;
+		if (((CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F*)IsInstSealed((RuntimeObject*)L_0, CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___0_cipherMode;
+		if (((EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725*)IsInstClass((RuntimeObject*)L_1, EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBF84375B917AA7A46F68E6773C61E5853C02EAF4)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CtsBlockCipher__ctor_m67249B1CB64245499878A054D05358F1F94F6521_RuntimeMethod_var)));
+	}
+
+IL_0021:
+	{
+		RuntimeObject* L_3 = ___0_cipherMode;
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode), (void*)L_3);
+		RuntimeObject* L_4 = ___0_cipherMode;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4);
+		__this->___blockSize = L_5;
+		int32_t L_6 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)il2cpp_codegen_multiply(L_6, 2)));
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf), (void*)L_7);
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CtsBlockCipher_GetUpdateOutputSize_m2DE2B53E32ED194CC348C9B01C7E6EB1856B716F (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, int32_t ___0_length, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		int32_t L_2 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		NullCheck(L_3);
+		V_1 = ((int32_t)(L_2%((int32_t)(((RuntimeArray*)L_3)->max_length))));
+		int32_t L_4 = V_1;
+		if (L_4)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		int32_t L_5 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		NullCheck(L_6);
+		return ((int32_t)il2cpp_codegen_subtract(L_5, ((int32_t)(((RuntimeArray*)L_6)->max_length))));
+	}
+
+IL_0022:
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = V_1;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, L_8));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CtsBlockCipher_GetOutputSize_mF5CCC3ED3354E5057AAF1ADBEBEB14707667D42E (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, int32_t ___0_length, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_length;
+		int32_t L_1 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		return ((int32_t)il2cpp_codegen_add(L_0, L_1));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CtsBlockCipher_ProcessByte_m1218CDF702E90C026D060A8BCB0F95D2C8442CFF (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, uint8_t ___0_input, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		V_0 = 0;
+		int32_t L_0 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		NullCheck(L_1);
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))))
+		{
+			goto IL_0051;
+		}
+	}
+	{
+		RuntimeObject* L_2 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_output;
+		int32_t L_5 = ___2_outOff;
+		NullCheck(L_2);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2, L_3, 0, L_4, L_5);
+		V_0 = L_6;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_8 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_10 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_7, L_8, (RuntimeArray*)L_9, 0, L_10, NULL);
+		int32_t L_11 = __this->___blockSize;
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff = L_11;
+	}
+
+IL_0051:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_13 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		V_1 = L_13;
+		int32_t L_14 = V_1;
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		int32_t L_15 = V_1;
+		uint8_t L_16 = ___0_input;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(L_15), (uint8_t)L_16);
+		int32_t L_17 = V_0;
+		return L_17;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CtsBlockCipher_ProcessBytes_m866283EABFC29CB63477EF97916DAAB370326D9C (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_length, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		int32_t L_0 = ___2_length;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CtsBlockCipher_ProcessBytes_m866283EABFC29CB63477EF97916DAAB370326D9C_RuntimeMethod_var)));
+	}
+
+IL_000f:
+	{
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(24, __this);
+		V_0 = L_2;
+		int32_t L_3 = ___2_length;
+		int32_t L_4;
+		L_4 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(26, __this, L_3);
+		V_1 = L_4;
+		int32_t L_5 = V_1;
+		if ((((int32_t)L_5) <= ((int32_t)0)))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___3_output;
+		int32_t L_7 = ___4_outOff;
+		int32_t L_8 = V_1;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_6, L_7, L_8, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+	}
+
+IL_0031:
+	{
+		V_2 = 0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		NullCheck(L_9);
+		int32_t L_10 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		V_3 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_9)->max_length)), L_10));
+		int32_t L_11 = ___2_length;
+		int32_t L_12 = V_3;
+		if ((((int32_t)L_11) <= ((int32_t)L_12)))
+		{
+			goto IL_00ed;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ___0_input;
+		int32_t L_14 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_16 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_17 = V_3;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_13, L_14, (RuntimeArray*)L_15, L_16, L_17, NULL);
+		RuntimeObject* L_18 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___3_output;
+		int32_t L_21 = ___4_outOff;
+		NullCheck(L_18);
+		int32_t L_22;
+		L_22 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_18, L_19, 0, L_20, L_21);
+		V_2 = L_22;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_24 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_26 = V_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_23, L_24, (RuntimeArray*)L_25, 0, L_26, NULL);
+		int32_t L_27 = V_0;
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff = L_27;
+		int32_t L_28 = ___2_length;
+		int32_t L_29 = V_3;
+		___2_length = ((int32_t)il2cpp_codegen_subtract(L_28, L_29));
+		int32_t L_30 = ___1_inOff;
+		int32_t L_31 = V_3;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_30, L_31));
+		goto IL_00e9;
+	}
+
+IL_009c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = ___0_input;
+		int32_t L_33 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_35 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_36 = V_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_32, L_33, (RuntimeArray*)L_34, L_35, L_36, NULL);
+		int32_t L_37 = V_2;
+		RuntimeObject* L_38 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_40 = ___3_output;
+		int32_t L_41 = ___4_outOff;
+		int32_t L_42 = V_2;
+		NullCheck(L_38);
+		int32_t L_43;
+		L_43 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_38, L_39, 0, L_40, ((int32_t)il2cpp_codegen_add(L_41, L_42)));
+		V_2 = ((int32_t)il2cpp_codegen_add(L_37, L_43));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_45 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_47 = V_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_44, L_45, (RuntimeArray*)L_46, 0, L_47, NULL);
+		int32_t L_48 = ___2_length;
+		int32_t L_49 = V_0;
+		___2_length = ((int32_t)il2cpp_codegen_subtract(L_48, L_49));
+		int32_t L_50 = ___1_inOff;
+		int32_t L_51 = V_0;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_50, L_51));
+	}
+
+IL_00e9:
+	{
+		int32_t L_52 = ___2_length;
+		int32_t L_53 = V_0;
+		if ((((int32_t)L_52) > ((int32_t)L_53)))
+		{
+			goto IL_009c;
+		}
+	}
+
+IL_00ed:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = ___0_input;
+		int32_t L_55 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_57 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_58 = ___2_length;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_54, L_55, (RuntimeArray*)L_56, L_57, L_58, NULL);
+		int32_t L_59 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_60 = ___2_length;
+		((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff = ((int32_t)il2cpp_codegen_add(L_59, L_60));
+		int32_t L_61 = V_2;
+		return L_61;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CtsBlockCipher_DoFinal_m5B5B5DD4B52CA8A80AEE9BD584CE6AA578906D3D (CtsBlockCipher_tD079FC93C991A546266DE452DB0D5833C427D710* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_5 = NULL;
+	int32_t V_6 = 0;
+	{
+		int32_t L_0 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_1 = ___1_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_output;
+		NullCheck(L_2);
+		if ((((int32_t)((int32_t)il2cpp_codegen_add(L_0, L_1))) <= ((int32_t)((int32_t)(((RuntimeArray*)L_2)->max_length)))))
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3* L_3 = (DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3_il2cpp_TypeInfo_var)));
+		DataLengthException__ctor_mC41D5E4EE1387D5FBC20928BCEDC48A063C7761E(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0D31594167952A12D5B8E6112BB71DA4C9885660)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CtsBlockCipher_DoFinal_m5B5B5DD4B52CA8A80AEE9BD584CE6AA578906D3D_RuntimeMethod_var)));
+	}
+
+IL_0018:
+	{
+		RuntimeObject* L_4 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4);
+		V_0 = L_5;
+		int32_t L_6 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_7 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_6, L_7));
+		int32_t L_8 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_8);
+		V_2 = L_9;
+		bool L_10 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___forEncryption;
+		if (!L_10)
+		{
+			goto IL_00e2;
+		}
+	}
+	{
+		RuntimeObject* L_11 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_2;
+		NullCheck(L_11);
+		int32_t L_14;
+		L_14 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_11, L_12, 0, L_13, 0);
+		int32_t L_15 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		int32_t L_16 = V_0;
+		if ((((int32_t)L_15) >= ((int32_t)L_16)))
+		{
+			goto IL_0068;
+		}
+	}
+	{
+		DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3* L_17 = (DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3_il2cpp_TypeInfo_var)));
+		DataLengthException__ctor_mC41D5E4EE1387D5FBC20928BCEDC48A063C7761E(L_17, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B727B78FCBFAE5439361EB75523903A4C022DC2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CtsBlockCipher_DoFinal_m5B5B5DD4B52CA8A80AEE9BD584CE6AA578906D3D_RuntimeMethod_var)));
+	}
+
+IL_0068:
+	{
+		int32_t L_18 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		V_3 = L_18;
+		goto IL_0082;
+	}
+
+IL_0071:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_20 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_2;
+		int32_t L_22 = V_3;
+		int32_t L_23 = V_0;
+		NullCheck(L_21);
+		int32_t L_24 = ((int32_t)il2cpp_codegen_subtract(L_22, L_23));
+		uint8_t L_25 = (L_21)->GetAt(static_cast<il2cpp_array_size_t>(L_24));
+		NullCheck(L_19);
+		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(L_20), (uint8_t)L_25);
+		int32_t L_26 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_26, 1));
+	}
+
+IL_0082:
+	{
+		int32_t L_27 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		NullCheck(L_28);
+		if ((!(((uint32_t)L_27) == ((uint32_t)((int32_t)(((RuntimeArray*)L_28)->max_length))))))
+		{
+			goto IL_0071;
+		}
+	}
+	{
+		int32_t L_29 = V_0;
+		V_4 = L_29;
+		goto IL_00b0;
+	}
+
+IL_0092:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_31 = V_4;
+		NullCheck(L_30);
+		uint8_t* L_32 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
+		int32_t L_33 = *((uint8_t*)L_32);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = V_2;
+		int32_t L_35 = V_4;
+		int32_t L_36 = V_0;
+		NullCheck(L_34);
+		int32_t L_37 = ((int32_t)il2cpp_codegen_subtract(L_35, L_36));
+		uint8_t L_38 = (L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		*((int8_t*)L_32) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_33^(int32_t)L_38)));
+		int32_t L_39 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+	}
+
+IL_00b0:
+	{
+		int32_t L_40 = V_4;
+		int32_t L_41 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		if ((!(((uint32_t)L_40) == ((uint32_t)L_41))))
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		RuntimeObject* L_42 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		NullCheck(L_42);
+		RuntimeObject* L_43;
+		L_43 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var, L_42);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_45 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = ___0_output;
+		int32_t L_47 = ___1_outOff;
+		NullCheck(L_43);
+		int32_t L_48;
+		L_48 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_43, L_44, L_45, L_46, L_47);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = ___0_output;
+		int32_t L_51 = ___1_outOff;
+		int32_t L_52 = V_0;
+		int32_t L_53 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_49, 0, (RuntimeArray*)L_50, ((int32_t)il2cpp_codegen_add(L_51, L_52)), L_53, NULL);
+		goto IL_015d;
+	}
+
+IL_00e2:
+	{
+		int32_t L_54 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_54);
+		V_5 = L_55;
+		RuntimeObject* L_56 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		NullCheck(L_56);
+		RuntimeObject* L_57;
+		L_57 = InterfaceFuncInvoker0< RuntimeObject* >::Invoke(0, IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var, L_56);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = V_2;
+		NullCheck(L_57);
+		int32_t L_60;
+		L_60 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_57, L_58, 0, L_59, 0);
+		int32_t L_61 = V_0;
+		V_6 = L_61;
+		goto IL_0127;
+	}
+
+IL_0109:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = V_5;
+		int32_t L_63 = V_6;
+		int32_t L_64 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = V_2;
+		int32_t L_66 = V_6;
+		int32_t L_67 = V_0;
+		NullCheck(L_65);
+		int32_t L_68 = ((int32_t)il2cpp_codegen_subtract(L_66, L_67));
+		uint8_t L_69 = (L_65)->GetAt(static_cast<il2cpp_array_size_t>(L_68));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_71 = V_6;
+		NullCheck(L_70);
+		int32_t L_72 = L_71;
+		uint8_t L_73 = (L_70)->GetAt(static_cast<il2cpp_array_size_t>(L_72));
+		NullCheck(L_62);
+		(L_62)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_63, L_64))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_69^(int32_t)L_73))));
+		int32_t L_74 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_74, 1));
+	}
+
+IL_0127:
+	{
+		int32_t L_75 = V_6;
+		int32_t L_76 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		if ((!(((uint32_t)L_75) == ((uint32_t)L_76))))
+		{
+			goto IL_0109;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___buf;
+		int32_t L_78 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_79 = V_2;
+		int32_t L_80 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_77, L_78, (RuntimeArray*)L_79, 0, L_80, NULL);
+		RuntimeObject* L_81 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_82 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = ___0_output;
+		int32_t L_84 = ___1_outOff;
+		NullCheck(L_81);
+		int32_t L_85;
+		L_85 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_81, L_82, 0, L_83, L_84);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_87 = ___0_output;
+		int32_t L_88 = ___1_outOff;
+		int32_t L_89 = V_0;
+		int32_t L_90 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_86, 0, (RuntimeArray*)L_87, ((int32_t)il2cpp_codegen_add(L_88, L_89)), L_90, NULL);
+	}
+
+IL_015d:
+	{
+		int32_t L_91 = ((BufferedBlockCipher_tB66F592F19B50C02CA5D1EF42D3AB969825C1898*)__this)->___bufOff;
+		VirtualActionInvoker0::Invoke(39, __this);
+		return L_91;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher__ctor_mDBEC7C90E447FDF280EB0795F88F2D895BDC80CC (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		__this->___blockSize = L_1;
+		RuntimeObject* L_2 = ___0_cipher;
+		CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* L_3 = (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A*)il2cpp_codegen_object_new(CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A_il2cpp_TypeInfo_var);
+		CMac__ctor_mF6812875FACF127FC08DE3CBE4DFCDD97202D742(L_3, L_2, NULL);
+		__this->___mac = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mac), (void*)L_3);
+		int32_t L_4 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		__this->___macBlock = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)L_5);
+		RuntimeObject* L_6 = __this->___mac;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		__this->___associatedTextMac = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___associatedTextMac), (void*)L_8);
+		RuntimeObject* L_9 = __this->___mac;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_10);
+		__this->___nonceMac = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonceMac), (void*)L_11);
+		RuntimeObject* L_12 = ___0_cipher;
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_13 = (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586*)il2cpp_codegen_object_new(SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586_il2cpp_TypeInfo_var);
+		SicBlockCipher__ctor_mD624F760F88962677F6DCB47A926AAFC0443F51B(L_13, L_12, NULL);
+		__this->___cipher = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_13);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EaxBlockCipher_get_AlgorithmName_m25891A58FD163D6D4B89DC5305CFC3B5B88105C4 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral11D5CB02A6236ACF1A0A6EA12F8CAB5C0C221C7B);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		RuntimeObject* L_1;
+		L_1 = SicBlockCipher_get_UnderlyingCipher_mC6090F88B181F8B46A3FC9911727816B0B9F6E38_inline(L_0, NULL);
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		String_t* L_3;
+		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_2, _stringLiteral11D5CB02A6236ACF1A0A6EA12F8CAB5C0C221C7B, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EaxBlockCipher_get_UnderlyingCipher_m83D0336B39A55F5A047D5C3957570BCE1D0064D7 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	{
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_GetBlockSize_m38A20E702D65106FF7DEAB9698E285D4DC24946A (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	{
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(14, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_Init_m9CA1EE872666BB2108D2AB7A4AD4D38DE89D8A1F (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_4 = NULL;
+	EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* G_B7_0 = NULL;
+	EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* G_B6_0 = NULL;
+	int32_t G_B8_0 = 0;
+	EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* G_B8_1 = NULL;
+	{
+		bool L_0 = ___0_forEncryption;
+		__this->___forEncryption = L_0;
+		RuntimeObject* L_1 = ___1_parameters;
+		V_2 = ((AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380*)IsInstClass((RuntimeObject*)L_1, AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_2 = V_2;
+		if (!L_2)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_3 = V_2;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(7, L_3);
+		V_0 = L_4;
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_5 = V_2;
+		NullCheck(L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_5);
+		__this->___initialAssociatedText = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)L_6);
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_7 = V_2;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_7);
+		__this->___macSize = ((int32_t)(L_8/8));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_9 = V_2;
+		NullCheck(L_9);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_10;
+		L_10 = VirtualFuncInvoker0< KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* >::Invoke(4, L_9);
+		V_1 = L_10;
+		goto IL_007e;
+	}
+
+IL_003b:
+	{
+		RuntimeObject* L_11 = ___1_parameters;
+		V_4 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_11, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_12 = V_4;
+		if (!L_12)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_13 = V_4;
+		NullCheck(L_13);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14;
+		L_14 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_13, NULL);
+		V_0 = L_14;
+		__this->___initialAssociatedText = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		RuntimeObject* L_15 = __this->___mac;
+		NullCheck(L_15);
+		int32_t L_16;
+		L_16 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_15);
+		__this->___macSize = ((int32_t)(L_16/2));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_17 = V_4;
+		NullCheck(L_17);
+		RuntimeObject* L_18;
+		L_18 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_17, NULL);
+		V_1 = L_18;
+		goto IL_007e;
+	}
+
+IL_0073:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_19 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2EFA2E30F19E3F93EF3256C6E6BE9970DF3B4D3E)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_19, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EaxBlockCipher_Init_m9CA1EE872666BB2108D2AB7A4AD4D38DE89D8A1F_RuntimeMethod_var)));
+	}
+
+IL_007e:
+	{
+		bool L_20 = ___0_forEncryption;
+		if (L_20)
+		{
+			G_B7_0 = __this;
+			goto IL_0091;
+		}
+		G_B6_0 = __this;
+	}
+	{
+		int32_t L_21 = __this->___blockSize;
+		int32_t L_22 = __this->___macSize;
+		G_B8_0 = ((int32_t)il2cpp_codegen_add(L_21, L_22));
+		G_B8_1 = G_B6_0;
+		goto IL_0097;
+	}
+
+IL_0091:
+	{
+		int32_t L_23 = __this->___blockSize;
+		G_B8_0 = L_23;
+		G_B8_1 = G_B7_0;
+	}
+
+IL_0097:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)G_B8_0);
+		NullCheck(G_B8_1);
+		G_B8_1->___bufBlock = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B8_1->___bufBlock), (void*)L_24);
+		int32_t L_25 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_25);
+		V_3 = L_26;
+		RuntimeObject* L_27 = __this->___mac;
+		RuntimeObject* L_28 = V_1;
+		NullCheck(L_27);
+		InterfaceActionInvoker1< RuntimeObject* >::Invoke(0, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_27, L_28);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = V_3;
+		int32_t L_30 = __this->___blockSize;
+		NullCheck(L_29);
+		(L_29)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_30, 1))), (uint8_t)0);
+		RuntimeObject* L_31 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = V_3;
+		int32_t L_33 = __this->___blockSize;
+		NullCheck(L_31);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_31, L_32, 0, L_33);
+		RuntimeObject* L_34 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = V_0;
+		NullCheck(L_36);
+		NullCheck(L_34);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_34, L_35, 0, ((int32_t)(((RuntimeArray*)L_36)->max_length)));
+		RuntimeObject* L_37 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = __this->___nonceMac;
+		NullCheck(L_37);
+		int32_t L_39;
+		L_39 = InterfaceFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(5, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_37, L_38, 0);
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_40 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = __this->___nonceMac;
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_42 = (ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)il2cpp_codegen_object_new(ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		ParametersWithIV__ctor_mC8D6F870B363967B3649ADF02AE07E927FAE7DCF(L_42, (RuntimeObject*)NULL, L_41, NULL);
+		NullCheck(L_40);
+		VirtualActionInvoker2< bool, RuntimeObject* >::Invoke(11, L_40, (bool)1, L_42);
+		VirtualActionInvoker0::Invoke(21, __this);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_InitCipher_m474FA1A5BEE6D65685E591DCF66B3BF2766C4327 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		bool L_0 = __this->___cipherInitialized;
+		if (!L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0009:
+	{
+		__this->___cipherInitialized = (bool)1;
+		RuntimeObject* L_1 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___associatedTextMac;
+		NullCheck(L_1);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(5, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_1, L_2, 0);
+		int32_t L_4 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_0 = L_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_0;
+		int32_t L_7 = __this->___blockSize;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_7, 1))), (uint8_t)2);
+		RuntimeObject* L_8 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_0;
+		int32_t L_10 = __this->___blockSize;
+		NullCheck(L_8);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_8, L_9, 0, L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_CalculateMac_m439744EFA2FFD7805407DE211EC20C4901469B78 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		RuntimeObject* L_2 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = V_0;
+		NullCheck(L_2);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(5, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_2, L_3, 0);
+		V_1 = 0;
+		goto IL_0040;
+	}
+
+IL_001e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___macBlock;
+		int32_t L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___nonceMac;
+		int32_t L_8 = V_1;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		uint8_t L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___associatedTextMac;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = L_12;
+		uint8_t L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = V_0;
+		int32_t L_16 = V_1;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		uint8_t L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (uint8_t)((int32_t)(uint8_t)((int32_t)(((int32_t)((int32_t)L_10^(int32_t)L_14))^(int32_t)L_18))));
+		int32_t L_19 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_0040:
+	{
+		int32_t L_20 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___macBlock;
+		NullCheck(L_21);
+		if ((((int32_t)L_20) < ((int32_t)((int32_t)(((RuntimeArray*)L_21)->max_length)))))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_Reset_m4966C42394A1A3A60FCEF7471C6E2F290D21CE04 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	{
+		EaxBlockCipher_Reset_mC3B502E8F475E0FF24E71BADDEFDA5B860FEDEA1(__this, (bool)1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_Reset_mC3B502E8F475E0FF24E71BADDEFDA5B860FEDEA1 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, bool ___0_clearMac, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		VirtualActionInvoker0::Invoke(16, L_0);
+		RuntimeObject* L_1 = __this->___mac;
+		NullCheck(L_1);
+		InterfaceActionInvoker0::Invoke(6, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_1);
+		__this->___bufOff = 0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___bufBlock;
+		NullCheck(L_3);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_2, 0, ((int32_t)(((RuntimeArray*)L_3)->max_length)), NULL);
+		bool L_4 = ___0_clearMac;
+		if (!L_4)
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___macBlock;
+		NullCheck(L_6);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_5, 0, ((int32_t)(((RuntimeArray*)L_6)->max_length)), NULL);
+	}
+
+IL_0048:
+	{
+		int32_t L_7 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		V_0 = L_8;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_0;
+		int32_t L_10 = __this->___blockSize;
+		NullCheck(L_9);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_10, 1))), (uint8_t)1);
+		RuntimeObject* L_11 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_0;
+		int32_t L_13 = __this->___blockSize;
+		NullCheck(L_11);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_11, L_12, 0, L_13);
+		__this->___cipherInitialized = (bool)0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___initialAssociatedText;
+		if (!L_14)
+		{
+			goto IL_0096;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___initialAssociatedText;
+		NullCheck(L_16);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(23, __this, L_15, 0, ((int32_t)(((RuntimeArray*)L_16)->max_length)));
+	}
+
+IL_0096:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_ProcessAadByte_m0C7D6251300AC7281429B9A743981B42E6938433 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		bool L_0 = __this->___cipherInitialized;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_1 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7DEB1C823E8104E920B6CFCBA4127F8A45374E76)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EaxBlockCipher_ProcessAadByte_m0C7D6251300AC7281429B9A743981B42E6938433_RuntimeMethod_var)));
+	}
+
+IL_0013:
+	{
+		RuntimeObject* L_2 = __this->___mac;
+		uint8_t L_3 = ___0_input;
+		NullCheck(L_2);
+		InterfaceActionInvoker1< uint8_t >::Invoke(3, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_2, L_3);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EaxBlockCipher_ProcessAadBytes_m78FC1596FD23CFB55C382270DB3F03D89CA48A98 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBytes, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		bool L_0 = __this->___cipherInitialized;
+		if (!L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_1 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7DEB1C823E8104E920B6CFCBA4127F8A45374E76)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EaxBlockCipher_ProcessAadBytes_m78FC1596FD23CFB55C382270DB3F03D89CA48A98_RuntimeMethod_var)));
+	}
+
+IL_0013:
+	{
+		RuntimeObject* L_2 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_inBytes;
+		int32_t L_4 = ___1_inOff;
+		int32_t L_5 = ___2_len;
+		NullCheck(L_2);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_2, L_3, L_4, L_5);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_ProcessByte_m323A4AF01D1ACEEAC13A28320E1A95DF3CDDB063 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, uint8_t ___0_input, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_outBytes, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	{
+		EaxBlockCipher_InitCipher_m474FA1A5BEE6D65685E591DCF66B3BF2766C4327(__this, NULL);
+		uint8_t L_0 = ___0_input;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___1_outBytes;
+		int32_t L_2 = ___2_outOff;
+		int32_t L_3;
+		L_3 = EaxBlockCipher_Process_mB6BE7F87BF1F0F666C7352E29E55085A3D3897DB(__this, L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_ProcessBytes_mB2418E6CC12809FC04A23895D8F653564186771E (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBytes, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_outBytes, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		EaxBlockCipher_InitCipher_m474FA1A5BEE6D65685E591DCF66B3BF2766C4327(__this, NULL);
+		V_0 = 0;
+		V_1 = 0;
+		goto IL_0024;
+	}
+
+IL_000c:
+	{
+		int32_t L_0 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_inBytes;
+		int32_t L_2 = ___1_inOff;
+		int32_t L_3 = V_1;
+		NullCheck(L_1);
+		int32_t L_4 = ((int32_t)il2cpp_codegen_add(L_2, L_3));
+		uint8_t L_5 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___3_outBytes;
+		int32_t L_7 = ___4_outOff;
+		int32_t L_8 = V_0;
+		int32_t L_9;
+		L_9 = EaxBlockCipher_Process_mB6BE7F87BF1F0F666C7352E29E55085A3D3897DB(__this, L_5, L_6, ((int32_t)il2cpp_codegen_add(L_7, L_8)), NULL);
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_9));
+		int32_t L_10 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
+	}
+
+IL_0024:
+	{
+		int32_t L_11 = V_1;
+		int32_t L_12 = ___2_len;
+		if ((!(((uint32_t)L_11) == ((uint32_t)L_12))))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		int32_t L_13 = V_0;
+		return L_13;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_DoFinal_m69FF06E8AFC6DB3E0C2FF2AE78ADCF8E7B9F03E5 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_outBytes, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	{
+		EaxBlockCipher_InitCipher_m474FA1A5BEE6D65685E591DCF66B3BF2766C4327(__this, NULL);
+		int32_t L_0 = __this->___bufOff;
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___bufBlock;
+		NullCheck(L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length)));
+		V_1 = L_2;
+		__this->___bufOff = 0;
+		bool L_3 = __this->___forEncryption;
+		if (!L_3)
+		{
+			goto IL_0097;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_outBytes;
+		int32_t L_5 = ___1_outOff;
+		int32_t L_6 = V_0;
+		int32_t L_7 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_4, L_5, ((int32_t)il2cpp_codegen_add(L_6, L_7)), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_8 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
+		NullCheck(L_8);
+		int32_t L_11;
+		L_11 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(15, L_8, L_9, 0, L_10, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ___0_outBytes;
+		int32_t L_14 = ___1_outOff;
+		int32_t L_15 = V_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_12, 0, (RuntimeArray*)L_13, L_14, L_15, NULL);
+		RuntimeObject* L_16 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_1;
+		int32_t L_18 = V_0;
+		NullCheck(L_16);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_16, L_17, 0, L_18);
+		EaxBlockCipher_CalculateMac_m439744EFA2FFD7805407DE211EC20C4901469B78(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___0_outBytes;
+		int32_t L_21 = ___1_outOff;
+		int32_t L_22 = V_0;
+		int32_t L_23 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_19, 0, (RuntimeArray*)L_20, ((int32_t)il2cpp_codegen_add(L_21, L_22)), L_23, NULL);
+		EaxBlockCipher_Reset_mC3B502E8F475E0FF24E71BADDEFDA5B860FEDEA1(__this, (bool)0, NULL);
+		int32_t L_24 = V_0;
+		int32_t L_25 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_24, L_25));
+	}
+
+IL_0097:
+	{
+		int32_t L_26 = V_0;
+		int32_t L_27 = __this->___macSize;
+		if ((((int32_t)L_26) >= ((int32_t)L_27)))
+		{
+			goto IL_00ab;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_28 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_28, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4901277BD17A5B2F9FD51DCD98D6CE81842202C4)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_28, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EaxBlockCipher_DoFinal_m69FF06E8AFC6DB3E0C2FF2AE78ADCF8E7B9F03E5_RuntimeMethod_var)));
+	}
+
+IL_00ab:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = ___0_outBytes;
+		int32_t L_30 = ___1_outOff;
+		int32_t L_31 = V_0;
+		int32_t L_32 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_29, L_30, ((int32_t)il2cpp_codegen_subtract(L_31, L_32)), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_33 = V_0;
+		int32_t L_34 = __this->___macSize;
+		if ((((int32_t)L_33) <= ((int32_t)L_34)))
+		{
+			goto IL_0108;
+		}
+	}
+	{
+		RuntimeObject* L_35 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = __this->___bufBlock;
+		int32_t L_37 = V_0;
+		int32_t L_38 = __this->___macSize;
+		NullCheck(L_35);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_35, L_36, 0, ((int32_t)il2cpp_codegen_subtract(L_37, L_38)));
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_39 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_40 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = V_1;
+		NullCheck(L_39);
+		int32_t L_42;
+		L_42 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(15, L_39, L_40, 0, L_41, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = ___0_outBytes;
+		int32_t L_45 = ___1_outOff;
+		int32_t L_46 = V_0;
+		int32_t L_47 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_43, 0, (RuntimeArray*)L_44, L_45, ((int32_t)il2cpp_codegen_subtract(L_46, L_47)), NULL);
+	}
+
+IL_0108:
+	{
+		EaxBlockCipher_CalculateMac_m439744EFA2FFD7805407DE211EC20C4901469B78(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = __this->___bufBlock;
+		int32_t L_49 = V_0;
+		int32_t L_50 = __this->___macSize;
+		bool L_51;
+		L_51 = EaxBlockCipher_VerifyMac_mF2AAA51A53A00B05E596E136EAAAC887D36F728F(__this, L_48, ((int32_t)il2cpp_codegen_subtract(L_49, L_50)), NULL);
+		if (L_51)
+		{
+			goto IL_012f;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_52 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_52, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6DE84AC4FDE23F1A60950762D258FC808D7B0F13)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_52, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EaxBlockCipher_DoFinal_m69FF06E8AFC6DB3E0C2FF2AE78ADCF8E7B9F03E5_RuntimeMethod_var)));
+	}
+
+IL_012f:
+	{
+		EaxBlockCipher_Reset_mC3B502E8F475E0FF24E71BADDEFDA5B860FEDEA1(__this, (bool)0, NULL);
+		int32_t L_53 = V_0;
+		int32_t L_54 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_53, L_54));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* EaxBlockCipher_GetMac_mC5A65CD2BC9E947080416CC663345E557FBD6D2A (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		int32_t L_0 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_2, 0, (RuntimeArray*)L_3, 0, L_4, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_GetUpdateOutputSize_m56ACA2906DBEDCFD85EE2C90EC639B46F1774809 (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (L_2)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		if ((((int32_t)L_3) >= ((int32_t)L_4)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_001c:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_5, L_6));
+	}
+
+IL_0025:
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = V_0;
+		int32_t L_9 = __this->___blockSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, ((int32_t)(L_8%L_9))));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_GetOutputSize_mF6D2E3E1E9C65DE2B125CC5655D45C004B3984AA (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_3, L_4));
+	}
+
+IL_001a:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		if ((((int32_t)L_5) < ((int32_t)L_6)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, L_8));
+	}
+
+IL_002c:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EaxBlockCipher_Process_mB6BE7F87BF1F0F666C7352E29E55085A3D3897DB (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, uint8_t ___0_b, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_outBytes, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___bufBlock;
+		int32_t L_1 = __this->___bufOff;
+		V_0 = L_1;
+		int32_t L_2 = V_0;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_2, 1));
+		int32_t L_3 = V_0;
+		uint8_t L_4 = ___0_b;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_3), (uint8_t)L_4);
+		int32_t L_5 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___bufBlock;
+		NullCheck(L_6);
+		if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)(((RuntimeArray*)L_6)->max_length))))))
+		{
+			goto IL_00d8;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___1_outBytes;
+		int32_t L_8 = ___2_outOff;
+		int32_t L_9 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_7, L_8, L_9, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		bool L_10 = __this->___forEncryption;
+		if (!L_10)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_11 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ___1_outBytes;
+		int32_t L_14 = ___2_outOff;
+		NullCheck(L_11);
+		int32_t L_15;
+		L_15 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(15, L_11, L_12, 0, L_13, L_14);
+		V_1 = L_15;
+		RuntimeObject* L_16 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___1_outBytes;
+		int32_t L_18 = ___2_outOff;
+		int32_t L_19 = __this->___blockSize;
+		NullCheck(L_16);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_16, L_17, L_18, L_19);
+		goto IL_009d;
+	}
+
+IL_0070:
+	{
+		RuntimeObject* L_20 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___bufBlock;
+		int32_t L_22 = __this->___blockSize;
+		NullCheck(L_20);
+		InterfaceActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(4, IMac_t8C55F4003F7389B0C9E12642BB4EA98F077AE5B6_il2cpp_TypeInfo_var, L_20, L_21, 0, L_22);
+		SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* L_23 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = ___1_outBytes;
+		int32_t L_26 = ___2_outOff;
+		NullCheck(L_23);
+		int32_t L_27;
+		L_27 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(15, L_23, L_24, 0, L_25, L_26);
+		V_1 = L_27;
+	}
+
+IL_009d:
+	{
+		__this->___bufOff = 0;
+		bool L_28 = __this->___forEncryption;
+		if (L_28)
+		{
+			goto IL_00d6;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___bufBlock;
+		int32_t L_30 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = __this->___bufBlock;
+		int32_t L_32 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_29, L_30, (RuntimeArray*)L_31, 0, L_32, NULL);
+		int32_t L_33 = __this->___macSize;
+		__this->___bufOff = L_33;
+	}
+
+IL_00d6:
+	{
+		int32_t L_34 = V_1;
+		return L_34;
+	}
+
+IL_00d8:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EaxBlockCipher_VerifyMac_mF2AAA51A53A00B05E596E136EAAAC887D36F728F (EaxBlockCipher_t3CA58CBB3C4072655DD1DCF48B28C1C25C00C4BF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_mac, int32_t ___1_off, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_mac;
+		int32_t L_2 = ___1_off;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___macBlock;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Arrays_FixedTimeEquals_m4DE1BED3FE5DD986E6BCE11E17813CF9F696BBA2(L_0, L_1, L_2, L_3, 0, NULL);
+		return L_4;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EcbBlockCipher_GetBlockCipherMode_mFC75593BB5C0BB73B75F838B003B7FABF628E57F (RuntimeObject* ___0_blockCipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		RuntimeObject* L_0 = ___0_blockCipher;
+		V_0 = ((RuntimeObject*)IsInst((RuntimeObject*)L_0, IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var));
+		RuntimeObject* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		RuntimeObject* L_2 = V_0;
+		return L_2;
+	}
+
+IL_000c:
+	{
+		RuntimeObject* L_3 = ___0_blockCipher;
+		EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* L_4 = (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725*)il2cpp_codegen_object_new(EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725_il2cpp_TypeInfo_var);
+		EcbBlockCipher__ctor_m2F57A876337B6775D6F2FDFBBD664E96A921DEDB(L_4, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EcbBlockCipher__ctor_m2F57A876337B6775D6F2FDFBBD664E96A921DEDB (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	RuntimeObject* G_B2_0 = NULL;
+	EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* G_B2_1 = NULL;
+	RuntimeObject* G_B1_0 = NULL;
+	EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* G_B1_1 = NULL;
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_1;
+			G_B2_1 = __this;
+			goto IL_0017;
+		}
+		G_B1_0 = L_1;
+		G_B1_1 = __this;
+	}
+	{
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_2 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
+		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBC3A5F3D5BB3E7D48E89B51BFD05B4FBE1D09846)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&EcbBlockCipher__ctor_m2F57A876337B6775D6F2FDFBBD664E96A921DEDB_RuntimeMethod_var)));
+	}
+
+IL_0017:
+	{
+		NullCheck(G_B2_1);
+		G_B2_1->___m_cipher = G_B2_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B2_1->___m_cipher), (void*)G_B2_0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EcbBlockCipher_get_IsPartialBlockOkay_m848B25CCE91314BEADFE04B2F4EB15D0D2EDA265 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* EcbBlockCipher_get_AlgorithmName_m38BCB8754C85A34CBAF4CD1465AE13B7F49C3065 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral967BBFBB1AB11E498B0A3D3DC00397F92DC7C342);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteral967BBFBB1AB11E498B0A3D3DC00397F92DC7C342, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EcbBlockCipher_GetBlockSize_m1EC59724689548D5DB9758E2168F833317CDA722 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* EcbBlockCipher_get_UnderlyingCipher_m5B30FF3B3B20208BE1933287C062BAE903749EA6 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___m_cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EcbBlockCipher_Init_mBD5C02B4E8BB22DF4194372ED82F9FC6A9F2EFFE (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipher;
+		bool L_1 = ___0_forEncryption;
+		RuntimeObject* L_2 = ___1_parameters;
+		NullCheck(L_0);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0, L_1, L_2);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t EcbBlockCipher_ProcessBlock_m3FFA7C6B00AAF737134ABC6BF05ED07AF06A73A5 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_inBuf;
+		int32_t L_2 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_outBuf;
+		int32_t L_4 = ___3_outOff;
+		NullCheck(L_0);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0, L_1, L_2, L_3, L_4);
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EcbBlockCipher_Reset_m845CB365C73CC854B6E7024B38364C4B9CB64559 (EcbBlockCipher_t2693181111541F6750D9CB74BA422FEAE80D5725* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GcmBlockCipher_CreateGcmMultiplier_mDFF169F9DB940395EDC3519699E4B5675458E3A9 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		bool L_0;
+		L_0 = BasicGcmMultiplier_get_IsHardwareAccelerated_mD4BFE17CC1CCEC33AE2EB62DE0CD5919C61299F8(NULL);
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24* L_1 = (BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24*)il2cpp_codegen_object_new(BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24_il2cpp_TypeInfo_var);
+		BasicGcmMultiplier__ctor_m9E14FEF81151AEC1B189F4E7D9F28DD1ED129B37(L_1, NULL);
+		return L_1;
+	}
+
+IL_000d:
+	{
+		Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9* L_2 = (Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9*)il2cpp_codegen_object_new(Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9_il2cpp_TypeInfo_var);
+		Tables4kGcmMultiplier__ctor_m10E4DC99771C478352A68077E6D1A929C85C1E3F(L_2, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher__ctor_m31DA45E3D49E5CB5D7DA62783C408D24672B4DAA (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, RuntimeObject* ___0_c, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_c;
+		GcmBlockCipher__ctor_m0DAD7FFD4BD3950B01BC73FE1DC1F988B9B88C10(__this, L_0, (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher__ctor_m0DAD7FFD4BD3950B01BC73FE1DC1F988B9B88C10 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, RuntimeObject* ___0_c, RuntimeObject* ___1_m, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_c;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		if ((((int32_t)L_1) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		V_0 = ((int32_t)16);
+		String_t* L_2;
+		L_2 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_3;
+		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC6B8E7A479BE266CB377B138773E5E798867F697)), L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D)), NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, L_3, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher__ctor_m0DAD7FFD4BD3950B01BC73FE1DC1F988B9B88C10_RuntimeMethod_var)));
+	}
+
+IL_002f:
+	{
+		RuntimeObject* L_5 = ___1_m;
+		if (L_5)
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		RuntimeObject* L_6;
+		L_6 = GcmBlockCipher_CreateGcmMultiplier_mDFF169F9DB940395EDC3519699E4B5675458E3A9(NULL);
+		___1_m = L_6;
+	}
+
+IL_0039:
+	{
+		RuntimeObject* L_7 = ___0_c;
+		__this->___cipher = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_7);
+		RuntimeObject* L_8 = ___1_m;
+		__this->___multiplier = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___multiplier), (void*)L_8);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GcmBlockCipher_get_AlgorithmName_mA805BCCB412EE0AA73501BC9CE78052E4FB2BC28 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral891B56C4C0C887D6C4D327807291921380199FCC);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteral891B56C4C0C887D6C4D327807291921380199FCC, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GcmBlockCipher_get_UnderlyingCipher_m21863A004C9128E5EAF101D4364C444928F812C6 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_GetBlockSize_mA47A93C4E10A4E2BC9244A5630374073FE4997AA (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	{
+		return ((int32_t)16);
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* V_2 = NULL;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_5 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_6 = NULL;
+	int32_t G_B12_0 = 0;
+	{
+		bool L_0 = ___0_forEncryption;
+		__this->___forEncryption = L_0;
+		__this->___macBlock = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		__this->___initialised = (bool)1;
+		RuntimeObject* L_1 = ___1_parameters;
+		V_2 = ((AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380*)IsInstClass((RuntimeObject*)L_1, AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_2 = V_2;
+		if (!L_2)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_3 = V_2;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(7, L_3);
+		V_1 = L_4;
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_5 = V_2;
+		NullCheck(L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_5);
+		__this->___initialAssociatedText = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)L_6);
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_7 = V_2;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_7);
+		V_4 = L_8;
+		int32_t L_9 = V_4;
+		if ((((int32_t)L_9) < ((int32_t)((int32_t)32))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		int32_t L_10 = V_4;
+		if ((((int32_t)L_10) > ((int32_t)((int32_t)128))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		int32_t L_11 = V_4;
+		if (!((int32_t)(L_11%8)))
+		{
+			goto IL_0066;
+		}
+	}
+
+IL_004f:
+	{
+		String_t* L_12;
+		L_12 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_4), NULL);
+		String_t* L_13;
+		L_13 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4EBDAE183BC30C2AD6BD85811A7DA978BDAB9809)), L_12, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_14 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_14, L_13, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_0066:
+	{
+		int32_t L_15 = V_4;
+		__this->___macSize = ((int32_t)(L_15/8));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_16 = V_2;
+		NullCheck(L_16);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_17;
+		L_17 = VirtualFuncInvoker0< KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* >::Invoke(4, L_16);
+		V_0 = L_17;
+		goto IL_00b6;
+	}
+
+IL_0079:
+	{
+		RuntimeObject* L_18 = ___1_parameters;
+		V_5 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_18, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_19 = V_5;
+		if (!L_19)
+		{
+			goto IL_00ab;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_20 = V_5;
+		NullCheck(L_20);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21;
+		L_21 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_20, NULL);
+		V_1 = L_21;
+		__this->___initialAssociatedText = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		__this->___macSize = ((int32_t)16);
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_22 = V_5;
+		NullCheck(L_22);
+		RuntimeObject* L_23;
+		L_23 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_22, NULL);
+		V_0 = ((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_23, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var));
+		goto IL_00b6;
+	}
+
+IL_00ab:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_24 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_24, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7D865DD69B8706FF6897C2242747ACF3F6807F3C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_24, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_00b6:
+	{
+		bool L_25 = ___0_forEncryption;
+		if (L_25)
+		{
+			goto IL_00c4;
+		}
+	}
+	{
+		int32_t L_26 = __this->___macSize;
+		G_B12_0 = ((int32_t)il2cpp_codegen_add(((int32_t)16), L_26));
+		goto IL_00c6;
+	}
+
+IL_00c4:
+	{
+		G_B12_0 = ((int32_t)16);
+	}
+
+IL_00c6:
+	{
+		V_3 = G_B12_0;
+		int32_t L_27 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_27);
+		__this->___bufBlock = L_28;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___bufBlock), (void*)L_28);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = V_1;
+		NullCheck(L_29);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_29)->max_length))) >= ((int32_t)1)))
+		{
+			goto IL_00e4;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_30 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_30, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral39160B1C294E5C9ED23B6F6B6E3726472D922B3C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_30, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_00e4:
+	{
+		bool L_31 = ___0_forEncryption;
+		if (!L_31)
+		{
+			goto IL_012c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___nonce;
+		if (!L_32)
+		{
+			goto IL_012c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_35;
+		L_35 = Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D(L_33, L_34, NULL);
+		if (!L_35)
+		{
+			goto IL_012c;
+		}
+	}
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_36 = V_0;
+		if (L_36)
+		{
+			goto IL_010b;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_37 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_37, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral12326CDA4F85AD3AF86804E247FCC39F70036FF2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_37, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_010b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = __this->___lastKey;
+		if (!L_38)
+		{
+			goto IL_012c;
+		}
+	}
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_39 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_40 = __this->___lastKey;
+		NullCheck(L_39);
+		bool L_41;
+		L_41 = KeyParameter_FixedTimeEquals_m738C93B026A1DA266CA32F20FF6C76DDC2004E59(L_39, L_40, NULL);
+		if (!L_41)
+		{
+			goto IL_012c;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_42 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_42, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral12326CDA4F85AD3AF86804E247FCC39F70036FF2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_42, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_012c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = V_1;
+		__this->___nonce = L_43;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonce), (void*)L_43);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_44 = V_0;
+		if (!L_44)
+		{
+			goto IL_0142;
+		}
+	}
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_45 = V_0;
+		NullCheck(L_45);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46;
+		L_46 = KeyParameter_GetKey_m4CF60D78522E0F608DD02E0C8DADE59E5303FA23(L_45, NULL);
+		__this->___lastKey = L_46;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lastKey), (void*)L_46);
+	}
+
+IL_0142:
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_47 = V_0;
+		if (!L_47)
+		{
+			goto IL_0193;
+		}
+	}
+	{
+		RuntimeObject* L_48 = __this->___cipher;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_49 = V_0;
+		NullCheck(L_48);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_48, (bool)1, L_49);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___H = L_50;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___H), (void*)L_50);
+		RuntimeObject* L_51 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_52 = __this->___H;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_53 = __this->___H;
+		NullCheck(L_51);
+		int32_t L_54;
+		L_54 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_51, L_52, 0, L_53, 0);
+		RuntimeObject* L_55 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___H;
+		NullCheck(L_55);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(0, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_55, L_56);
+		__this->___exp = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___exp), (void*)(RuntimeObject*)NULL);
+		goto IL_01a6;
+	}
+
+IL_0193:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_57 = __this->___H;
+		if (L_57)
+		{
+			goto IL_01a6;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_58 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_58, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8AB4B05B05C43DB7195FDAA43583F89BCF4CE7D7)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_58, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_Init_m8FED4ADCA7DDE4DC2BCEA339A76ECAF59F720CD1_RuntimeMethod_var)));
+	}
+
+IL_01a6:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___J0 = L_59;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___J0), (void*)L_59);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = __this->___nonce;
+		NullCheck(L_60);
+		if ((!(((uint32_t)((int32_t)(((RuntimeArray*)L_60)->max_length))) == ((uint32_t)((int32_t)12)))))
+		{
+			goto IL_01e6;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_61 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = __this->___J0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = __this->___nonce;
+		NullCheck(L_63);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_61, 0, (RuntimeArray*)L_62, 0, ((int32_t)(((RuntimeArray*)L_63)->max_length)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_64 = __this->___J0;
+		NullCheck(L_64);
+		(L_64)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)15)), (uint8_t)1);
+		goto IL_022b;
+	}
+
+IL_01e6:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = __this->___J0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_67 = __this->___nonce;
+		NullCheck(L_67);
+		GcmBlockCipher_gHASH_m028186DBEE7F414E79A35D3BC35E8189FBFF836E(__this, L_65, L_66, ((int32_t)(((RuntimeArray*)L_67)->max_length)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_68 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_6 = L_68;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_69 = __this->___nonce;
+		NullCheck(L_69);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = V_6;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(((int64_t)il2cpp_codegen_multiply(((int64_t)((int32_t)(((RuntimeArray*)L_69)->max_length))), ((int64_t)8))), L_70, 8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_71 = __this->___J0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_72 = V_6;
+		GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85(__this, L_71, L_72, NULL);
+	}
+
+IL_022b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_73 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S = L_73;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S), (void*)L_73);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_74 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S_at = L_74;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S_at), (void*)L_74);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_75 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S_atPre = L_75;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S_atPre), (void*)L_75);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___atBlock = L_76;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___atBlock), (void*)L_76);
+		__this->___atBlockPos = 0;
+		__this->___atLength = ((int64_t)0);
+		__this->___atLengthPre = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___J0;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_78;
+		L_78 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_77, NULL);
+		__this->___counter = L_78;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___counter), (void*)L_78);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_79 = __this->___counter;
+		uint32_t L_80;
+		L_80 = Pack_BE_To_UInt32_m7BB954A45138AE7773B725CA6F225ED43105C172(L_79, ((int32_t)12), NULL);
+		__this->___counter32 = L_80;
+		__this->___blocksRemaining = ((int32_t)-2);
+		__this->___bufOff = 0;
+		__this->___totalLength = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = __this->___initialAssociatedText;
+		if (!L_81)
+		{
+			goto IL_02ce;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_82 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = __this->___initialAssociatedText;
+		NullCheck(L_83);
+		GcmBlockCipher_ProcessAadBytes_mC342C6C31F1F937F588362A8537797136C34AF90(__this, L_82, 0, ((int32_t)(((RuntimeArray*)L_83)->max_length)), NULL);
+	}
+
+IL_02ce:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmBlockCipher_GetMac_m22924BDFF6949497D5C100549FC3938039EA29E9 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___macBlock;
+		if (!L_0)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___macBlock;
+		NullCheck((RuntimeArray*)L_1);
+		RuntimeObject* L_2;
+		L_2 = Array_Clone_m66C9D0727C9BAA0995E4142F29B45BC03582E042((RuntimeArray*)L_1, NULL);
+		return ((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)Castclass((RuntimeObject*)L_2, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var));
+	}
+
+IL_0019:
+	{
+		int32_t L_3 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_GetOutputSize_m286F01DDA865F36D67511A9E851CB194C05540A7 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_3, L_4));
+	}
+
+IL_001a:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		if ((((int32_t)L_5) < ((int32_t)L_6)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, L_8));
+	}
+
+IL_002c:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_GetUpdateOutputSize_mA8C49A4D0C077BFFC58A829C6D43BF03F23C7E40 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (L_2)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		if ((((int32_t)L_3) >= ((int32_t)L_4)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_001c:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_5, L_6));
+	}
+
+IL_0025:
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = V_0;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, ((int32_t)(L_8%((int32_t)16)))));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_ProcessAadByte_m2C611CF781AC0530E309DADFBB59C7583EE6BDC0 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___atBlock;
+		int32_t L_1 = __this->___atBlockPos;
+		uint8_t L_2 = ___0_input;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_2);
+		int32_t L_3 = __this->___atBlockPos;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		int32_t L_4 = V_0;
+		__this->___atBlockPos = L_4;
+		int32_t L_5 = V_0;
+		if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)16)))))
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___atBlock;
+		GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85(__this, L_6, L_7, NULL);
+		__this->___atBlockPos = 0;
+		uint64_t L_8 = __this->___atLength;
+		__this->___atLength = ((int64_t)il2cpp_codegen_add((int64_t)L_8, ((int64_t)((int32_t)16))));
+	}
+
+IL_0052:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_ProcessAadBytes_mC342C6C31F1F937F588362A8537797136C34AF90 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBytes, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B(__this, NULL);
+		int32_t L_0 = __this->___atBlockPos;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0080;
+		}
+	}
+	{
+		int32_t L_1 = __this->___atBlockPos;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(((int32_t)16), L_1));
+		int32_t L_2 = ___2_len;
+		int32_t L_3 = V_1;
+		if ((((int32_t)L_2) >= ((int32_t)L_3)))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_inBytes;
+		int32_t L_5 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___atBlock;
+		int32_t L_7 = __this->___atBlockPos;
+		int32_t L_8 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_4, L_5, (RuntimeArray*)L_6, L_7, L_8, NULL);
+		int32_t L_9 = __this->___atBlockPos;
+		int32_t L_10 = ___2_len;
+		__this->___atBlockPos = ((int32_t)il2cpp_codegen_add(L_9, L_10));
+		return;
+	}
+
+IL_0040:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___0_inBytes;
+		int32_t L_12 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___atBlock;
+		int32_t L_14 = __this->___atBlockPos;
+		int32_t L_15 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_11, L_12, (RuntimeArray*)L_13, L_14, L_15, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = __this->___atBlock;
+		GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85(__this, L_16, L_17, NULL);
+		uint64_t L_18 = __this->___atLength;
+		__this->___atLength = ((int64_t)il2cpp_codegen_add((int64_t)L_18, ((int64_t)((int32_t)16))));
+		int32_t L_19 = ___1_inOff;
+		int32_t L_20 = V_1;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_19, L_20));
+		int32_t L_21 = ___2_len;
+		int32_t L_22 = V_1;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_21, L_22));
+	}
+
+IL_0080:
+	{
+		int32_t L_23 = ___1_inOff;
+		int32_t L_24 = ___2_len;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_23, L_24)), ((int32_t)16)));
+		goto IL_00ad;
+	}
+
+IL_0089:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = ___0_inBytes;
+		int32_t L_27 = ___1_inOff;
+		GcmBlockCipher_gHASHBlock_m5454BC6A108978F123F4E337E3267F570D9C04E4(__this, L_25, L_26, L_27, NULL);
+		uint64_t L_28 = __this->___atLength;
+		__this->___atLength = ((int64_t)il2cpp_codegen_add((int64_t)L_28, ((int64_t)((int32_t)16))));
+		int32_t L_29 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_29, ((int32_t)16)));
+	}
+
+IL_00ad:
+	{
+		int32_t L_30 = ___1_inOff;
+		int32_t L_31 = V_0;
+		if ((((int32_t)L_30) <= ((int32_t)L_31)))
+		{
+			goto IL_0089;
+		}
+	}
+	{
+		int32_t L_32 = V_0;
+		int32_t L_33 = ___1_inOff;
+		__this->___atBlockPos = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)16), L_32)), L_33));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = ___0_inBytes;
+		int32_t L_35 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = __this->___atBlock;
+		int32_t L_37 = __this->___atBlockPos;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_34, L_35, (RuntimeArray*)L_36, 0, L_37, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	{
+		uint64_t L_0 = __this->___atLength;
+		if ((!(((uint64_t)L_0) > ((uint64_t)((int64_t)0)))))
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___S_atPre;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_1, 0, (RuntimeArray*)L_2, 0, ((int32_t)16), NULL);
+		uint64_t L_3 = __this->___atLength;
+		__this->___atLengthPre = L_3;
+	}
+
+IL_002b:
+	{
+		int32_t L_4 = __this->___atBlockPos;
+		if ((((int32_t)L_4) <= ((int32_t)0)))
+		{
+			goto IL_0061;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___S_atPre;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___atBlock;
+		int32_t L_7 = __this->___atBlockPos;
+		GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0(__this, L_5, L_6, 0, L_7, NULL);
+		uint64_t L_8 = __this->___atLengthPre;
+		int32_t L_9 = __this->___atBlockPos;
+		__this->___atLengthPre = ((int64_t)il2cpp_codegen_add((int64_t)L_8, ((int64_t)(uint64_t)((uint32_t)L_9))));
+	}
+
+IL_0061:
+	{
+		uint64_t L_10 = __this->___atLengthPre;
+		if ((!(((uint64_t)L_10) > ((uint64_t)((int64_t)0)))))
+		{
+			goto IL_0080;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___S_atPre;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___S;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_11, 0, (RuntimeArray*)L_12, 0, ((int32_t)16), NULL);
+	}
+
+IL_0080:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_ProcessByte_mF71516108AE0B22631457B27B0A723FFE16DD8BD (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, uint8_t ___0_input, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___bufBlock;
+		int32_t L_1 = __this->___bufOff;
+		uint8_t L_2 = ___0_input;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_2);
+		int32_t L_3 = __this->___bufOff;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		int32_t L_4 = V_0;
+		__this->___bufOff = L_4;
+		int32_t L_5 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___bufBlock;
+		NullCheck(L_6);
+		if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)(((RuntimeArray*)L_6)->max_length))))))
+		{
+			goto IL_00d7;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___1_output;
+		int32_t L_8 = ___2_outOff;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_7, L_8, ((int32_t)16), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		uint32_t L_9 = __this->___blocksRemaining;
+		if (L_9)
+		{
+			goto IL_0053;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_10 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52398EFA68ACC6FAF0EB6C85C594D6112C3901C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_ProcessByte_mF71516108AE0B22631457B27B0A723FFE16DD8BD_RuntimeMethod_var)));
+	}
+
+IL_0053:
+	{
+		uint32_t L_11 = __this->___blocksRemaining;
+		__this->___blocksRemaining = ((int32_t)il2cpp_codegen_subtract((int32_t)L_11, 1));
+		uint64_t L_12 = __this->___totalLength;
+		if (L_12)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F(__this, NULL);
+	}
+
+IL_006f:
+	{
+		bool L_13 = __this->___forEncryption;
+		if (!L_13)
+		{
+			goto IL_008f;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___1_output;
+		int32_t L_16 = ___2_outOff;
+		GcmBlockCipher_EncryptBlock_mA498AF71CD70C6D2BF39B873C9FD4CF2713E7FE0(__this, L_14, 0, L_15, L_16, NULL);
+		__this->___bufOff = 0;
+		goto IL_00c4;
+	}
+
+IL_008f:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = ___1_output;
+		int32_t L_19 = ___2_outOff;
+		GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD(__this, L_17, 0, L_18, L_19, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___bufBlock;
+		int32_t L_22 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_20, ((int32_t)16), (RuntimeArray*)L_21, 0, L_22, NULL);
+		int32_t L_23 = __this->___macSize;
+		__this->___bufOff = L_23;
+	}
+
+IL_00c4:
+	{
+		uint64_t L_24 = __this->___totalLength;
+		__this->___totalLength = ((int64_t)il2cpp_codegen_add((int64_t)L_24, ((int64_t)((int32_t)16))));
+		return ((int32_t)16);
+	}
+
+IL_00d7:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_ProcessBytes_mADF31DEC7F3F6DF9C6BE77438CBAC6F8712F3299 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	uint32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	uint32_t V_8 = 0;
+	{
+		GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = ___2_len;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		int32_t L_3 = __this->___bufOff;
+		int32_t L_4 = ___2_len;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		bool L_5 = __this->___forEncryption;
+		if (!L_5)
+		{
+			goto IL_014f;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		V_0 = ((int32_t)(L_6&((int32_t)-16)));
+		int32_t L_7 = V_0;
+		if ((((int32_t)L_7) <= ((int32_t)0)))
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___3_output;
+		int32_t L_9 = ___4_outOff;
+		int32_t L_10 = V_0;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_8, L_9, L_10, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_11 = V_0;
+		V_3 = ((int32_t)((uint32_t)L_11>>4));
+		uint32_t L_12 = __this->___blocksRemaining;
+		uint32_t L_13 = V_3;
+		if ((!(((uint32_t)L_12) < ((uint32_t)L_13))))
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_14 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_14, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52398EFA68ACC6FAF0EB6C85C594D6112C3901C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_ProcessBytes_mADF31DEC7F3F6DF9C6BE77438CBAC6F8712F3299_RuntimeMethod_var)));
+	}
+
+IL_0057:
+	{
+		uint32_t L_15 = __this->___blocksRemaining;
+		uint32_t L_16 = V_3;
+		__this->___blocksRemaining = ((int32_t)il2cpp_codegen_subtract((int32_t)L_15, (int32_t)L_16));
+		uint64_t L_17 = __this->___totalLength;
+		if (L_17)
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F(__this, NULL);
+	}
+
+IL_0073:
+	{
+		int32_t L_18 = __this->___bufOff;
+		if ((((int32_t)L_18) <= ((int32_t)0)))
+		{
+			goto IL_00e9;
+		}
+	}
+	{
+		int32_t L_19 = __this->___bufOff;
+		V_4 = ((int32_t)il2cpp_codegen_subtract(((int32_t)16), L_19));
+		int32_t L_20 = ___2_len;
+		int32_t L_21 = V_4;
+		if ((((int32_t)L_20) >= ((int32_t)L_21)))
+		{
+			goto IL_00b0;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_input;
+		int32_t L_23 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___bufBlock;
+		int32_t L_25 = __this->___bufOff;
+		int32_t L_26 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_22, L_23, (RuntimeArray*)L_24, L_25, L_26, NULL);
+		int32_t L_27 = __this->___bufOff;
+		int32_t L_28 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_27, L_28));
+		return 0;
+	}
+
+IL_00b0:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = ___0_input;
+		int32_t L_30 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = __this->___bufBlock;
+		int32_t L_32 = __this->___bufOff;
+		int32_t L_33 = V_4;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_29, L_30, (RuntimeArray*)L_31, L_32, L_33, NULL);
+		int32_t L_34 = ___1_inOff;
+		int32_t L_35 = V_4;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_34, L_35));
+		int32_t L_36 = ___2_len;
+		int32_t L_37 = V_4;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_36, L_37));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = ___3_output;
+		int32_t L_40 = ___4_outOff;
+		GcmBlockCipher_EncryptBlock_mA498AF71CD70C6D2BF39B873C9FD4CF2713E7FE0(__this, L_38, 0, L_39, L_40, NULL);
+		int32_t L_41 = ___4_outOff;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_41, ((int32_t)16)));
+	}
+
+IL_00e9:
+	{
+		int32_t L_42 = ___1_inOff;
+		int32_t L_43 = ___2_len;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_42, L_43)), ((int32_t)16)));
+		int32_t L_44 = V_1;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_44, ((int32_t)16)));
+		goto IL_0110;
+	}
+
+IL_00f7:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = ___0_input;
+		int32_t L_46 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = ___3_output;
+		int32_t L_48 = ___4_outOff;
+		GcmBlockCipher_EncryptBlocks2_mAA72B95834097C8A52B54461374FE2FA240A8B62(__this, L_45, L_46, L_47, L_48, NULL);
+		int32_t L_49 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_49, ((int32_t)32)));
+		int32_t L_50 = ___4_outOff;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_50, ((int32_t)32)));
+	}
+
+IL_0110:
+	{
+		int32_t L_51 = ___1_inOff;
+		int32_t L_52 = V_2;
+		if ((((int32_t)L_51) <= ((int32_t)L_52)))
+		{
+			goto IL_00f7;
+		}
+	}
+	{
+		int32_t L_53 = ___1_inOff;
+		int32_t L_54 = V_1;
+		if ((((int32_t)L_53) > ((int32_t)L_54)))
+		{
+			goto IL_012a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = ___0_input;
+		int32_t L_56 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_57 = ___3_output;
+		int32_t L_58 = ___4_outOff;
+		GcmBlockCipher_EncryptBlock_mA498AF71CD70C6D2BF39B873C9FD4CF2713E7FE0(__this, L_55, L_56, L_57, L_58, NULL);
+		int32_t L_59 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_59, ((int32_t)16)));
+	}
+
+IL_012a:
+	{
+		int32_t L_60 = V_1;
+		int32_t L_61 = ___1_inOff;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)16), L_60)), L_61));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = ___0_input;
+		int32_t L_63 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_64 = __this->___bufBlock;
+		int32_t L_65 = __this->___bufOff;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_62, L_63, (RuntimeArray*)L_64, 0, L_65, NULL);
+		goto IL_0321;
+	}
+
+IL_014f:
+	{
+		int32_t L_66 = V_0;
+		int32_t L_67 = __this->___macSize;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_66, L_67));
+		int32_t L_68 = V_0;
+		V_0 = ((int32_t)(L_68&((int32_t)-16)));
+		int32_t L_69 = V_0;
+		if ((((int32_t)L_69) <= ((int32_t)0)))
+		{
+			goto IL_01a7;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = ___3_output;
+		int32_t L_71 = ___4_outOff;
+		int32_t L_72 = V_0;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_70, L_71, L_72, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_73 = V_0;
+		V_8 = ((int32_t)((uint32_t)L_73>>4));
+		uint32_t L_74 = __this->___blocksRemaining;
+		uint32_t L_75 = V_8;
+		if ((!(((uint32_t)L_74) < ((uint32_t)L_75))))
+		{
+			goto IL_018a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_76 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_76, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52398EFA68ACC6FAF0EB6C85C594D6112C3901C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_76, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_ProcessBytes_mADF31DEC7F3F6DF9C6BE77438CBAC6F8712F3299_RuntimeMethod_var)));
+	}
+
+IL_018a:
+	{
+		uint32_t L_77 = __this->___blocksRemaining;
+		uint32_t L_78 = V_8;
+		__this->___blocksRemaining = ((int32_t)il2cpp_codegen_subtract((int32_t)L_77, (int32_t)L_78));
+		uint64_t L_79 = __this->___totalLength;
+		if (L_79)
+		{
+			goto IL_01a7;
+		}
+	}
+	{
+		GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F(__this, NULL);
+	}
+
+IL_01a7:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = __this->___bufBlock;
+		NullCheck(L_80);
+		int32_t L_81 = __this->___bufOff;
+		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_80)->max_length)), L_81));
+		int32_t L_82 = ___2_len;
+		int32_t L_83 = V_5;
+		if ((((int32_t)L_82) >= ((int32_t)L_83)))
+		{
+			goto IL_01e1;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_84 = ___0_input;
+		int32_t L_85 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = __this->___bufBlock;
+		int32_t L_87 = __this->___bufOff;
+		int32_t L_88 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_84, L_85, (RuntimeArray*)L_86, L_87, L_88, NULL);
+		int32_t L_89 = __this->___bufOff;
+		int32_t L_90 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_89, L_90));
+		return 0;
+	}
+
+IL_01e1:
+	{
+		int32_t L_91 = __this->___bufOff;
+		if ((((int32_t)L_91) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0270;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_92 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_93 = ___3_output;
+		int32_t L_94 = ___4_outOff;
+		GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD(__this, L_92, 0, L_93, L_94, NULL);
+		int32_t L_95 = ___4_outOff;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_95, ((int32_t)16)));
+		int32_t L_96 = __this->___bufOff;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_subtract(L_96, ((int32_t)16)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_97 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_98 = __this->___bufBlock;
+		int32_t L_99 = __this->___bufOff;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_97, ((int32_t)16), (RuntimeArray*)L_98, 0, L_99, NULL);
+		int32_t L_100 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_100, ((int32_t)16)));
+		int32_t L_101 = ___2_len;
+		int32_t L_102 = V_5;
+		if ((((int32_t)L_101) >= ((int32_t)L_102)))
+		{
+			goto IL_0270;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_103 = ___0_input;
+		int32_t L_104 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_105 = __this->___bufBlock;
+		int32_t L_106 = __this->___bufOff;
+		int32_t L_107 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_103, L_104, (RuntimeArray*)L_105, L_106, L_107, NULL);
+		int32_t L_108 = __this->___bufOff;
+		int32_t L_109 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_108, L_109));
+		uint64_t L_110 = __this->___totalLength;
+		__this->___totalLength = ((int64_t)il2cpp_codegen_add((int64_t)L_110, ((int64_t)((int32_t)16))));
+		return ((int32_t)16);
+	}
+
+IL_0270:
+	{
+		int32_t L_111 = ___1_inOff;
+		int32_t L_112 = ___2_len;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_113 = __this->___bufBlock;
+		NullCheck(L_113);
+		V_6 = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(L_111, L_112)), ((int32_t)(((RuntimeArray*)L_113)->max_length))));
+		int32_t L_114 = V_6;
+		V_7 = ((int32_t)il2cpp_codegen_subtract(L_114, ((int32_t)16)));
+		int32_t L_115 = __this->___bufOff;
+		V_5 = ((int32_t)il2cpp_codegen_subtract(((int32_t)16), L_115));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_116 = ___0_input;
+		int32_t L_117 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_118 = __this->___bufBlock;
+		int32_t L_119 = __this->___bufOff;
+		int32_t L_120 = V_5;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_116, L_117, (RuntimeArray*)L_118, L_119, L_120, NULL);
+		int32_t L_121 = ___1_inOff;
+		int32_t L_122 = V_5;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_121, L_122));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_123 = __this->___bufBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_124 = ___3_output;
+		int32_t L_125 = ___4_outOff;
+		GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD(__this, L_123, 0, L_124, L_125, NULL);
+		int32_t L_126 = ___4_outOff;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_126, ((int32_t)16)));
+		goto IL_02de;
+	}
+
+IL_02c5:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_127 = ___0_input;
+		int32_t L_128 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_129 = ___3_output;
+		int32_t L_130 = ___4_outOff;
+		GcmBlockCipher_DecryptBlocks2_mD3A809DB0F6392943F7CB62B3AFA16061B8637E6(__this, L_127, L_128, L_129, L_130, NULL);
+		int32_t L_131 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_131, ((int32_t)32)));
+		int32_t L_132 = ___4_outOff;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_132, ((int32_t)32)));
+	}
+
+IL_02de:
+	{
+		int32_t L_133 = ___1_inOff;
+		int32_t L_134 = V_7;
+		if ((((int32_t)L_133) <= ((int32_t)L_134)))
+		{
+			goto IL_02c5;
+		}
+	}
+	{
+		int32_t L_135 = ___1_inOff;
+		int32_t L_136 = V_6;
+		if ((((int32_t)L_135) > ((int32_t)L_136)))
+		{
+			goto IL_02fa;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_137 = ___0_input;
+		int32_t L_138 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_139 = ___3_output;
+		int32_t L_140 = ___4_outOff;
+		GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD(__this, L_137, L_138, L_139, L_140, NULL);
+		int32_t L_141 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_141, ((int32_t)16)));
+	}
+
+IL_02fa:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_142 = __this->___bufBlock;
+		NullCheck(L_142);
+		int32_t L_143 = V_6;
+		int32_t L_144 = ___1_inOff;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)(((RuntimeArray*)L_142)->max_length)), L_143)), L_144));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_145 = ___0_input;
+		int32_t L_146 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_147 = __this->___bufBlock;
+		int32_t L_148 = __this->___bufOff;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_145, L_146, (RuntimeArray*)L_147, 0, L_148, NULL);
+	}
+
+IL_0321:
+	{
+		uint64_t L_149 = __this->___totalLength;
+		int32_t L_150 = V_0;
+		__this->___totalLength = ((int64_t)il2cpp_codegen_add((int64_t)L_149, ((int64_t)(uint64_t)((uint32_t)L_150))));
+		int32_t L_151 = V_0;
+		return L_151;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmBlockCipher_DoFinal_m348CDCF40E8C538160E78E384E61ECA092BC0E9E (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmExponentiator_t33202BBD911B38EFEEE649502D2BC5E8912BAC7E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	int32_t V_3 = 0;
+	int64_t V_4 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_5 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_6 = NULL;
+	{
+		GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B(__this, NULL);
+		int32_t L_0 = __this->___bufOff;
+		V_0 = L_0;
+		bool L_1 = __this->___forEncryption;
+		if (!L_1)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_output;
+		int32_t L_3 = ___1_outOff;
+		int32_t L_4 = V_0;
+		int32_t L_5 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_2, L_3, ((int32_t)il2cpp_codegen_add(L_4, L_5)), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		goto IL_0055;
+	}
+
+IL_002b:
+	{
+		int32_t L_6 = V_0;
+		int32_t L_7 = __this->___macSize;
+		if ((((int32_t)L_6) >= ((int32_t)L_7)))
+		{
+			goto IL_003f;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_8 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4901277BD17A5B2F9FD51DCD98D6CE81842202C4)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_DoFinal_m348CDCF40E8C538160E78E384E61ECA092BC0E9E_RuntimeMethod_var)));
+	}
+
+IL_003f:
+	{
+		int32_t L_9 = V_0;
+		int32_t L_10 = __this->___macSize;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_9, L_10));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___0_output;
+		int32_t L_12 = ___1_outOff;
+		int32_t L_13 = V_0;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_11, L_12, L_13, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+	}
+
+IL_0055:
+	{
+		uint64_t L_14 = __this->___totalLength;
+		if (L_14)
+		{
+			goto IL_0063;
+		}
+	}
+	{
+		GcmBlockCipher_InitCipher_mC63177A9639E5169D03494117754906DEF93C37F(__this, NULL);
+	}
+
+IL_0063:
+	{
+		int32_t L_15 = V_0;
+		if ((((int32_t)L_15) <= ((int32_t)0)))
+		{
+			goto IL_0098;
+		}
+	}
+	{
+		uint32_t L_16 = __this->___blocksRemaining;
+		if (L_16)
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_17 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_17, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral52398EFA68ACC6FAF0EB6C85C594D6112C3901C6)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_DoFinal_m348CDCF40E8C538160E78E384E61ECA092BC0E9E_RuntimeMethod_var)));
+	}
+
+IL_007a:
+	{
+		uint32_t L_18 = __this->___blocksRemaining;
+		__this->___blocksRemaining = ((int32_t)il2cpp_codegen_subtract((int32_t)L_18, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___bufBlock;
+		int32_t L_20 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = ___0_output;
+		int32_t L_22 = ___1_outOff;
+		GcmBlockCipher_ProcessPartial_m80A97DC72BD24EF483D57C2C181F7BA93C72BF52(__this, L_19, 0, L_20, L_21, L_22, NULL);
+	}
+
+IL_0098:
+	{
+		uint64_t L_23 = __this->___atLength;
+		int32_t L_24 = __this->___atBlockPos;
+		__this->___atLength = ((int64_t)il2cpp_codegen_add((int64_t)L_23, ((int64_t)(uint64_t)((uint32_t)L_24))));
+		uint64_t L_25 = __this->___atLength;
+		uint64_t L_26 = __this->___atLengthPre;
+		if ((!(((uint64_t)L_25) > ((uint64_t)L_26))))
+		{
+			goto IL_0165;
+		}
+	}
+	{
+		int32_t L_27 = __this->___atBlockPos;
+		if ((((int32_t)L_27) <= ((int32_t)0)))
+		{
+			goto IL_00df;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___atBlock;
+		int32_t L_30 = __this->___atBlockPos;
+		GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0(__this, L_28, L_29, 0, L_30, NULL);
+	}
+
+IL_00df:
+	{
+		uint64_t L_31 = __this->___atLengthPre;
+		if ((!(((uint64_t)L_31) > ((uint64_t)((int64_t)0)))))
+		{
+			goto IL_00fa;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = __this->___S_atPre;
+		GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8(L_32, L_33, NULL);
+	}
+
+IL_00fa:
+	{
+		uint64_t L_34 = __this->___totalLength;
+		V_4 = ((int64_t)((uint64_t)((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_multiply((int64_t)L_34, ((int64_t)8))), ((int64_t)((int32_t)127))))>>7));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_5 = L_35;
+		RuntimeObject* L_36 = __this->___exp;
+		if (L_36)
+		{
+			goto IL_0138;
+		}
+	}
+	{
+		BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B* L_37 = (BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B*)il2cpp_codegen_object_new(BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B_il2cpp_TypeInfo_var);
+		BasicGcmExponentiator__ctor_m0F59EEF1F4E6D82DF2936441BB8C0656A426F633(L_37, NULL);
+		__this->___exp = L_37;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___exp), (void*)L_37);
+		RuntimeObject* L_38 = __this->___exp;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = __this->___H;
+		NullCheck(L_38);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(0, IGcmExponentiator_t33202BBD911B38EFEEE649502D2BC5E8912BAC7E_il2cpp_TypeInfo_var, L_38, L_39);
+	}
+
+IL_0138:
+	{
+		RuntimeObject* L_40 = __this->___exp;
+		int64_t L_41 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = V_5;
+		NullCheck(L_40);
+		InterfaceActionInvoker2< int64_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmExponentiator_t33202BBD911B38EFEEE649502D2BC5E8912BAC7E_il2cpp_TypeInfo_var, L_40, L_41, L_42);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___S_at;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = V_5;
+		GcmUtilities_Multiply_mE077DD04BF23DA843379FD1246A71E2CE0AF9C9B(L_43, L_44, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = __this->___S;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = __this->___S_at;
+		GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8(L_45, L_46, NULL);
+	}
+
+IL_0165:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_1 = L_47;
+		uint64_t L_48 = __this->___atLength;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = V_1;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(((int64_t)il2cpp_codegen_multiply((int64_t)L_48, ((int64_t)8))), L_49, 0, NULL);
+		uint64_t L_50 = __this->___totalLength;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = V_1;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(((int64_t)il2cpp_codegen_multiply((int64_t)L_50, ((int64_t)8))), L_51, 8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_52 = __this->___S;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_53 = V_1;
+		GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85(__this, L_52, L_53, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_2 = L_54;
+		RuntimeObject* L_55 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___J0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_57 = V_2;
+		NullCheck(L_55);
+		int32_t L_58;
+		L_58 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_55, L_56, 0, L_57, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = __this->___S;
+		GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8(L_59, L_60, NULL);
+		int32_t L_61 = V_0;
+		V_3 = L_61;
+		int32_t L_62 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_62);
+		__this->___macBlock = L_63;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)L_63);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_64 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = __this->___macBlock;
+		int32_t L_66 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_64, 0, (RuntimeArray*)L_65, 0, L_66, NULL);
+		bool L_67 = __this->___forEncryption;
+		if (!L_67)
+		{
+			goto IL_0218;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_68 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_69 = ___0_output;
+		int32_t L_70 = ___1_outOff;
+		int32_t L_71 = __this->___bufOff;
+		int32_t L_72 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_68, 0, (RuntimeArray*)L_69, ((int32_t)il2cpp_codegen_add(L_70, L_71)), L_72, NULL);
+		int32_t L_73 = V_3;
+		int32_t L_74 = __this->___macSize;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_73, L_74));
+		goto IL_0254;
+	}
+
+IL_0218:
+	{
+		int32_t L_75 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_75);
+		V_6 = L_76;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___bufBlock;
+		int32_t L_78 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_79 = V_6;
+		int32_t L_80 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_77, L_78, (RuntimeArray*)L_79, 0, L_80, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_82 = V_6;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_83;
+		L_83 = Arrays_FixedTimeEquals_mF8AB839AD67FB321705BB75A4ED5D92868CDD155(L_81, L_82, NULL);
+		if (L_83)
+		{
+			goto IL_0254;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_84 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_84, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral07057C293AF5E36D3E606C18B5D474CAE01DB34A)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_84, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_DoFinal_m348CDCF40E8C538160E78E384E61ECA092BC0E9E_RuntimeMethod_var)));
+	}
+
+IL_0254:
+	{
+		GcmBlockCipher_Reset_m99762D833AFD5DA8461B4F11FF1855DB44B1C7C4(__this, (bool)0, NULL);
+		int32_t L_85 = V_3;
+		return L_85;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_Reset_m1C9ED84EB275C4D3BFF8E2222D1839CE77DD314C (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	{
+		GcmBlockCipher_Reset_m99762D833AFD5DA8461B4F11FF1855DB44B1C7C4(__this, (bool)1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_Reset_m99762D833AFD5DA8461B4F11FF1855DB44B1C7C4 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, bool ___0_clearMac, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S), (void*)L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S_at = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S_at), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___S_atPre = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___S_atPre), (void*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___atBlock = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___atBlock), (void*)L_3);
+		__this->___atBlockPos = 0;
+		__this->___atLength = ((int64_t)0);
+		__this->___atLengthPre = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___J0;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_4, NULL);
+		__this->___counter = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___counter), (void*)L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___counter;
+		uint32_t L_7;
+		L_7 = Pack_BE_To_UInt32_m7BB954A45138AE7773B725CA6F225ED43105C172(L_6, ((int32_t)12), NULL);
+		__this->___counter32 = L_7;
+		__this->___blocksRemaining = ((int32_t)-2);
+		__this->___bufOff = 0;
+		__this->___totalLength = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___bufBlock;
+		if (!L_8)
+		{
+			goto IL_009a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___bufBlock;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_9, (uint8_t)0, NULL);
+	}
+
+IL_009a:
+	{
+		bool L_10 = ___0_clearMac;
+		if (!L_10)
+		{
+			goto IL_00a4;
+		}
+	}
+	{
+		__this->___macBlock = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+	}
+
+IL_00a4:
+	{
+		bool L_11 = __this->___forEncryption;
+		if (!L_11)
+		{
+			goto IL_00b4;
+		}
+	}
+	{
+		__this->___initialised = (bool)0;
+		return;
+	}
+
+IL_00b4:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___initialAssociatedText;
+		if (!L_12)
+		{
+			goto IL_00d1;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___initialAssociatedText;
+		NullCheck(L_14);
+		GcmBlockCipher_ProcessAadBytes_mC342C6C31F1F937F588362A8537797136C34AF90(__this, L_13, 0, ((int32_t)(((RuntimeArray*)L_14)->max_length)), NULL);
+	}
+
+IL_00d1:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_DecryptBlock_m6E0AF8065BAAAC5535738C6A4451F841D92322BD (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	uint8_t V_3 = 0x0;
+	uint8_t V_4 = 0x0;
+	uint8_t V_5 = 0x0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_1, NULL);
+		V_1 = 0;
+		goto IL_00c8;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_inBuf;
+		int32_t L_3 = ___1_inOff;
+		int32_t L_4 = V_1;
+		NullCheck(L_2);
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		uint8_t L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		V_2 = L_6;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_inBuf;
+		int32_t L_8 = ___1_inOff;
+		int32_t L_9 = V_1;
+		NullCheck(L_7);
+		int32_t L_10 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_8, L_9)), 1));
+		uint8_t L_11 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_3 = L_11;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ___0_inBuf;
+		int32_t L_13 = ___1_inOff;
+		int32_t L_14 = V_1;
+		NullCheck(L_12);
+		int32_t L_15 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_13, L_14)), 2));
+		uint8_t L_16 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		V_4 = L_16;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_inBuf;
+		int32_t L_18 = ___1_inOff;
+		int32_t L_19 = V_1;
+		NullCheck(L_17);
+		int32_t L_20 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_18, L_19)), 3));
+		uint8_t L_21 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		V_5 = L_21;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = __this->___S;
+		int32_t L_23 = V_1;
+		NullCheck(L_22);
+		uint8_t* L_24 = ((L_22)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_23)));
+		int32_t L_25 = *((uint8_t*)L_24);
+		uint8_t L_26 = V_2;
+		*((int8_t*)L_24) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_25^(int32_t)L_26)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___S;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		uint8_t* L_29 = ((L_27)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_28, 1)))));
+		int32_t L_30 = *((uint8_t*)L_29);
+		uint8_t L_31 = V_3;
+		*((int8_t*)L_29) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_30^(int32_t)L_31)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___S;
+		int32_t L_33 = V_1;
+		NullCheck(L_32);
+		uint8_t* L_34 = ((L_32)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_33, 2)))));
+		int32_t L_35 = *((uint8_t*)L_34);
+		uint8_t L_36 = V_4;
+		*((int8_t*)L_34) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_35^(int32_t)L_36)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_37 = __this->___S;
+		int32_t L_38 = V_1;
+		NullCheck(L_37);
+		uint8_t* L_39 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_38, 3)))));
+		int32_t L_40 = *((uint8_t*)L_39);
+		uint8_t L_41 = V_5;
+		*((int8_t*)L_39) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_40^(int32_t)L_41)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = ___2_outBuf;
+		int32_t L_43 = ___3_outOff;
+		int32_t L_44 = V_1;
+		uint8_t L_45 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = V_0;
+		int32_t L_47 = V_1;
+		NullCheck(L_46);
+		int32_t L_48 = L_47;
+		uint8_t L_49 = (L_46)->GetAt(static_cast<il2cpp_array_size_t>(L_48));
+		NullCheck(L_42);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_43, L_44))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_45^(int32_t)L_49))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = ___2_outBuf;
+		int32_t L_51 = ___3_outOff;
+		int32_t L_52 = V_1;
+		uint8_t L_53 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = V_0;
+		int32_t L_55 = V_1;
+		NullCheck(L_54);
+		int32_t L_56 = ((int32_t)il2cpp_codegen_add(L_55, 1));
+		uint8_t L_57 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_56));
+		NullCheck(L_50);
+		(L_50)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_51, L_52)), 1))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_53^(int32_t)L_57))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = ___2_outBuf;
+		int32_t L_59 = ___3_outOff;
+		int32_t L_60 = V_1;
+		uint8_t L_61 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = V_0;
+		int32_t L_63 = V_1;
+		NullCheck(L_62);
+		int32_t L_64 = ((int32_t)il2cpp_codegen_add(L_63, 2));
+		uint8_t L_65 = (L_62)->GetAt(static_cast<il2cpp_array_size_t>(L_64));
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_59, L_60)), 2))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_61^(int32_t)L_65))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66 = ___2_outBuf;
+		int32_t L_67 = ___3_outOff;
+		int32_t L_68 = V_1;
+		uint8_t L_69 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = V_0;
+		int32_t L_71 = V_1;
+		NullCheck(L_70);
+		int32_t L_72 = ((int32_t)il2cpp_codegen_add(L_71, 3));
+		uint8_t L_73 = (L_70)->GetAt(static_cast<il2cpp_array_size_t>(L_72));
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_67, L_68)), 3))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_69^(int32_t)L_73))));
+		int32_t L_74 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_74, 4));
+	}
+
+IL_00c8:
+	{
+		int32_t L_75 = V_1;
+		if ((((int32_t)L_75) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		RuntimeObject* L_76 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___S;
+		NullCheck(L_76);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_76, L_77);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_DecryptBlocks2_mD3A809DB0F6392943F7CB62B3AFA16061B8637E6 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	uint8_t V_3 = 0x0;
+	uint8_t V_4 = 0x0;
+	uint8_t V_5 = 0x0;
+	int32_t V_6 = 0;
+	uint8_t V_7 = 0x0;
+	uint8_t V_8 = 0x0;
+	uint8_t V_9 = 0x0;
+	uint8_t V_10 = 0x0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_1, NULL);
+		V_1 = 0;
+		goto IL_00c8;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_inBuf;
+		int32_t L_3 = ___1_inOff;
+		int32_t L_4 = V_1;
+		NullCheck(L_2);
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		uint8_t L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		V_2 = L_6;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_inBuf;
+		int32_t L_8 = ___1_inOff;
+		int32_t L_9 = V_1;
+		NullCheck(L_7);
+		int32_t L_10 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_8, L_9)), 1));
+		uint8_t L_11 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_3 = L_11;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ___0_inBuf;
+		int32_t L_13 = ___1_inOff;
+		int32_t L_14 = V_1;
+		NullCheck(L_12);
+		int32_t L_15 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_13, L_14)), 2));
+		uint8_t L_16 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		V_4 = L_16;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_inBuf;
+		int32_t L_18 = ___1_inOff;
+		int32_t L_19 = V_1;
+		NullCheck(L_17);
+		int32_t L_20 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_18, L_19)), 3));
+		uint8_t L_21 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		V_5 = L_21;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = __this->___S;
+		int32_t L_23 = V_1;
+		NullCheck(L_22);
+		uint8_t* L_24 = ((L_22)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_23)));
+		int32_t L_25 = *((uint8_t*)L_24);
+		uint8_t L_26 = V_2;
+		*((int8_t*)L_24) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_25^(int32_t)L_26)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___S;
+		int32_t L_28 = V_1;
+		NullCheck(L_27);
+		uint8_t* L_29 = ((L_27)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_28, 1)))));
+		int32_t L_30 = *((uint8_t*)L_29);
+		uint8_t L_31 = V_3;
+		*((int8_t*)L_29) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_30^(int32_t)L_31)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___S;
+		int32_t L_33 = V_1;
+		NullCheck(L_32);
+		uint8_t* L_34 = ((L_32)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_33, 2)))));
+		int32_t L_35 = *((uint8_t*)L_34);
+		uint8_t L_36 = V_4;
+		*((int8_t*)L_34) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_35^(int32_t)L_36)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_37 = __this->___S;
+		int32_t L_38 = V_1;
+		NullCheck(L_37);
+		uint8_t* L_39 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_38, 3)))));
+		int32_t L_40 = *((uint8_t*)L_39);
+		uint8_t L_41 = V_5;
+		*((int8_t*)L_39) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_40^(int32_t)L_41)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = ___2_outBuf;
+		int32_t L_43 = ___3_outOff;
+		int32_t L_44 = V_1;
+		uint8_t L_45 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = V_0;
+		int32_t L_47 = V_1;
+		NullCheck(L_46);
+		int32_t L_48 = L_47;
+		uint8_t L_49 = (L_46)->GetAt(static_cast<il2cpp_array_size_t>(L_48));
+		NullCheck(L_42);
+		(L_42)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_43, L_44))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_45^(int32_t)L_49))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = ___2_outBuf;
+		int32_t L_51 = ___3_outOff;
+		int32_t L_52 = V_1;
+		uint8_t L_53 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = V_0;
+		int32_t L_55 = V_1;
+		NullCheck(L_54);
+		int32_t L_56 = ((int32_t)il2cpp_codegen_add(L_55, 1));
+		uint8_t L_57 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_56));
+		NullCheck(L_50);
+		(L_50)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_51, L_52)), 1))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_53^(int32_t)L_57))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = ___2_outBuf;
+		int32_t L_59 = ___3_outOff;
+		int32_t L_60 = V_1;
+		uint8_t L_61 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = V_0;
+		int32_t L_63 = V_1;
+		NullCheck(L_62);
+		int32_t L_64 = ((int32_t)il2cpp_codegen_add(L_63, 2));
+		uint8_t L_65 = (L_62)->GetAt(static_cast<il2cpp_array_size_t>(L_64));
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_59, L_60)), 2))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_61^(int32_t)L_65))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66 = ___2_outBuf;
+		int32_t L_67 = ___3_outOff;
+		int32_t L_68 = V_1;
+		uint8_t L_69 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = V_0;
+		int32_t L_71 = V_1;
+		NullCheck(L_70);
+		int32_t L_72 = ((int32_t)il2cpp_codegen_add(L_71, 3));
+		uint8_t L_73 = (L_70)->GetAt(static_cast<il2cpp_array_size_t>(L_72));
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_67, L_68)), 3))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_69^(int32_t)L_73))));
+		int32_t L_74 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_74, 4));
+	}
+
+IL_00c8:
+	{
+		int32_t L_75 = V_1;
+		if ((((int32_t)L_75) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		RuntimeObject* L_76 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___S;
+		NullCheck(L_76);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_76, L_77);
+		int32_t L_78 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_78, ((int32_t)16)));
+		int32_t L_79 = ___3_outOff;
+		___3_outOff = ((int32_t)il2cpp_codegen_add(L_79, ((int32_t)16)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_80, NULL);
+		V_6 = 0;
+		goto IL_01c7;
+	}
+
+IL_00fd:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = ___0_inBuf;
+		int32_t L_82 = ___1_inOff;
+		int32_t L_83 = V_6;
+		NullCheck(L_81);
+		int32_t L_84 = ((int32_t)il2cpp_codegen_add(L_82, L_83));
+		uint8_t L_85 = (L_81)->GetAt(static_cast<il2cpp_array_size_t>(L_84));
+		V_7 = L_85;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = ___0_inBuf;
+		int32_t L_87 = ___1_inOff;
+		int32_t L_88 = V_6;
+		NullCheck(L_86);
+		int32_t L_89 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_87, L_88)), 1));
+		uint8_t L_90 = (L_86)->GetAt(static_cast<il2cpp_array_size_t>(L_89));
+		V_8 = L_90;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_91 = ___0_inBuf;
+		int32_t L_92 = ___1_inOff;
+		int32_t L_93 = V_6;
+		NullCheck(L_91);
+		int32_t L_94 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_92, L_93)), 2));
+		uint8_t L_95 = (L_91)->GetAt(static_cast<il2cpp_array_size_t>(L_94));
+		V_9 = L_95;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_96 = ___0_inBuf;
+		int32_t L_97 = ___1_inOff;
+		int32_t L_98 = V_6;
+		NullCheck(L_96);
+		int32_t L_99 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_97, L_98)), 3));
+		uint8_t L_100 = (L_96)->GetAt(static_cast<il2cpp_array_size_t>(L_99));
+		V_10 = L_100;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_101 = __this->___S;
+		int32_t L_102 = V_6;
+		NullCheck(L_101);
+		uint8_t* L_103 = ((L_101)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_102)));
+		int32_t L_104 = *((uint8_t*)L_103);
+		uint8_t L_105 = V_7;
+		*((int8_t*)L_103) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_104^(int32_t)L_105)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_106 = __this->___S;
+		int32_t L_107 = V_6;
+		NullCheck(L_106);
+		uint8_t* L_108 = ((L_106)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_107, 1)))));
+		int32_t L_109 = *((uint8_t*)L_108);
+		uint8_t L_110 = V_8;
+		*((int8_t*)L_108) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_109^(int32_t)L_110)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_111 = __this->___S;
+		int32_t L_112 = V_6;
+		NullCheck(L_111);
+		uint8_t* L_113 = ((L_111)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_112, 2)))));
+		int32_t L_114 = *((uint8_t*)L_113);
+		uint8_t L_115 = V_9;
+		*((int8_t*)L_113) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_114^(int32_t)L_115)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_116 = __this->___S;
+		int32_t L_117 = V_6;
+		NullCheck(L_116);
+		uint8_t* L_118 = ((L_116)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_117, 3)))));
+		int32_t L_119 = *((uint8_t*)L_118);
+		uint8_t L_120 = V_10;
+		*((int8_t*)L_118) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_119^(int32_t)L_120)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_121 = ___2_outBuf;
+		int32_t L_122 = ___3_outOff;
+		int32_t L_123 = V_6;
+		uint8_t L_124 = V_7;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_125 = V_0;
+		int32_t L_126 = V_6;
+		NullCheck(L_125);
+		int32_t L_127 = L_126;
+		uint8_t L_128 = (L_125)->GetAt(static_cast<il2cpp_array_size_t>(L_127));
+		NullCheck(L_121);
+		(L_121)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_122, L_123))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_124^(int32_t)L_128))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_129 = ___2_outBuf;
+		int32_t L_130 = ___3_outOff;
+		int32_t L_131 = V_6;
+		uint8_t L_132 = V_8;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_133 = V_0;
+		int32_t L_134 = V_6;
+		NullCheck(L_133);
+		int32_t L_135 = ((int32_t)il2cpp_codegen_add(L_134, 1));
+		uint8_t L_136 = (L_133)->GetAt(static_cast<il2cpp_array_size_t>(L_135));
+		NullCheck(L_129);
+		(L_129)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_130, L_131)), 1))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_132^(int32_t)L_136))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_137 = ___2_outBuf;
+		int32_t L_138 = ___3_outOff;
+		int32_t L_139 = V_6;
+		uint8_t L_140 = V_9;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_141 = V_0;
+		int32_t L_142 = V_6;
+		NullCheck(L_141);
+		int32_t L_143 = ((int32_t)il2cpp_codegen_add(L_142, 2));
+		uint8_t L_144 = (L_141)->GetAt(static_cast<il2cpp_array_size_t>(L_143));
+		NullCheck(L_137);
+		(L_137)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_138, L_139)), 2))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_140^(int32_t)L_144))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_145 = ___2_outBuf;
+		int32_t L_146 = ___3_outOff;
+		int32_t L_147 = V_6;
+		uint8_t L_148 = V_10;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_149 = V_0;
+		int32_t L_150 = V_6;
+		NullCheck(L_149);
+		int32_t L_151 = ((int32_t)il2cpp_codegen_add(L_150, 3));
+		uint8_t L_152 = (L_149)->GetAt(static_cast<il2cpp_array_size_t>(L_151));
+		NullCheck(L_145);
+		(L_145)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_146, L_147)), 3))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_148^(int32_t)L_152))));
+		int32_t L_153 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_153, 4));
+	}
+
+IL_01c7:
+	{
+		int32_t L_154 = V_6;
+		if ((((int32_t)L_154) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_00fd;
+		}
+	}
+	{
+		RuntimeObject* L_155 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_156 = __this->___S;
+		NullCheck(L_155);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_155, L_156);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_EncryptBlock_mA498AF71CD70C6D2BF39B873C9FD4CF2713E7FE0 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	uint8_t V_3 = 0x0;
+	uint8_t V_4 = 0x0;
+	uint8_t V_5 = 0x0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_1, NULL);
+		V_1 = 0;
+		goto IL_00c8;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		uint8_t L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_inBuf;
+		int32_t L_7 = ___1_inOff;
+		int32_t L_8 = V_1;
+		NullCheck(L_6);
+		int32_t L_9 = ((int32_t)il2cpp_codegen_add(L_7, L_8));
+		uint8_t L_10 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		V_2 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_5^(int32_t)L_10)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_0;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		uint8_t L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___0_inBuf;
+		int32_t L_16 = ___1_inOff;
+		int32_t L_17 = V_1;
+		NullCheck(L_15);
+		int32_t L_18 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_16, L_17)), 1));
+		uint8_t L_19 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		V_3 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_14^(int32_t)L_19)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = V_0;
+		int32_t L_21 = V_1;
+		NullCheck(L_20);
+		int32_t L_22 = ((int32_t)il2cpp_codegen_add(L_21, 2));
+		uint8_t L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_inBuf;
+		int32_t L_25 = ___1_inOff;
+		int32_t L_26 = V_1;
+		NullCheck(L_24);
+		int32_t L_27 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_25, L_26)), 2));
+		uint8_t L_28 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		V_4 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_23^(int32_t)L_28)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = V_0;
+		int32_t L_30 = V_1;
+		NullCheck(L_29);
+		int32_t L_31 = ((int32_t)il2cpp_codegen_add(L_30, 3));
+		uint8_t L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = ___0_inBuf;
+		int32_t L_34 = ___1_inOff;
+		int32_t L_35 = V_1;
+		NullCheck(L_33);
+		int32_t L_36 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_34, L_35)), 3));
+		uint8_t L_37 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
+		V_5 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_32^(int32_t)L_37)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = __this->___S;
+		int32_t L_39 = V_1;
+		NullCheck(L_38);
+		uint8_t* L_40 = ((L_38)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_39)));
+		int32_t L_41 = *((uint8_t*)L_40);
+		uint8_t L_42 = V_2;
+		*((int8_t*)L_40) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_41^(int32_t)L_42)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___S;
+		int32_t L_44 = V_1;
+		NullCheck(L_43);
+		uint8_t* L_45 = ((L_43)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_44, 1)))));
+		int32_t L_46 = *((uint8_t*)L_45);
+		uint8_t L_47 = V_3;
+		*((int8_t*)L_45) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_46^(int32_t)L_47)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = __this->___S;
+		int32_t L_49 = V_1;
+		NullCheck(L_48);
+		uint8_t* L_50 = ((L_48)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_49, 2)))));
+		int32_t L_51 = *((uint8_t*)L_50);
+		uint8_t L_52 = V_4;
+		*((int8_t*)L_50) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_51^(int32_t)L_52)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_53 = __this->___S;
+		int32_t L_54 = V_1;
+		NullCheck(L_53);
+		uint8_t* L_55 = ((L_53)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_54, 3)))));
+		int32_t L_56 = *((uint8_t*)L_55);
+		uint8_t L_57 = V_5;
+		*((int8_t*)L_55) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_56^(int32_t)L_57)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = ___2_outBuf;
+		int32_t L_59 = ___3_outOff;
+		int32_t L_60 = V_1;
+		uint8_t L_61 = V_2;
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_59, L_60))), (uint8_t)L_61);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = ___2_outBuf;
+		int32_t L_63 = ___3_outOff;
+		int32_t L_64 = V_1;
+		uint8_t L_65 = V_3;
+		NullCheck(L_62);
+		(L_62)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_63, L_64)), 1))), (uint8_t)L_65);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66 = ___2_outBuf;
+		int32_t L_67 = ___3_outOff;
+		int32_t L_68 = V_1;
+		uint8_t L_69 = V_4;
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_67, L_68)), 2))), (uint8_t)L_69);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = ___2_outBuf;
+		int32_t L_71 = ___3_outOff;
+		int32_t L_72 = V_1;
+		uint8_t L_73 = V_5;
+		NullCheck(L_70);
+		(L_70)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_71, L_72)), 3))), (uint8_t)L_73);
+		int32_t L_74 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_74, 4));
+	}
+
+IL_00c8:
+	{
+		int32_t L_75 = V_1;
+		if ((((int32_t)L_75) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		RuntimeObject* L_76 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___S;
+		NullCheck(L_76);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_76, L_77);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_EncryptBlocks2_mAA72B95834097C8A52B54461374FE2FA240A8B62 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBuf, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBuf, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	uint8_t V_3 = 0x0;
+	uint8_t V_4 = 0x0;
+	uint8_t V_5 = 0x0;
+	int32_t V_6 = 0;
+	uint8_t V_7 = 0x0;
+	uint8_t V_8 = 0x0;
+	uint8_t V_9 = 0x0;
+	uint8_t V_10 = 0x0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_1, NULL);
+		V_1 = 0;
+		goto IL_00c8;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = V_0;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		int32_t L_4 = L_3;
+		uint8_t L_5 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_inBuf;
+		int32_t L_7 = ___1_inOff;
+		int32_t L_8 = V_1;
+		NullCheck(L_6);
+		int32_t L_9 = ((int32_t)il2cpp_codegen_add(L_7, L_8));
+		uint8_t L_10 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		V_2 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_5^(int32_t)L_10)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_0;
+		int32_t L_12 = V_1;
+		NullCheck(L_11);
+		int32_t L_13 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		uint8_t L_14 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___0_inBuf;
+		int32_t L_16 = ___1_inOff;
+		int32_t L_17 = V_1;
+		NullCheck(L_15);
+		int32_t L_18 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_16, L_17)), 1));
+		uint8_t L_19 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		V_3 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_14^(int32_t)L_19)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = V_0;
+		int32_t L_21 = V_1;
+		NullCheck(L_20);
+		int32_t L_22 = ((int32_t)il2cpp_codegen_add(L_21, 2));
+		uint8_t L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_inBuf;
+		int32_t L_25 = ___1_inOff;
+		int32_t L_26 = V_1;
+		NullCheck(L_24);
+		int32_t L_27 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_25, L_26)), 2));
+		uint8_t L_28 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		V_4 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_23^(int32_t)L_28)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = V_0;
+		int32_t L_30 = V_1;
+		NullCheck(L_29);
+		int32_t L_31 = ((int32_t)il2cpp_codegen_add(L_30, 3));
+		uint8_t L_32 = (L_29)->GetAt(static_cast<il2cpp_array_size_t>(L_31));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = ___0_inBuf;
+		int32_t L_34 = ___1_inOff;
+		int32_t L_35 = V_1;
+		NullCheck(L_33);
+		int32_t L_36 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_34, L_35)), 3));
+		uint8_t L_37 = (L_33)->GetAt(static_cast<il2cpp_array_size_t>(L_36));
+		V_5 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_32^(int32_t)L_37)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = __this->___S;
+		int32_t L_39 = V_1;
+		NullCheck(L_38);
+		uint8_t* L_40 = ((L_38)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_39)));
+		int32_t L_41 = *((uint8_t*)L_40);
+		uint8_t L_42 = V_2;
+		*((int8_t*)L_40) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_41^(int32_t)L_42)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___S;
+		int32_t L_44 = V_1;
+		NullCheck(L_43);
+		uint8_t* L_45 = ((L_43)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_44, 1)))));
+		int32_t L_46 = *((uint8_t*)L_45);
+		uint8_t L_47 = V_3;
+		*((int8_t*)L_45) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_46^(int32_t)L_47)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = __this->___S;
+		int32_t L_49 = V_1;
+		NullCheck(L_48);
+		uint8_t* L_50 = ((L_48)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_49, 2)))));
+		int32_t L_51 = *((uint8_t*)L_50);
+		uint8_t L_52 = V_4;
+		*((int8_t*)L_50) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_51^(int32_t)L_52)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_53 = __this->___S;
+		int32_t L_54 = V_1;
+		NullCheck(L_53);
+		uint8_t* L_55 = ((L_53)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_54, 3)))));
+		int32_t L_56 = *((uint8_t*)L_55);
+		uint8_t L_57 = V_5;
+		*((int8_t*)L_55) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_56^(int32_t)L_57)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = ___2_outBuf;
+		int32_t L_59 = ___3_outOff;
+		int32_t L_60 = V_1;
+		uint8_t L_61 = V_2;
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_59, L_60))), (uint8_t)L_61);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = ___2_outBuf;
+		int32_t L_63 = ___3_outOff;
+		int32_t L_64 = V_1;
+		uint8_t L_65 = V_3;
+		NullCheck(L_62);
+		(L_62)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_63, L_64)), 1))), (uint8_t)L_65);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66 = ___2_outBuf;
+		int32_t L_67 = ___3_outOff;
+		int32_t L_68 = V_1;
+		uint8_t L_69 = V_4;
+		NullCheck(L_66);
+		(L_66)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_67, L_68)), 2))), (uint8_t)L_69);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = ___2_outBuf;
+		int32_t L_71 = ___3_outOff;
+		int32_t L_72 = V_1;
+		uint8_t L_73 = V_5;
+		NullCheck(L_70);
+		(L_70)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_71, L_72)), 3))), (uint8_t)L_73);
+		int32_t L_74 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_74, 4));
+	}
+
+IL_00c8:
+	{
+		int32_t L_75 = V_1;
+		if ((((int32_t)L_75) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		RuntimeObject* L_76 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___S;
+		NullCheck(L_76);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_76, L_77);
+		int32_t L_78 = ___1_inOff;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_78, ((int32_t)16)));
+		int32_t L_79 = ___3_outOff;
+		___3_outOff = ((int32_t)il2cpp_codegen_add(L_79, ((int32_t)16)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_80, NULL);
+		V_6 = 0;
+		goto IL_01c7;
+	}
+
+IL_00fd:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = V_0;
+		int32_t L_82 = V_6;
+		NullCheck(L_81);
+		int32_t L_83 = L_82;
+		uint8_t L_84 = (L_81)->GetAt(static_cast<il2cpp_array_size_t>(L_83));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_85 = ___0_inBuf;
+		int32_t L_86 = ___1_inOff;
+		int32_t L_87 = V_6;
+		NullCheck(L_85);
+		int32_t L_88 = ((int32_t)il2cpp_codegen_add(L_86, L_87));
+		uint8_t L_89 = (L_85)->GetAt(static_cast<il2cpp_array_size_t>(L_88));
+		V_7 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_84^(int32_t)L_89)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_90 = V_0;
+		int32_t L_91 = V_6;
+		NullCheck(L_90);
+		int32_t L_92 = ((int32_t)il2cpp_codegen_add(L_91, 1));
+		uint8_t L_93 = (L_90)->GetAt(static_cast<il2cpp_array_size_t>(L_92));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_94 = ___0_inBuf;
+		int32_t L_95 = ___1_inOff;
+		int32_t L_96 = V_6;
+		NullCheck(L_94);
+		int32_t L_97 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_95, L_96)), 1));
+		uint8_t L_98 = (L_94)->GetAt(static_cast<il2cpp_array_size_t>(L_97));
+		V_8 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_93^(int32_t)L_98)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_99 = V_0;
+		int32_t L_100 = V_6;
+		NullCheck(L_99);
+		int32_t L_101 = ((int32_t)il2cpp_codegen_add(L_100, 2));
+		uint8_t L_102 = (L_99)->GetAt(static_cast<il2cpp_array_size_t>(L_101));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_103 = ___0_inBuf;
+		int32_t L_104 = ___1_inOff;
+		int32_t L_105 = V_6;
+		NullCheck(L_103);
+		int32_t L_106 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_104, L_105)), 2));
+		uint8_t L_107 = (L_103)->GetAt(static_cast<il2cpp_array_size_t>(L_106));
+		V_9 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_102^(int32_t)L_107)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_108 = V_0;
+		int32_t L_109 = V_6;
+		NullCheck(L_108);
+		int32_t L_110 = ((int32_t)il2cpp_codegen_add(L_109, 3));
+		uint8_t L_111 = (L_108)->GetAt(static_cast<il2cpp_array_size_t>(L_110));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_112 = ___0_inBuf;
+		int32_t L_113 = ___1_inOff;
+		int32_t L_114 = V_6;
+		NullCheck(L_112);
+		int32_t L_115 = ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_113, L_114)), 3));
+		uint8_t L_116 = (L_112)->GetAt(static_cast<il2cpp_array_size_t>(L_115));
+		V_10 = (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_111^(int32_t)L_116)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_117 = __this->___S;
+		int32_t L_118 = V_6;
+		NullCheck(L_117);
+		uint8_t* L_119 = ((L_117)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_118)));
+		int32_t L_120 = *((uint8_t*)L_119);
+		uint8_t L_121 = V_7;
+		*((int8_t*)L_119) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_120^(int32_t)L_121)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_122 = __this->___S;
+		int32_t L_123 = V_6;
+		NullCheck(L_122);
+		uint8_t* L_124 = ((L_122)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_123, 1)))));
+		int32_t L_125 = *((uint8_t*)L_124);
+		uint8_t L_126 = V_8;
+		*((int8_t*)L_124) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_125^(int32_t)L_126)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_127 = __this->___S;
+		int32_t L_128 = V_6;
+		NullCheck(L_127);
+		uint8_t* L_129 = ((L_127)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_128, 2)))));
+		int32_t L_130 = *((uint8_t*)L_129);
+		uint8_t L_131 = V_9;
+		*((int8_t*)L_129) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_130^(int32_t)L_131)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_132 = __this->___S;
+		int32_t L_133 = V_6;
+		NullCheck(L_132);
+		uint8_t* L_134 = ((L_132)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_133, 3)))));
+		int32_t L_135 = *((uint8_t*)L_134);
+		uint8_t L_136 = V_10;
+		*((int8_t*)L_134) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_135^(int32_t)L_136)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_137 = ___2_outBuf;
+		int32_t L_138 = ___3_outOff;
+		int32_t L_139 = V_6;
+		uint8_t L_140 = V_7;
+		NullCheck(L_137);
+		(L_137)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_138, L_139))), (uint8_t)L_140);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_141 = ___2_outBuf;
+		int32_t L_142 = ___3_outOff;
+		int32_t L_143 = V_6;
+		uint8_t L_144 = V_8;
+		NullCheck(L_141);
+		(L_141)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_142, L_143)), 1))), (uint8_t)L_144);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_145 = ___2_outBuf;
+		int32_t L_146 = ___3_outOff;
+		int32_t L_147 = V_6;
+		uint8_t L_148 = V_9;
+		NullCheck(L_145);
+		(L_145)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_146, L_147)), 2))), (uint8_t)L_148);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_149 = ___2_outBuf;
+		int32_t L_150 = ___3_outOff;
+		int32_t L_151 = V_6;
+		uint8_t L_152 = V_10;
+		NullCheck(L_149);
+		(L_149)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_150, L_151)), 3))), (uint8_t)L_152);
+		int32_t L_153 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_153, 4));
+	}
+
+IL_01c7:
+	{
+		int32_t L_154 = V_6;
+		if ((((int32_t)L_154) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_00fd;
+		}
+	}
+	{
+		RuntimeObject* L_155 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_156 = __this->___S;
+		NullCheck(L_155);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_155, L_156);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint32_t V_0 = 0;
+	{
+		uint32_t L_0 = __this->___counter32;
+		V_0 = ((int32_t)il2cpp_codegen_add((int32_t)L_0, 1));
+		uint32_t L_1 = V_0;
+		__this->___counter32 = L_1;
+		uint32_t L_2 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___counter;
+		Pack_UInt32_To_BE_m8DE23D6C7E8FB1AD9AA17CF868A8A2ECE246669F(L_2, L_3, ((int32_t)12), NULL);
+		RuntimeObject* L_4 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___counter;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_block;
+		NullCheck(L_4);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4, L_5, 0, L_6, 0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_ProcessPartial_m80A97DC72BD24EF483D57C2C181F7BA93C72BF52 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_buf, int32_t ___1_off, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = V_0;
+		GcmBlockCipher_GetNextCtrBlock_m86C6217A6089231C5ECF2BE86E939B5E77B9B40E(__this, L_1, NULL);
+		bool L_2 = __this->___forEncryption;
+		if (!L_2)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_buf;
+		int32_t L_4 = ___1_off;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		int32_t L_6 = ___2_len;
+		GcmUtilities_Xor_m3E63BB921F57899504E8DD584CACAE89907B840B(L_3, L_4, L_5, 0, L_6, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___S;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_buf;
+		int32_t L_9 = ___1_off;
+		int32_t L_10 = ___2_len;
+		GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0(__this, L_7, L_8, L_9, L_10, NULL);
+		goto IL_004b;
+	}
+
+IL_0032:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___S;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ___0_buf;
+		int32_t L_13 = ___1_off;
+		int32_t L_14 = ___2_len;
+		GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0(__this, L_11, L_12, L_13, L_14, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___0_buf;
+		int32_t L_16 = ___1_off;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_0;
+		int32_t L_18 = ___2_len;
+		GcmUtilities_Xor_m3E63BB921F57899504E8DD584CACAE89907B840B(L_15, L_16, L_17, 0, L_18, NULL);
+	}
+
+IL_004b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = ___0_buf;
+		int32_t L_20 = ___1_off;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = ___3_output;
+		int32_t L_22 = ___4_outOff;
+		int32_t L_23 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_19, L_20, (RuntimeArray*)L_21, L_22, L_23, NULL);
+		uint64_t L_24 = __this->___totalLength;
+		int32_t L_25 = ___2_len;
+		__this->___totalLength = ((int64_t)il2cpp_codegen_add((int64_t)L_24, ((int64_t)(uint64_t)((uint32_t)L_25))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASH_m028186DBEE7F414E79A35D3BC35E8189FBFF836E (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		V_0 = 0;
+		goto IL_001e;
+	}
+
+IL_0004:
+	{
+		int32_t L_0 = ___2_len;
+		int32_t L_1 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_2;
+		L_2 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(((int32_t)il2cpp_codegen_subtract(L_0, L_1)), ((int32_t)16), NULL);
+		V_1 = L_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_Y;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_b;
+		int32_t L_5 = V_0;
+		int32_t L_6 = V_1;
+		GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0(__this, L_3, L_4, L_5, L_6, NULL);
+		int32_t L_7 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_7, ((int32_t)16)));
+	}
+
+IL_001e:
+	{
+		int32_t L_8 = V_0;
+		int32_t L_9 = ___2_len;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHBlock_mBADBB467821A856B6151AA83B721AEAFF1661D85 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_Y;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___1_b;
+		GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8(L_0, L_1, NULL);
+		RuntimeObject* L_2 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_Y;
+		NullCheck(L_2);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_2, L_3);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHBlock_m5454BC6A108978F123F4E337E3267F570D9C04E4 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_off, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_Y;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___1_b;
+		int32_t L_2 = ___2_off;
+		GcmUtilities_Xor_m40F7E1794FCC81D9B1A032B1E0E6F4359BBE74F8(L_0, L_1, L_2, NULL);
+		RuntimeObject* L_3 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_Y;
+		NullCheck(L_3);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_3, L_4);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_gHASHPartial_mB5355D515A74B9B77686BB511D163024FCA0A8D0 (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_Y, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_b, int32_t ___2_off, int32_t ___3_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_Y;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___1_b;
+		int32_t L_2 = ___2_off;
+		int32_t L_3 = ___3_len;
+		GcmUtilities_Xor_m1AAE0E35AB2EEFC54852F46A9C88171243799183(L_0, L_1, L_2, L_3, NULL);
+		RuntimeObject* L_4 = __this->___multiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_Y;
+		NullCheck(L_4);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_4, L_5);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B (GcmBlockCipher_tA867EB74A9C74736E1855B7B9D18FD4C25CA0EFF* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___initialised;
+		if (L_0)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		bool L_1 = __this->___forEncryption;
+		if (!L_1)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5024526D2ED5A492FD8EFB18EDFB1BE1B965E2A5)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B_RuntimeMethod_var)));
+	}
+
+IL_001b:
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_3 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5D483E54698CA5E96CFC1889581756483DC37FC9)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmBlockCipher_CheckStatus_m8853AB82569F6B75E4B077EFBFB86D79E42ED43B_RuntimeMethod_var)));
+	}
+
+IL_0026:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__ctor_m44A290EED199491DB85B7005573DE3E71F28CA35 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0;
+		L_0 = AesUtilities_CreateEngine_mF61AABA724D754603FF18E6F6A1F01362D8594FA(NULL);
+		GcmSivBlockCipher__ctor_m586B4A4482FF24D997780C6D8BD5B4079B24D368(__this, L_0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__ctor_m586B4A4482FF24D997780C6D8BD5B4079B24D368 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, RuntimeObject* ___0_pCipher, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_pCipher;
+		GcmSivBlockCipher__ctor_mC046E8D9B9BD7875A7C79DE1FC411E12B7A2A9E4(__this, L_0, (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__ctor_mC046E8D9B9BD7875A7C79DE1FC411E12B7A2A9E4 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, RuntimeObject* ___0_pCipher, RuntimeObject* ___1_pMultiplier, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		__this->___theGHash = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theGHash), (void*)L_1);
+		int32_t L_2 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		__this->___theReverse = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theReverse), (void*)L_3);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_4 = ___0_pCipher;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4);
+		int32_t L_6 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_5) == ((int32_t)L_6)))
+		{
+			goto IL_0055;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var)));
+		int32_t L_7 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))))->___BUFLEN;
+		V_0 = L_7;
+		String_t* L_8;
+		L_8 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_9;
+		L_9 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6DEE1432A308448250498833DE01FE529347140A)), L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF3E84B722399601AD7E281754E917478AA9AD48D)), NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_10 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_10, L_9, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher__ctor_mC046E8D9B9BD7875A7C79DE1FC411E12B7A2A9E4_RuntimeMethod_var)));
+	}
+
+IL_0055:
+	{
+		RuntimeObject* L_11 = ___1_pMultiplier;
+		if (L_11)
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		RuntimeObject* L_12;
+		L_12 = GcmBlockCipher_CreateGcmMultiplier_mDFF169F9DB940395EDC3519699E4B5675458E3A9(NULL);
+		___1_pMultiplier = L_12;
+	}
+
+IL_005f:
+	{
+		RuntimeObject* L_13 = ___0_pCipher;
+		__this->___theCipher = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theCipher), (void*)L_13);
+		RuntimeObject* L_14 = ___1_pMultiplier;
+		__this->___theMultiplier = L_14;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theMultiplier), (void*)L_14);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_15 = (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58*)il2cpp_codegen_object_new(GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58_il2cpp_TypeInfo_var);
+		GcmSivHasher__ctor_m787F60A2D2AD2422F90BCFB087C717007098C415(L_15, __this, NULL);
+		__this->___theAEADHasher = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theAEADHasher), (void*)L_15);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_16 = (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58*)il2cpp_codegen_object_new(GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58_il2cpp_TypeInfo_var);
+		GcmSivHasher__ctor_m787F60A2D2AD2422F90BCFB087C717007098C415(L_16, __this, NULL);
+		__this->___theDataHasher = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theDataHasher), (void*)L_16);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GcmSivBlockCipher_get_UnderlyingCipher_m8C28BCD9AA0F3F4C667AB6E8CBFB18CE10FB48FA (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___theCipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_GetBlockSize_mFF75DFC72D8C07927D060C1B238160985E7334AF (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___theCipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, bool ___0_pEncrypt, RuntimeObject* ___1_cipherParameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* V_2 = NULL;
+	AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* V_3 = NULL;
+	int32_t V_4 = 0;
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_5 = NULL;
+	{
+		V_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		RuntimeObject* L_0 = ___1_cipherParameters;
+		V_3 = ((AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380*)IsInstClass((RuntimeObject*)L_0, AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_1 = V_3;
+		if (!L_1)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_2 = V_3;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_2);
+		V_0 = L_3;
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_4 = V_3;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(7, L_4);
+		V_1 = L_5;
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_6 = V_3;
+		NullCheck(L_6);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_7;
+		L_7 = VirtualFuncInvoker0< KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* >::Invoke(4, L_6);
+		V_2 = L_7;
+		goto IL_0051;
+	}
+
+IL_0023:
+	{
+		RuntimeObject* L_8 = ___1_cipherParameters;
+		V_5 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_8, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_9 = V_5;
+		if (!L_9)
+		{
+			goto IL_0046;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_10 = V_5;
+		NullCheck(L_10);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11;
+		L_11 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_10, NULL);
+		V_1 = L_11;
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_12 = V_5;
+		NullCheck(L_12);
+		RuntimeObject* L_13;
+		L_13 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_12, NULL);
+		V_2 = ((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_13, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var));
+		goto IL_0051;
+	}
+
+IL_0046:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_14 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_14, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6562AD65D688857A1EF16E032C7FA3575BF459B2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB_RuntimeMethod_var)));
+	}
+
+IL_0051:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = V_1;
+		NullCheck(L_15);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_16 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___NONCELEN;
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length))) == ((int32_t)L_16)))
+		{
+			goto IL_0066;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_17 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_17, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE462148122AC8E323B296834F43DAC7F8CDE1005)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_17, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB_RuntimeMethod_var)));
+	}
+
+IL_0066:
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_18 = V_2;
+		if (L_18)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_19 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9B0CB25B31BBDC7E2A881AEB451AE3675FD16B42)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_19, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB_RuntimeMethod_var)));
+	}
+
+IL_0074:
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_20 = V_2;
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = KeyParameter_get_KeyLength_m1413437DE93A7031A5D7CBCB1353A14AE70836FD(L_20, NULL);
+		V_4 = L_21;
+		int32_t L_22 = V_4;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_23 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_22) == ((int32_t)L_23)))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		int32_t L_24 = V_4;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_25 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_24) == ((int32_t)((int32_t)(L_25<<1)))))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_26 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_26, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9B0CB25B31BBDC7E2A881AEB451AE3675FD16B42)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_26, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_Init_m6125EE16B9CDD24FCE32C0022FE0AD8033861EDB_RuntimeMethod_var)));
+	}
+
+IL_009b:
+	{
+		bool L_27 = ___0_pEncrypt;
+		__this->___forEncryption = L_27;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = V_0;
+		__this->___theInitialAEAD = L_28;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theInitialAEAD), (void*)L_28);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = V_1;
+		__this->___theNonce = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theNonce), (void*)L_29);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_30 = V_2;
+		GcmSivBlockCipher_DeriveKeys_mCA4D6E9B00BA3DF06E7374E49A0F7834F5441798(__this, L_30, NULL);
+		GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GcmSivBlockCipher_get_AlgorithmName_mCCCE7BB3C7EED359820277FFB2DDD7EFE3B14B07 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral67E8E00439D4DD6F3FF9D3C20F2B3019C9F92ACE);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___theCipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteral67E8E00439D4DD6F3FF9D3C20F2B3019C9F92ACE, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_1 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___INIT;
+		if (((int32_t)(L_0&L_1)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFB6E210AA408E20226B69FDE21B264C9083AB9EA)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B_RuntimeMethod_var)));
+	}
+
+IL_0019:
+	{
+		int32_t L_3 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_4 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___AEAD_COMPLETE;
+		if (!((int32_t)(L_3&L_4)))
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_5 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_5, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6D0EE64CE32C708FC928AFC1483BB4A411EFEE2B)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B_RuntimeMethod_var)));
+	}
+
+IL_0032:
+	{
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_6 = __this->___theAEADHasher;
+		NullCheck(L_6);
+		uint64_t L_7;
+		L_7 = GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D_inline(L_6, NULL);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_8 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MAX_DATALEN;
+		int32_t L_9 = ___0_pLen;
+		if ((((int64_t)((int64_t)il2cpp_codegen_add((int64_t)L_7, ((int64_t)(std::numeric_limits<int64_t>::min)())))) <= ((int64_t)((int64_t)il2cpp_codegen_add(((int64_t)((int32_t)il2cpp_codegen_subtract(L_8, L_9))), ((int64_t)(std::numeric_limits<int64_t>::min)()))))))
+		{
+			goto IL_0066;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_10 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralAC34AC955E18EF99C3847935D228A335BB8CF901)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B_RuntimeMethod_var)));
+	}
+
+IL_0066:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int64_t V_0 = 0;
+	int64_t V_1 = 0;
+	{
+		int32_t L_0 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_1 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___INIT;
+		if (((int32_t)(L_0&L_1)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFB6E210AA408E20226B69FDE21B264C9083AB9EA)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC_RuntimeMethod_var)));
+	}
+
+IL_0019:
+	{
+		int32_t L_3 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_4 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___AEAD_COMPLETE;
+		if (((int32_t)(L_3&L_4)))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_5 = __this->___theAEADHasher;
+		NullCheck(L_5);
+		GcmSivHasher_completeHash_mA5052320B3280533E5331F856CFDB65AAA7C5DC0(L_5, NULL);
+		int32_t L_6 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_7 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___AEAD_COMPLETE;
+		__this->___theFlags = ((int32_t)(L_6|L_7));
+	}
+
+IL_0044:
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_8 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MAX_DATALEN;
+		V_0 = ((int64_t)L_8);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_9 = __this->___thePlain;
+		NullCheck(L_9);
+		int64_t L_10;
+		L_10 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_9);
+		V_1 = L_10;
+		bool L_11 = __this->___forEncryption;
+		if (L_11)
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		int64_t L_12 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_13 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		V_0 = ((int64_t)il2cpp_codegen_add(L_12, ((int64_t)L_13)));
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_14 = __this->___theEncData;
+		NullCheck(L_14);
+		int64_t L_15;
+		L_15 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_14);
+		V_1 = L_15;
+	}
+
+IL_0074:
+	{
+		int64_t L_16 = V_1;
+		int64_t L_17 = V_0;
+		int32_t L_18 = ___0_pLen;
+		if ((((int64_t)((int64_t)il2cpp_codegen_add(L_16, ((int64_t)(std::numeric_limits<int64_t>::min)())))) <= ((int64_t)((int64_t)il2cpp_codegen_add(((int64_t)il2cpp_codegen_subtract(L_17, ((int64_t)L_18))), ((int64_t)(std::numeric_limits<int64_t>::min)()))))))
+		{
+			goto IL_009a;
+		}
+	}
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_19 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5C8D150F73CBF493CFD509E2ECDC3D121C7E504A)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_19, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC_RuntimeMethod_var)));
+	}
+
+IL_009a:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_ProcessAadByte_mDDF622AA848B9C00C797F5DD161AC1D53ADD4D3F (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, uint8_t ___0_pByte, const RuntimeMethod* method) 
+{
+	{
+		GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B(__this, 1, NULL);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_0 = __this->___theAEADHasher;
+		uint8_t L_1 = ___0_pByte;
+		NullCheck(L_0);
+		GcmSivHasher_UpdateHash_m65D0499919FA812B01A4695001F54A93851C4877(L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_ProcessAadBytes_mF4D4276C0369243E9AAB792F1899F38045F92D1C (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pData, int32_t ___1_pOffset, int32_t ___2_pLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pData;
+		int32_t L_1 = ___1_pOffset;
+		int32_t L_2 = ___2_pLen;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		int32_t L_3 = ___2_pLen;
+		GcmSivBlockCipher_CheckAeadStatus_m6BCC9AFFA00ED0E124B283662337376EFB67479B(__this, L_3, NULL);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_4 = __this->___theAEADHasher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_pData;
+		int32_t L_6 = ___1_pOffset;
+		int32_t L_7 = ___2_pLen;
+		NullCheck(L_4);
+		GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A(L_4, L_5, L_6, L_7, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_ProcessByte_mC65AB86326EF993F44AFCAFAAE82121C961BD8DD (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, uint8_t ___0_pByte, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pOutput, int32_t ___2_pOutOffset, const RuntimeMethod* method) 
+{
+	{
+		GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC(__this, 1, NULL);
+		bool L_0 = __this->___forEncryption;
+		if (!L_0)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_1 = __this->___thePlain;
+		uint8_t L_2 = ___0_pByte;
+		NullCheck(L_1);
+		VirtualActionInvoker1< uint8_t >::Invoke(39, L_1, L_2);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_3 = __this->___theDataHasher;
+		uint8_t L_4 = ___0_pByte;
+		NullCheck(L_3);
+		GcmSivHasher_UpdateHash_m65D0499919FA812B01A4695001F54A93851C4877(L_3, L_4, NULL);
+		goto IL_0035;
+	}
+
+IL_0029:
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_5 = __this->___theEncData;
+		uint8_t L_6 = ___0_pByte;
+		NullCheck(L_5);
+		VirtualActionInvoker1< uint8_t >::Invoke(39, L_5, L_6);
+	}
+
+IL_0035:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_ProcessBytes_mE863CB21B19C93377C84D416045BBAA2DA11E26F (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pData, int32_t ___1_pOffset, int32_t ___2_pLen, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_pOutput, int32_t ___4_pOutOffset, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pData;
+		int32_t L_1 = ___1_pOffset;
+		int32_t L_2 = ___2_pLen;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		int32_t L_3 = ___2_pLen;
+		GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC(__this, L_3, NULL);
+		bool L_4 = __this->___forEncryption;
+		if (!L_4)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_5 = __this->___thePlain;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_pData;
+		int32_t L_7 = ___1_pOffset;
+		int32_t L_8 = ___2_pLen;
+		NullCheck(L_5);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(37, L_5, L_6, L_7, L_8);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_9 = __this->___theDataHasher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___0_pData;
+		int32_t L_11 = ___1_pOffset;
+		int32_t L_12 = ___2_pLen;
+		NullCheck(L_9);
+		GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A(L_9, L_10, L_11, L_12, NULL);
+		goto IL_0048;
+	}
+
+IL_003a:
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_13 = __this->___theEncData;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = ___0_pData;
+		int32_t L_15 = ___1_pOffset;
+		int32_t L_16 = ___2_pLen;
+		NullCheck(L_13);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(37, L_13, L_14, L_15, L_16);
+	}
+
+IL_0048:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_DoFinal_mC78CE24EC91D4DA56B3A620F1B42EFB72E9AD1D2 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pOutput, int32_t ___1_pOffset, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Streams_t887A84321A9B6C945302CE33070663C833A0E1D7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pOutput;
+		int32_t L_1 = ___1_pOffset;
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker1< int32_t, int32_t >::Invoke(28, __this, 0);
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_0, L_1, L_2, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		GcmSivBlockCipher_CheckStatus_mBA0F34C535F79EC163A013AD0D4F6871B14236AC(__this, 0, NULL);
+		bool L_3 = __this->___forEncryption;
+		if (!L_3)
+		{
+			goto IL_005e;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = GcmSivBlockCipher_CalculateTag_m96BCF6596E300D0111E3C527E2D2217E5715E864(__this, NULL);
+		V_0 = L_4;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_5 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_pOutput;
+		int32_t L_8 = ___1_pOffset;
+		int32_t L_9;
+		L_9 = GcmSivBlockCipher_EncryptPlain_m5AF1E2A9851BB595CD3D51A9A23A23E45900DB58(__this, L_6, L_7, L_8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___0_pOutput;
+		int32_t L_12 = ___1_pOffset;
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_13 = __this->___thePlain;
+		NullCheck(L_13);
+		int64_t L_14;
+		L_14 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_13);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_15;
+		L_15 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_14, NULL);
+		int32_t L_16 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_10, 0, (RuntimeArray*)L_11, ((int32_t)il2cpp_codegen_add(L_12, L_15)), L_16, NULL);
+		GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36(__this, NULL);
+		return ((int32_t)il2cpp_codegen_add(L_5, L_9));
+	}
+
+IL_005e:
+	{
+		GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3(__this, NULL);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_17 = __this->___thePlain;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = ___0_pOutput;
+		int32_t L_19 = ___1_pOffset;
+		il2cpp_codegen_runtime_class_init_inline(Streams_t887A84321A9B6C945302CE33070663C833A0E1D7_il2cpp_TypeInfo_var);
+		int32_t L_20;
+		L_20 = Streams_WriteBufTo_m05C6B474E3A104090921FA256E7104A5BBF49047(L_17, L_18, L_19, NULL);
+		GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36(__this, NULL);
+		return L_20;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmSivBlockCipher_GetMac_m2CAB8769ED6C9A3937DD44A909A5473B8C9401DB (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	{
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_0 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_m1BE9BD198B904AA1D94F4B10DA88077DFD44B7A5(L_0, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_0, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_GetMac_m2CAB8769ED6C9A3937DD44A909A5473B8C9401DB_RuntimeMethod_var)));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_GetUpdateOutputSize_m6749EF3DAB9FD90930959C668C8D1AB35E992DF2 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) 
+{
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_GetOutputSize_mDF7F889C305B88F8DBD8442778D32B625C11AE98 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, int32_t ___0_pLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		bool L_0 = __this->___forEncryption;
+		if (!L_0)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		int32_t L_1 = ___0_pLen;
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_2 = __this->___thePlain;
+		NullCheck(L_2);
+		int64_t L_3;
+		L_3 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_2);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_4;
+		L_4 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_3, NULL);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_5 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		return ((int32_t)il2cpp_codegen_add(((int32_t)il2cpp_codegen_add(L_1, L_4)), L_5));
+	}
+
+IL_0021:
+	{
+		int32_t L_6 = ___0_pLen;
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_7 = __this->___theEncData;
+		NullCheck(L_7);
+		int64_t L_8;
+		L_8 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_7);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_9;
+		L_9 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_8, NULL);
+		V_0 = ((int32_t)il2cpp_codegen_add(L_6, L_9));
+		int32_t L_10 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_11 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_10) > ((int32_t)L_11)))
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_003e:
+	{
+		int32_t L_12 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_13 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		return ((int32_t)il2cpp_codegen_subtract(L_12, L_13));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_Reset_mBFB33A01E80A7125B8A9ABF2A5DF0766518F84DF (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	{
+		GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_ResetStreams_m5FA9CC737ABA8518271ECF9055B278A076A9EE36 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* G_B4_0 = NULL;
+	GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* G_B3_0 = NULL;
+	GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* G_B5_0 = NULL;
+	GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* G_B5_1 = NULL;
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_0 = __this->___thePlain;
+		if (!L_0)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_1 = __this->___thePlain;
+		NullCheck(L_1);
+		int64_t L_2;
+		L_2 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_1);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_3;
+		L_3 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_2, NULL);
+		V_0 = L_3;
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_4 = __this->___thePlain;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(41, L_4);
+		int32_t L_6 = V_0;
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_5, 0, L_6, NULL);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_7 = __this->___thePlain;
+		NullCheck(L_7);
+		VirtualActionInvoker1< int64_t >::Invoke(33, L_7, ((int64_t)0));
+	}
+
+IL_0038:
+	{
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_8 = __this->___theAEADHasher;
+		NullCheck(L_8);
+		GcmSivHasher_Reset_mE2F85F570C452BACD70D1B32576A47326F8245CB(L_8, NULL);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_9 = __this->___theDataHasher;
+		NullCheck(L_9);
+		GcmSivHasher_Reset_mE2F85F570C452BACD70D1B32576A47326F8245CB(L_9, NULL);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_10 = (GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412*)il2cpp_codegen_object_new(GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412_il2cpp_TypeInfo_var);
+		GcmSivCache__ctor_m5485224467B7477F8A534F2CFCD5D23707FA939D(L_10, NULL);
+		__this->___thePlain = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___thePlain), (void*)L_10);
+		bool L_11 = __this->___forEncryption;
+		if (L_11)
+		{
+			G_B4_0 = __this;
+			goto IL_0069;
+		}
+		G_B3_0 = __this;
+	}
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_12 = (GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412*)il2cpp_codegen_object_new(GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412_il2cpp_TypeInfo_var);
+		GcmSivCache__ctor_m5485224467B7477F8A534F2CFCD5D23707FA939D(L_12, NULL);
+		G_B5_0 = L_12;
+		G_B5_1 = G_B3_0;
+		goto IL_006a;
+	}
+
+IL_0069:
+	{
+		G_B5_0 = ((GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412*)(NULL));
+		G_B5_1 = G_B4_0;
+	}
+
+IL_006a:
+	{
+		NullCheck(G_B5_1);
+		G_B5_1->___theEncData = G_B5_0;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B5_1->___theEncData), (void*)G_B5_0);
+		int32_t L_13 = __this->___theFlags;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_14 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___AEAD_COMPLETE;
+		__this->___theFlags = ((int32_t)(L_13&((~L_14))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___theGHash;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_15, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___theInitialAEAD;
+		if (!L_16)
+		{
+			goto IL_00b0;
+		}
+	}
+	{
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_17 = __this->___theAEADHasher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___theInitialAEAD;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___theInitialAEAD;
+		NullCheck(L_19);
+		NullCheck(L_17);
+		GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A(L_17, L_18, 0, ((int32_t)(((RuntimeArray*)L_19)->max_length)), NULL);
+	}
+
+IL_00b0:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_bufLength_m3A6E85A65048DE525DD2F7D3D972F381074EB247 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pBuffer, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pBuffer;
+		if (!L_0)
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_pBuffer;
+		NullCheck(L_1);
+		return ((int32_t)(((RuntimeArray*)L_1)->max_length));
+	}
+
+IL_0007:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GcmSivBlockCipher_EncryptPlain_m5AF1E2A9851BB595CD3D51A9A23A23E45900DB58 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pCounter, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pTarget, int32_t ___2_pOffset, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	int64_t V_4 = 0;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_0 = __this->___thePlain;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(41, L_0);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_2 = __this->___thePlain;
+		NullCheck(L_2);
+		int64_t L_3;
+		L_3 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_2);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_4;
+		L_4 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_3, NULL);
+		V_0 = L_4;
+		V_1 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_pCounter;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_5, NULL);
+		V_2 = L_6;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_8 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		NullCheck(L_7);
+		uint8_t* L_9 = ((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_8, 1)))));
+		int32_t L_10 = *((uint8_t*)L_9);
+		uint8_t L_11 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK;
+		*((int8_t*)L_9) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_10|(int32_t)L_11)));
+		int32_t L_12 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_12);
+		V_3 = L_13;
+		int32_t L_14 = V_0;
+		V_4 = ((int64_t)L_14);
+		V_5 = 0;
+		goto IL_009d;
+	}
+
+IL_004f:
+	{
+		RuntimeObject* L_15 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_3;
+		NullCheck(L_15);
+		int32_t L_18;
+		L_18 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_15, L_16, 0, L_17, 0);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_19 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		int64_t L_20 = V_4;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int64_t L_21;
+		L_21 = Math_Min_mD731E8A02F13C67C1EAC7C1E7F81909FE466F079(((int64_t)L_19), L_20, NULL);
+		V_6 = ((int32_t)L_21);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = V_1;
+		int32_t L_24 = V_5;
+		int32_t L_25 = V_6;
+		GcmSivBlockCipher_xorBlock_m411ECE58A103BF567FA65BA9B59834611560FE3E(L_22, L_23, L_24, L_25, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = ___1_pTarget;
+		int32_t L_28 = ___2_pOffset;
+		int32_t L_29 = V_5;
+		int32_t L_30 = V_6;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_26, 0, (RuntimeArray*)L_27, ((int32_t)il2cpp_codegen_add(L_28, L_29)), L_30, NULL);
+		int64_t L_31 = V_4;
+		int32_t L_32 = V_6;
+		V_4 = ((int64_t)il2cpp_codegen_subtract(L_31, ((int64_t)L_32)));
+		int32_t L_33 = V_5;
+		int32_t L_34 = V_6;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_33, L_34));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = V_2;
+		GcmSivBlockCipher_incrementCounter_m81E110833C2FF5B759B511BBB00960715E0A252C(L_35, NULL);
+	}
+
+IL_009d:
+	{
+		int64_t L_36 = V_4;
+		if ((((int64_t)L_36) > ((int64_t)((int64_t)0))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		int32_t L_37 = V_0;
+		return L_37;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_4 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_5 = NULL;
+	int32_t V_6 = 0;
+	int32_t V_7 = 0;
+	{
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_0 = __this->___theEncData;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(41, L_0);
+		V_0 = L_1;
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_2 = __this->___theEncData;
+		NullCheck(L_2);
+		int64_t L_3;
+		L_3 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_2);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_4;
+		L_4 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_3, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		V_1 = L_5;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_6 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_4, L_6));
+		int32_t L_7 = V_2;
+		if ((((int32_t)L_7) >= ((int32_t)0)))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_8 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral847FD1B424B121943944F7D5CC7C03917CB8458C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3_RuntimeMethod_var)));
+	}
+
+IL_0034:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_1;
+		int32_t L_10 = V_2;
+		int32_t L_11 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_12 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13;
+		L_13 = Arrays_CopyOfRange_m4793A142C8368F7476B1FACDC7CFB29518F4C65B(L_9, L_10, ((int32_t)il2cpp_codegen_add(L_11, L_12)), NULL);
+		V_3 = L_13;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15;
+		L_15 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_14, NULL);
+		V_4 = L_15;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_4;
+		int32_t L_17 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		NullCheck(L_16);
+		uint8_t* L_18 = ((L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_17, 1)))));
+		int32_t L_19 = *((uint8_t*)L_18);
+		uint8_t L_20 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK;
+		*((int8_t*)L_18) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_19|(int32_t)L_20)));
+		int32_t L_21 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_21);
+		V_5 = L_22;
+		V_6 = 0;
+		goto IL_00d2;
+	}
+
+IL_0074:
+	{
+		RuntimeObject* L_23 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = V_5;
+		NullCheck(L_23);
+		int32_t L_26;
+		L_26 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23, L_24, 0, L_25, 0);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_27 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		int32_t L_28 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_29;
+		L_29 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_27, L_28, NULL);
+		V_7 = L_29;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = V_1;
+		int32_t L_32 = V_6;
+		int32_t L_33 = V_7;
+		GcmSivBlockCipher_xorBlock_m411ECE58A103BF567FA65BA9B59834611560FE3E(L_30, L_31, L_32, L_33, NULL);
+		GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* L_34 = __this->___thePlain;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = V_5;
+		int32_t L_36 = V_7;
+		NullCheck(L_34);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(37, L_34, L_35, 0, L_36);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_37 = __this->___theDataHasher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = V_5;
+		int32_t L_39 = V_7;
+		NullCheck(L_37);
+		GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A(L_37, L_38, 0, L_39, NULL);
+		int32_t L_40 = V_2;
+		int32_t L_41 = V_7;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_40, L_41));
+		int32_t L_42 = V_6;
+		int32_t L_43 = V_7;
+		V_6 = ((int32_t)il2cpp_codegen_add(L_42, L_43));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = V_4;
+		GcmSivBlockCipher_incrementCounter_m81E110833C2FF5B759B511BBB00960715E0A252C(L_44, NULL);
+	}
+
+IL_00d2:
+	{
+		int32_t L_45 = V_2;
+		if ((((int32_t)L_45) > ((int32_t)0)))
+		{
+			goto IL_0074;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46;
+		L_46 = GcmSivBlockCipher_CalculateTag_m96BCF6596E300D0111E3C527E2D2217E5715E864(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = V_3;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_48;
+		L_48 = Arrays_FixedTimeEquals_mF8AB839AD67FB321705BB75A4ED5D92868CDD155(L_46, L_47, NULL);
+		if (L_48)
+		{
+			goto IL_00f5;
+		}
+	}
+	{
+		VirtualActionInvoker0::Invoke(29, __this);
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_49 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_49, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4BF2CE86BA69492C7DE55AB9B517CC2DAC4FB810)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_49, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GcmSivBlockCipher_DecryptPlain_m1DEAA2D3C969CB5F1360A817DA03F028B76DB6A3_RuntimeMethod_var)));
+	}
+
+IL_00f5:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmSivBlockCipher_CalculateTag_m96BCF6596E300D0111E3C527E2D2217E5715E864 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_0 = __this->___theDataHasher;
+		NullCheck(L_0);
+		GcmSivHasher_completeHash_mA5052320B3280533E5331F856CFDB65AAA7C5DC0(L_0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = GcmSivBlockCipher_completePolyVal_m22BED879B26775DE1A916CE6BBFC4D48B1275183(__this, NULL);
+		V_0 = L_1;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_2 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		V_1 = L_3;
+		V_2 = 0;
+		goto IL_0039;
+	}
+
+IL_0021:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
+		int32_t L_5 = V_2;
+		NullCheck(L_4);
+		uint8_t* L_6 = ((L_4)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_5)));
+		int32_t L_7 = *((uint8_t*)L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___theNonce;
+		int32_t L_9 = V_2;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		uint8_t L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		*((int8_t*)L_6) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_7^(int32_t)L_11)));
+		int32_t L_12 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0039:
+	{
+		int32_t L_13 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_14 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___NONCELEN;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_16 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		NullCheck(L_15);
+		uint8_t* L_17 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_16, 1)))));
+		int32_t L_18 = *((uint8_t*)L_17);
+		uint8_t L_19 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK;
+		*((int8_t*)L_17) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_18&((int32_t)(uint8_t)((int32_t)il2cpp_codegen_subtract((int32_t)L_19, 1))))));
+		RuntimeObject* L_20 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = V_1;
+		NullCheck(L_20);
+		int32_t L_23;
+		L_23 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_20, L_21, 0, L_22, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = V_1;
+		return L_24;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GcmSivBlockCipher_completePolyVal_m22BED879B26775DE1A916CE6BBFC4D48B1275183 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		GcmSivBlockCipher_gHashLengths_mE64175565A5E18E56A8A829A02E22CC66D3B99DB(__this, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___theGHash;
+		int32_t L_3 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
+		GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97(L_2, 0, L_3, L_4, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		return L_5;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_gHashLengths_mE64175565A5E18E56A8A829A02E22CC66D3B99DB (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_2 = __this->___theDataHasher;
+		NullCheck(L_2);
+		uint64_t L_3;
+		L_3 = GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D_inline(L_2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(((int64_t)il2cpp_codegen_multiply(((int64_t)8), (int64_t)L_3)), L_4, 0, NULL);
+		GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* L_5 = __this->___theAEADHasher;
+		NullCheck(L_5);
+		uint64_t L_6;
+		L_6 = GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D_inline(L_5, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_0;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(((int64_t)il2cpp_codegen_multiply(((int64_t)8), (int64_t)L_6)), L_7, 8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = V_0;
+		GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1(__this, L_8, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pNext, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___theGHash;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_pNext;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		GcmSivBlockCipher_xorBlock_mB8DDECF178B152606A2E1B6804FBE92E5FEC4D09(L_0, L_1, NULL);
+		RuntimeObject* L_2 = __this->___theMultiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___theGHash;
+		NullCheck(L_2);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(1, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_2, L_3);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pInput, int32_t ___1_pOffset, int32_t ___2_pLength, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_pOutput, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		V_0 = 0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		goto IL_001c;
+	}
+
+IL_000c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___3_pOutput;
+		int32_t L_2 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_pInput;
+		int32_t L_4 = ___1_pOffset;
+		int32_t L_5 = V_0;
+		NullCheck(L_3);
+		int32_t L_6 = ((int32_t)il2cpp_codegen_add(L_4, L_5));
+		uint8_t L_7 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		NullCheck(L_1);
+		(L_1)->SetAt(static_cast<il2cpp_array_size_t>(L_2), (uint8_t)L_7);
+		int32_t L_8 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_9 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_9, 1));
+	}
+
+IL_001c:
+	{
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___2_pLength;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_xorBlock_mB8DDECF178B152606A2E1B6804FBE92E5FEC4D09 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pLeft, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pRight, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+		goto IL_0017;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pLeft;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_pRight;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_3^(int32_t)L_7)));
+		int32_t L_8 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+	}
+
+IL_0017:
+	{
+		int32_t L_9 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_10 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_9) < ((int32_t)L_10)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_xorBlock_m411ECE58A103BF567FA65BA9B59834611560FE3E (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pLeft, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_pRight, int32_t ___2_pOffset, int32_t ___3_pLength, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+		goto IL_0019;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pLeft;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_pRight;
+		int32_t L_5 = V_0;
+		int32_t L_6 = ___2_pOffset;
+		NullCheck(L_4);
+		int32_t L_7 = ((int32_t)il2cpp_codegen_add(L_5, L_6));
+		uint8_t L_8 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_3^(int32_t)L_8)));
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+	}
+
+IL_0019:
+	{
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___3_pLength;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_incrementCounter_m81E110833C2FF5B759B511BBB00960715E0A252C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pCounter, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	uint8_t V_1 = 0x0;
+	{
+		V_0 = 0;
+		goto IL_001a;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pCounter;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		V_1 = (uint8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_3, 1)));
+		uint8_t L_4 = V_1;
+		*((int8_t*)L_2) = (int8_t)L_4;
+		uint8_t L_5 = V_1;
+		if (L_5)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_6, 1));
+	}
+
+IL_001a:
+	{
+		int32_t L_7 = V_0;
+		if ((((int32_t)L_7) < ((int32_t)4)))
+		{
+			goto IL_0004;
+		}
+	}
+
+IL_001e:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_mulX_mF043C64A02378484380214EF4848B0C4F9A42F9D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pValue, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint8_t V_0 = 0x0;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	int32_t G_B4_0 = 0;
+	{
+		V_0 = (uint8_t)0;
+		V_1 = 0;
+		goto IL_002c;
+	}
+
+IL_0006:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_pValue;
+		int32_t L_1 = V_1;
+		NullCheck(L_0);
+		int32_t L_2 = L_1;
+		uint8_t L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		V_2 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_pValue;
+		int32_t L_5 = V_1;
+		uint8_t L_6 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		uint8_t L_7 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK;
+		uint8_t L_8 = V_0;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (uint8_t)((int32_t)(uint8_t)((int32_t)(((int32_t)(((int32_t)((int32_t)L_6>>1))&((~((int32_t)L_7)))))|(int32_t)L_8))));
+		uint8_t L_9 = V_2;
+		if (!((int32_t)((int32_t)L_9&1)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		uint8_t L_10 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK;
+		G_B4_0 = ((int32_t)(L_10));
+		goto IL_0027;
+	}
+
+IL_0026:
+	{
+		G_B4_0 = 0;
+	}
+
+IL_0027:
+	{
+		V_0 = (uint8_t)G_B4_0;
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_002c:
+	{
+		int32_t L_12 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_13 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_12) < ((int32_t)L_13)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		uint8_t L_14 = V_0;
+		if (!L_14)
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___0_pValue;
+		NullCheck(L_15);
+		uint8_t* L_16 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_17 = *((uint8_t*)L_16);
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		uint8_t L_18 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___ADD;
+		*((int8_t*)L_16) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_17^(int32_t)L_18)));
+	}
+
+IL_0048:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher_DeriveKeys_mCA4D6E9B00BA3DF06E7374E49A0F7834F5441798 (GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* __this, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* ___0_pKey, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	int32_t V_4 = 0;
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		V_0 = L_1;
+		int32_t L_2 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		V_1 = L_3;
+		int32_t L_4 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		V_2 = L_5;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_6 = ___0_pKey;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = KeyParameter_get_KeyLength_m1413437DE93A7031A5D7CBCB1353A14AE70836FD(L_6, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		V_3 = L_8;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___theNonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_0;
+		int32_t L_11 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		int32_t L_12 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___NONCELEN;
+		int32_t L_13 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___NONCELEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_9, 0, (RuntimeArray*)L_10, ((int32_t)il2cpp_codegen_subtract(L_11, L_12)), L_13, NULL);
+		RuntimeObject* L_14 = __this->___theCipher;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_15 = ___0_pKey;
+		NullCheck(L_14);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_14, (bool)1, L_15);
+		V_4 = 0;
+		RuntimeObject* L_16 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = V_1;
+		NullCheck(L_16);
+		int32_t L_19;
+		L_19 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_16, L_17, 0, L_18, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_2;
+		int32_t L_22 = V_4;
+		int32_t L_23 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_20, 0, (RuntimeArray*)L_21, L_22, L_23, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = V_0;
+		NullCheck(L_24);
+		uint8_t* L_25 = ((L_24)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_26 = *((uint8_t*)L_25);
+		*((int8_t*)L_25) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_26, 1)));
+		int32_t L_27 = V_4;
+		int32_t L_28 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_27, L_28));
+		RuntimeObject* L_29 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = V_1;
+		NullCheck(L_29);
+		int32_t L_32;
+		L_32 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_29, L_30, 0, L_31, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = V_2;
+		int32_t L_35 = V_4;
+		int32_t L_36 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_33, 0, (RuntimeArray*)L_34, L_35, L_36, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_37 = V_0;
+		NullCheck(L_37);
+		uint8_t* L_38 = ((L_37)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_39 = *((uint8_t*)L_38);
+		*((int8_t*)L_38) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_39, 1)));
+		V_4 = 0;
+		RuntimeObject* L_40 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = V_1;
+		NullCheck(L_40);
+		int32_t L_43;
+		L_43 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_40, L_41, 0, L_42, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = V_3;
+		int32_t L_46 = V_4;
+		int32_t L_47 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_44, 0, (RuntimeArray*)L_45, L_46, L_47, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = V_0;
+		NullCheck(L_48);
+		uint8_t* L_49 = ((L_48)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_50 = *((uint8_t*)L_49);
+		*((int8_t*)L_49) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_50, 1)));
+		int32_t L_51 = V_4;
+		int32_t L_52 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_51, L_52));
+		RuntimeObject* L_53 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = V_1;
+		NullCheck(L_53);
+		int32_t L_56;
+		L_56 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_53, L_54, 0, L_55, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_57 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = V_3;
+		int32_t L_59 = V_4;
+		int32_t L_60 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_57, 0, (RuntimeArray*)L_58, L_59, L_60, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_61 = V_3;
+		NullCheck(L_61);
+		int32_t L_62 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((!(((uint32_t)((int32_t)(((RuntimeArray*)L_61)->max_length))) == ((uint32_t)((int32_t)(L_62<<1))))))
+		{
+			goto IL_018c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = V_0;
+		NullCheck(L_63);
+		uint8_t* L_64 = ((L_63)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_65 = *((uint8_t*)L_64);
+		*((int8_t*)L_64) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_65, 1)));
+		int32_t L_66 = V_4;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_67 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_66, L_67));
+		RuntimeObject* L_68 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_69 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70 = V_1;
+		NullCheck(L_68);
+		int32_t L_71;
+		L_71 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_68, L_69, 0, L_70, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_72 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_73 = V_3;
+		int32_t L_74 = V_4;
+		int32_t L_75 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_72, 0, (RuntimeArray*)L_73, L_74, L_75, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = V_0;
+		NullCheck(L_76);
+		uint8_t* L_77 = ((L_76)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)));
+		int32_t L_78 = *((uint8_t*)L_77);
+		*((int8_t*)L_77) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_78, 1)));
+		int32_t L_79 = V_4;
+		int32_t L_80 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_79, L_80));
+		RuntimeObject* L_81 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_82 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = V_1;
+		NullCheck(L_81);
+		int32_t L_84;
+		L_84 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_81, L_82, 0, L_83, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_85 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = V_3;
+		int32_t L_87 = V_4;
+		int32_t L_88 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_85, 0, (RuntimeArray*)L_86, L_87, L_88, NULL);
+	}
+
+IL_018c:
+	{
+		RuntimeObject* L_89 = __this->___theCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_90 = V_3;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_91 = (KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)il2cpp_codegen_object_new(KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		KeyParameter__ctor_m6F40CE65781E440BF20F17867ECA04BF6A8A660F(L_91, L_90, NULL);
+		NullCheck(L_89);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_89, (bool)1, L_91);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_92 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_93 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_94 = V_1;
+		GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97(L_92, 0, L_93, L_94, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_95 = V_1;
+		GcmSivBlockCipher_mulX_mF043C64A02378484380214EF4848B0C4F9A42F9D(L_95, NULL);
+		RuntimeObject* L_96 = __this->___theMultiplier;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_97 = V_1;
+		NullCheck(L_96);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(0, IGcmMultiplier_t55BC3A53417AEC3B9B54D02A80D830246C5C422C_il2cpp_TypeInfo_var, L_96, L_97);
+		int32_t L_98 = __this->___theFlags;
+		int32_t L_99 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___INIT;
+		__this->___theFlags = ((int32_t)(L_98|L_99));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivBlockCipher__cctor_mD752593803CEE3373CA667420EF7D06B15BAF3F1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN = ((int32_t)16);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___HALFBUFLEN = ((int32_t)(L_0>>1));
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___NONCELEN = ((int32_t)12);
+		int32_t L_1 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MAX_DATALEN = ((int32_t)il2cpp_codegen_subtract(((int32_t)2147483639), L_1));
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___MASK = (uint8_t)((int32_t)128);
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___ADD = (uint8_t)((int32_t)225);
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___INIT = 1;
+		((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___AEAD_COMPLETE = 2;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivCache__ctor_m5485224467B7477F8A534F2CFCD5D23707FA939D (GcmSivCache_t038B5949CF207068264F90C4A6B4ADB001B95412* __this, const RuntimeMethod* method) 
+{
+	{
+		MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher__ctor_m787F60A2D2AD2422F90BCFB087C717007098C415 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* ___0_parent, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_0);
+		__this->___theBuffer = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theBuffer), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)1);
+		__this->___theByte = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___theByte), (void*)L_2);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_3 = ___0_parent;
+		__this->___parent = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___parent), (void*)L_3);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) 
+{
+	{
+		uint64_t L_0 = __this->___numHashed;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_Reset_mE2F85F570C452BACD70D1B32576A47326F8245CB (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->___numActive = 0;
+		__this->___numHashed = ((int64_t)0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_UpdateHash_m65D0499919FA812B01A4695001F54A93851C4877 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, uint8_t ___0_pByte, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___theByte;
+		uint8_t L_1 = ___0_pByte;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___theByte;
+		GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A(__this, L_2, 0, 1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_UpdateHash_m6A40C784DE0E715F1018774A700AA588015A115A (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_pBuffer, int32_t ___1_pOffset, int32_t ___2_pLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		int32_t L_1 = __this->___numActive;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_0, L_1));
+		V_1 = 0;
+		int32_t L_2 = ___2_pLen;
+		V_2 = L_2;
+		int32_t L_3 = __this->___numActive;
+		if ((((int32_t)L_3) <= ((int32_t)0)))
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		int32_t L_4 = ___2_pLen;
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_4) < ((int32_t)L_5)))
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_pBuffer;
+		int32_t L_7 = ___1_pOffset;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___theBuffer;
+		int32_t L_9 = __this->___numActive;
+		int32_t L_10 = V_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_6, L_7, (RuntimeArray*)L_8, L_9, L_10, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___theBuffer;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_12 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_13 = __this->___parent;
+		NullCheck(L_13);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = L_13->___theReverse;
+		GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97(L_11, 0, L_12, L_14, NULL);
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_15 = __this->___parent;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_16 = __this->___parent;
+		NullCheck(L_16);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = L_16->___theReverse;
+		NullCheck(L_15);
+		GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1(L_15, L_17, NULL);
+		int32_t L_18 = V_1;
+		int32_t L_19 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_18, L_19));
+		int32_t L_20 = V_2;
+		int32_t L_21 = V_0;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_20, L_21));
+		__this->___numActive = 0;
+		goto IL_00ba;
+	}
+
+IL_007b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_pBuffer;
+		int32_t L_23 = ___1_pOffset;
+		int32_t L_24 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_25 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_26 = __this->___parent;
+		NullCheck(L_26);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = L_26->___theReverse;
+		GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97(L_22, ((int32_t)il2cpp_codegen_add(L_23, L_24)), L_25, L_27, NULL);
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_28 = __this->___parent;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_29 = __this->___parent;
+		NullCheck(L_29);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = L_29->___theReverse;
+		NullCheck(L_28);
+		GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1(L_28, L_30, NULL);
+		int32_t L_31 = V_1;
+		int32_t L_32 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_31, L_32));
+		int32_t L_33 = V_2;
+		int32_t L_34 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_33, L_34));
+	}
+
+IL_00ba:
+	{
+		int32_t L_35 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		int32_t L_36 = ((GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_StaticFields*)il2cpp_codegen_static_fields_for(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var))->___BUFLEN;
+		if ((((int32_t)L_35) >= ((int32_t)L_36)))
+		{
+			goto IL_007b;
+		}
+	}
+	{
+		int32_t L_37 = V_2;
+		if ((((int32_t)L_37) <= ((int32_t)0)))
+		{
+			goto IL_00ea;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = ___0_pBuffer;
+		int32_t L_39 = ___1_pOffset;
+		int32_t L_40 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = __this->___theBuffer;
+		int32_t L_42 = __this->___numActive;
+		int32_t L_43 = V_2;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_38, ((int32_t)il2cpp_codegen_add(L_39, L_40)), (RuntimeArray*)L_41, L_42, L_43, NULL);
+		int32_t L_44 = __this->___numActive;
+		int32_t L_45 = V_2;
+		__this->___numActive = ((int32_t)il2cpp_codegen_add(L_44, L_45));
+	}
+
+IL_00ea:
+	{
+		uint64_t L_46 = __this->___numHashed;
+		int32_t L_47 = ___2_pLen;
+		__this->___numHashed = ((int64_t)il2cpp_codegen_add((int64_t)L_46, ((int64_t)L_47)));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmSivHasher_completeHash_mA5052320B3280533E5331F856CFDB65AAA7C5DC0 (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = __this->___numActive;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_004d;
+		}
+	}
+	{
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_1 = __this->___parent;
+		NullCheck(L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = L_1->___theReverse;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_2, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___theBuffer;
+		int32_t L_4 = __this->___numActive;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_5 = __this->___parent;
+		NullCheck(L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = L_5->___theReverse;
+		il2cpp_codegen_runtime_class_init_inline(GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974_il2cpp_TypeInfo_var);
+		GcmSivBlockCipher_fillReverse_m414343C3CC81483A455475806F6862EDE71C4E97(L_3, 0, L_4, L_6, NULL);
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_7 = __this->___parent;
+		GcmSivBlockCipher_t334DEDB4FEB656718FF057C22D19BA79FF317974* L_8 = __this->___parent;
+		NullCheck(L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = L_8->___theReverse;
+		NullCheck(L_7);
+		GcmSivBlockCipher_gHASH_m1A6EEE647014103BDF387A873B8237E2E3DD8FC1(L_7, L_9, NULL);
+	}
+
+IL_004d:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GOfbBlockCipher__ctor_mB687E203B82036038F04EA267A637F114530C8C2 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		__this->___firstStep = (bool)1;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		__this->___blockSize = L_2;
+		int32_t L_3 = __this->___blockSize;
+		if ((((int32_t)L_3) == ((int32_t)8)))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral97A9A868349D6F48CDEEB77E1B607C7ECD80E72E)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&GOfbBlockCipher__ctor_mB687E203B82036038F04EA267A637F114530C8C2_RuntimeMethod_var)));
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_5 = ___0_cipher;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		__this->___IV = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_7);
+		RuntimeObject* L_8 = ___0_cipher;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		__this->___ofbV = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbV), (void*)L_10);
+		RuntimeObject* L_11 = ___0_cipher;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_11);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_12);
+		__this->___ofbOutV = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbOutV), (void*)L_13);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* GOfbBlockCipher_get_UnderlyingCipher_m502CE94B2878BFFA086906BEB1268920CD74DB5B (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GOfbBlockCipher_Init_m3E28D11D3B33AE6B5EBD37174ED1165DC6987698 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		__this->___firstStep = (bool)1;
+		__this->___N3 = 0;
+		__this->___N4 = 0;
+		RuntimeObject* L_0 = ___1_parameters;
+		if (!((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_0, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0094;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___1_parameters;
+		V_0 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)CastclassClass((RuntimeObject*)L_1, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_2 = V_0;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_2, NULL);
+		V_1 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_1;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___IV;
+		NullCheck(L_5);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))) >= ((int32_t)((int32_t)(((RuntimeArray*)L_5)->max_length)))))
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___IV;
+		NullCheck(L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_1;
+		NullCheck(L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
+		NullCheck(L_10);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_6, 0, (RuntimeArray*)L_7, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_8)->max_length)), ((int32_t)(((RuntimeArray*)L_9)->max_length)))), ((int32_t)(((RuntimeArray*)L_10)->max_length)), NULL);
+		V_2 = 0;
+		goto IL_0065;
+	}
+
+IL_0058:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___IV;
+		int32_t L_12 = V_2;
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (uint8_t)0);
+		int32_t L_13 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_0065:
+	{
+		int32_t L_14 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___IV;
+		NullCheck(L_15);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_1;
+		NullCheck(L_16);
+		if ((((int32_t)L_14) < ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_15)->max_length)), ((int32_t)(((RuntimeArray*)L_16)->max_length)))))))
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		goto IL_008c;
+	}
+
+IL_0076:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___IV;
+		NullCheck(L_19);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_17, 0, (RuntimeArray*)L_18, 0, ((int32_t)(((RuntimeArray*)L_19)->max_length)), NULL);
+	}
+
+IL_008c:
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_20 = V_0;
+		NullCheck(L_20);
+		RuntimeObject* L_21;
+		L_21 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_20, NULL);
+		___1_parameters = L_21;
+	}
+
+IL_0094:
+	{
+		GOfbBlockCipher_Reset_m3FE92F9385DD155AEBDBCFDB8CBABF7381477D69(__this, NULL);
+		RuntimeObject* L_22 = ___1_parameters;
+		if (!L_22)
+		{
+			goto IL_00aa;
+		}
+	}
+	{
+		RuntimeObject* L_23 = __this->___cipher;
+		RuntimeObject* L_24 = ___1_parameters;
+		NullCheck(L_23);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23, (bool)1, L_24);
+	}
+
+IL_00aa:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* GOfbBlockCipher_get_AlgorithmName_m3A5D4000D8190C367D194C2E60C9C9A87CA3DBFD (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB2C8D3FBAAD06D3594B0F1E444B21F1F2C527617);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralB2C8D3FBAAD06D3594B0F1E444B21F1F2C527617, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool GOfbBlockCipher_get_IsPartialBlockOkay_m2C2A48CA8C772DBD138EEC3AFAC28DB3BBA5F9B0 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GOfbBlockCipher_GetBlockSize_m4F6948032E548A2CDFB1C0DA3F167AE313C6BA04 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___blockSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t GOfbBlockCipher_ProcessBlock_m0FABCBB9B7D61A92D7AFC830B4C7B700C6BCF166 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = __this->___blockSize;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_output;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		bool L_6 = __this->___firstStep;
+		if (!L_6)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		__this->___firstStep = (bool)0;
+		RuntimeObject* L_7 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___ofbOutV;
+		NullCheck(L_7);
+		int32_t L_10;
+		L_10 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_7, L_8, 0, L_9, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___ofbOutV;
+		uint32_t L_12;
+		L_12 = Pack_LE_To_UInt32_mD29A82809004F7E328D35274BD077D7BC250209C(L_11, 0, NULL);
+		__this->___N3 = L_12;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___ofbOutV;
+		uint32_t L_14;
+		L_14 = Pack_LE_To_UInt32_mD29A82809004F7E328D35274BD077D7BC250209C(L_13, 4, NULL);
+		__this->___N4 = L_14;
+	}
+
+IL_0072:
+	{
+		int32_t L_15 = __this->___N3;
+		__this->___N3 = ((int32_t)il2cpp_codegen_add(L_15, ((int32_t)16843009)));
+		int32_t L_16 = __this->___N4;
+		__this->___N4 = ((int32_t)il2cpp_codegen_add(L_16, ((int32_t)16843012)));
+		int32_t L_17 = __this->___N4;
+		if ((((int32_t)L_17) >= ((int32_t)((int32_t)16843012))))
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		int32_t L_18 = __this->___N4;
+		if ((((int32_t)L_18) <= ((int32_t)0)))
+		{
+			goto IL_00ba;
+		}
+	}
+	{
+		int32_t L_19 = __this->___N4;
+		__this->___N4 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_00ba:
+	{
+		int32_t L_20 = __this->___N3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___ofbV;
+		Pack_UInt32_To_LE_m5257D54DB27EC5D905B28543D77303149C0BFD45(L_20, L_21, 0, NULL);
+		int32_t L_22 = __this->___N4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = __this->___ofbV;
+		Pack_UInt32_To_LE_m5257D54DB27EC5D905B28543D77303149C0BFD45(L_22, L_23, 4, NULL);
+		RuntimeObject* L_24 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = __this->___ofbOutV;
+		NullCheck(L_24);
+		int32_t L_27;
+		L_27 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24, L_25, 0, L_26, 0);
+		V_0 = 0;
+		goto IL_0115;
+	}
+
+IL_00fc:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = ___2_output;
+		int32_t L_29 = ___3_outOff;
+		int32_t L_30 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = __this->___ofbOutV;
+		int32_t L_32 = V_0;
+		NullCheck(L_31);
+		int32_t L_33 = L_32;
+		uint8_t L_34 = (L_31)->GetAt(static_cast<il2cpp_array_size_t>(L_33));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = ___0_input;
+		int32_t L_36 = ___1_inOff;
+		int32_t L_37 = V_0;
+		NullCheck(L_35);
+		int32_t L_38 = ((int32_t)il2cpp_codegen_add(L_36, L_37));
+		uint8_t L_39 = (L_35)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
+		NullCheck(L_28);
+		(L_28)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_29, L_30))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_34^(int32_t)L_39))));
+		int32_t L_40 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_40, 1));
+	}
+
+IL_0115:
+	{
+		int32_t L_41 = V_0;
+		int32_t L_42 = __this->___blockSize;
+		if ((((int32_t)L_41) < ((int32_t)L_42)))
+		{
+			goto IL_00fc;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___ofbV;
+		int32_t L_44 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = __this->___ofbV;
+		NullCheck(L_46);
+		int32_t L_47 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_43, L_44, (RuntimeArray*)L_45, 0, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_46)->max_length)), L_47)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = __this->___ofbOutV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = __this->___ofbV;
+		NullCheck(L_50);
+		int32_t L_51 = __this->___blockSize;
+		int32_t L_52 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_48, 0, (RuntimeArray*)L_49, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_50)->max_length)), L_51)), L_52, NULL);
+		int32_t L_53 = __this->___blockSize;
+		return L_53;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GOfbBlockCipher_Reset_m3FE92F9385DD155AEBDBCFDB8CBABF7381477D69 (GOfbBlockCipher_t6DAF87A1C3625316A9E5ADA316CB67661A1C4A70* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___IV;
+		NullCheck(L_2);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_0, 0, (RuntimeArray*)L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_SetNb_m3BACE89E78D8A74D14120272283FE2016C3CAE19 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_Nb, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_Nb;
+		if ((((int32_t)L_0) == ((int32_t)4)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		int32_t L_1 = ___0_Nb;
+		if ((((int32_t)L_1) == ((int32_t)6)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		int32_t L_2 = ___0_Nb;
+		if ((!(((uint32_t)L_2) == ((uint32_t)8))))
+		{
+			goto IL_0014;
+		}
+	}
+
+IL_000c:
+	{
+		int32_t L_3 = ___0_Nb;
+		__this->___Nb_ = L_3;
+		return;
+	}
+
+IL_0014:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral86676EF5625B07BB6A212B0248104BFAD8CDFD5C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_SetNb_m3BACE89E78D8A74D14120272283FE2016C3CAE19_RuntimeMethod_var)));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher__ctor_m4F23E47F49FE3840F662B4E9EEA4B05D46A25BB2 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, RuntimeObject* ___0_engine, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_engine;
+		KCcmBlockCipher__ctor_mA15C089C856B47BA07D907243E2D06782C71176D(__this, L_0, 4, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher__ctor_mA15C089C856B47BA07D907243E2D06782C71176D (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, RuntimeObject* ___0_engine, int32_t ___1_Nb, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B(L_0, NULL);
+		__this->___associatedText = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___associatedText), (void*)L_0);
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B(L_1, NULL);
+		__this->___data = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___data), (void*)L_1);
+		__this->___Nb_ = 4;
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_2 = ___0_engine;
+		__this->___engine = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___engine), (void*)L_2);
+		RuntimeObject* L_3 = ___0_engine;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_3);
+		__this->___macSize = L_4;
+		RuntimeObject* L_5 = ___0_engine;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		__this->___nonce = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonce), (void*)L_7);
+		RuntimeObject* L_8 = ___0_engine;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		__this->___initialAssociatedText = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)L_10);
+		RuntimeObject* L_11 = ___0_engine;
+		NullCheck(L_11);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_11);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_12);
+		__this->___mac = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mac), (void*)L_13);
+		RuntimeObject* L_14 = ___0_engine;
+		NullCheck(L_14);
+		int32_t L_15;
+		L_15 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_14);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_15);
+		__this->___macBlock = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)L_16);
+		RuntimeObject* L_17 = ___0_engine;
+		NullCheck(L_17);
+		int32_t L_18;
+		L_18 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_17);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_18);
+		__this->___G1 = L_19;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___G1), (void*)L_19);
+		RuntimeObject* L_20 = ___0_engine;
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_20);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_21);
+		__this->___buffer = L_22;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___buffer), (void*)L_22);
+		RuntimeObject* L_23 = ___0_engine;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_24);
+		__this->___s = L_25;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___s), (void*)L_25);
+		RuntimeObject* L_26 = ___0_engine;
+		NullCheck(L_26);
+		int32_t L_27;
+		L_27 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_26);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_27);
+		__this->___counter = L_28;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___counter), (void*)L_28);
+		int32_t L_29 = ___1_Nb;
+		KCcmBlockCipher_SetNb_m3BACE89E78D8A74D14120272283FE2016C3CAE19(__this, L_29, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_Init_mC5DA35898A51F517AFF766A39E1CE32EA3F1C10B (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* V_1 = NULL;
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_2 = NULL;
+	{
+		RuntimeObject* L_0 = ___1_parameters;
+		V_1 = ((AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380*)IsInstClass((RuntimeObject*)L_0, AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_1 = V_1;
+		if (!L_1)
+		{
+			goto IL_006c;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_2 = V_1;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_2);
+		il2cpp_codegen_runtime_class_init_inline(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		int32_t L_4 = ((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___MAX_MAC_BIT_LENGTH;
+		if ((((int32_t)L_3) > ((int32_t)L_4)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_5 = V_1;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_5);
+		il2cpp_codegen_runtime_class_init_inline(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		int32_t L_7 = ((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___MIN_MAC_BIT_LENGTH;
+		if ((((int32_t)L_6) < ((int32_t)L_7)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_8 = V_1;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_8);
+		if (!((int32_t)(L_9%8)))
+		{
+			goto IL_0039;
+		}
+	}
+
+IL_002e:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_10 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_10, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2367BCDD7B214D5EEC78058C7E0F28C2DB18486F)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_Init_mC5DA35898A51F517AFF766A39E1CE32EA3F1C10B_RuntimeMethod_var)));
+	}
+
+IL_0039:
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_11 = V_1;
+		NullCheck(L_11);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12;
+		L_12 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(7, L_11);
+		__this->___nonce = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonce), (void*)L_12);
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_13 = V_1;
+		NullCheck(L_13);
+		int32_t L_14;
+		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_13);
+		il2cpp_codegen_runtime_class_init_inline(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		int32_t L_15 = ((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___BITS_IN_BYTE;
+		__this->___macSize = ((int32_t)(L_14/L_15));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_16 = V_1;
+		NullCheck(L_16);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17;
+		L_17 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_16);
+		__this->___initialAssociatedText = L_17;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)L_17);
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_18 = V_1;
+		NullCheck(L_18);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_19;
+		L_19 = VirtualFuncInvoker0< KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* >::Invoke(4, L_18);
+		V_0 = L_19;
+		goto IL_00ae;
+	}
+
+IL_006c:
+	{
+		RuntimeObject* L_20 = ___1_parameters;
+		V_2 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_20, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_21 = V_2;
+		if (!L_21)
+		{
+			goto IL_00a3;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_22 = V_2;
+		NullCheck(L_22);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23;
+		L_23 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_22, NULL);
+		__this->___nonce = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___nonce), (void*)L_23);
+		RuntimeObject* L_24 = __this->___engine;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24);
+		__this->___macSize = L_25;
+		__this->___initialAssociatedText = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_26 = V_2;
+		NullCheck(L_26);
+		RuntimeObject* L_27;
+		L_27 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_26, NULL);
+		V_0 = L_27;
+		goto IL_00ae;
+	}
+
+IL_00a3:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_28 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_28, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC1247379A9C42BAF4DAD87F9ABE2F0CB38AF22A2)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_28, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_Init_mC5DA35898A51F517AFF766A39E1CE32EA3F1C10B_RuntimeMethod_var)));
+	}
+
+IL_00ae:
+	{
+		int32_t L_29 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_29);
+		__this->___mac = L_30;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mac), (void*)L_30);
+		bool L_31 = ___0_forEncryption;
+		__this->___forEncryption = L_31;
+		RuntimeObject* L_32 = __this->___engine;
+		RuntimeObject* L_33 = V_0;
+		NullCheck(L_32);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_32, (bool)1, L_33);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___counter;
+		NullCheck(L_34);
+		(L_34)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = __this->___initialAssociatedText;
+		if (!L_35)
+		{
+			goto IL_00f9;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_37 = __this->___initialAssociatedText;
+		NullCheck(L_37);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(22, __this, L_36, 0, ((int32_t)(((RuntimeArray*)L_37)->max_length)));
+	}
+
+IL_00f9:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KCcmBlockCipher_get_AlgorithmName_m150AB19D54080DA8CA702FC17274D025CFCCA327 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC8395859B32B7B887C6F2ED68A0C1A5C2784CD17);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___engine;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralC8395859B32B7B887C6F2ED68A0C1A5C2784CD17, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_GetBlockSize_m99391D73AD80572CF345957E97FF1E4BFACF956D (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___engine;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KCcmBlockCipher_get_UnderlyingCipher_m8ABCF10CD34DB62110D7C073C56AB13554F653AE (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___engine;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessAadByte_mADD9451B0A3AF894EC72E424ABCCF61711BC0EBF (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = __this->___associatedText;
+		uint8_t L_1 = ___0_input;
+		NullCheck(L_0);
+		VirtualActionInvoker1< uint8_t >::Invoke(39, L_0, L_1);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessAadBytes_m6D212853FCBB7D26096A6A710C7B7D489251B506 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = __this->___associatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_input;
+		int32_t L_2 = ___1_inOff;
+		int32_t L_3 = ___2_len;
+		NullCheck(L_0);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(37, L_0, L_1, L_2, L_3);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_assocText, int32_t ___1_assocOff, int32_t ___2_assocLen, int32_t ___3_dataLen, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	{
+		int32_t L_0 = ___2_assocLen;
+		int32_t L_1 = ___1_assocOff;
+		RuntimeObject* L_2 = __this->___engine;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_0, L_1))) >= ((int32_t)L_3)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral38D09B1907F51A21FA890AD1B24D91155B49D4DB)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01_RuntimeMethod_var)));
+	}
+
+IL_001b:
+	{
+		int32_t L_5 = ___2_assocLen;
+		RuntimeObject* L_6 = __this->___engine;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_6);
+		if (!((int32_t)(L_5%L_7)))
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral885C1F522AFB0B733EF983628BB641707475502A)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01_RuntimeMethod_var)));
+	}
+
+IL_0035:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___G1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___nonce;
+		NullCheck(L_11);
+		int32_t L_12 = __this->___Nb_;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_9, 0, (RuntimeArray*)L_10, 0, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_11)->max_length)), L_12)), 1)), NULL);
+		int32_t L_13 = ___3_dataLen;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___buffer;
+		KCcmBlockCipher_intToBytes_m2E59B64D51D5BC0F079E547BDA1D73DC6A2900F8(__this, L_13, L_14, 0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___G1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = __this->___nonce;
+		NullCheck(L_17);
+		int32_t L_18 = __this->___Nb_;
+		il2cpp_codegen_runtime_class_init_inline(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		int32_t L_19 = ((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___BYTES_IN_INT;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_15, 0, (RuntimeArray*)L_16, ((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_17)->max_length)), L_18)), 1)), L_19, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___G1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___G1;
+		NullCheck(L_21);
+		int32_t L_22 = __this->___macSize;
+		uint8_t L_23;
+		L_23 = KCcmBlockCipher_getFlag_m8783B5E89622C118BF4C503F7E78773199BE5E7B(__this, (bool)1, L_22, NULL);
+		NullCheck(L_20);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_21)->max_length)), 1))), (uint8_t)L_23);
+		RuntimeObject* L_24 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___G1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = __this->___macBlock;
+		NullCheck(L_24);
+		int32_t L_27;
+		L_27 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24, L_25, 0, L_26, 0);
+		int32_t L_28 = ___2_assocLen;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___buffer;
+		KCcmBlockCipher_intToBytes_m2E59B64D51D5BC0F079E547BDA1D73DC6A2900F8(__this, L_28, L_29, 0, NULL);
+		int32_t L_30 = ___2_assocLen;
+		RuntimeObject* L_31 = __this->___engine;
+		NullCheck(L_31);
+		int32_t L_32;
+		L_32 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_31);
+		int32_t L_33 = __this->___Nb_;
+		if ((((int32_t)L_30) > ((int32_t)((int32_t)il2cpp_codegen_subtract(L_32, L_33)))))
+		{
+			goto IL_015e;
+		}
+	}
+	{
+		V_1 = 0;
+		goto IL_0110;
+	}
+
+IL_00ef:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___buffer;
+		int32_t L_35 = V_1;
+		int32_t L_36 = __this->___Nb_;
+		NullCheck(L_34);
+		uint8_t* L_37 = ((L_34)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_35, L_36)))));
+		int32_t L_38 = *((uint8_t*)L_37);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = ___0_assocText;
+		int32_t L_40 = ___1_assocOff;
+		int32_t L_41 = V_1;
+		NullCheck(L_39);
+		int32_t L_42 = ((int32_t)il2cpp_codegen_add(L_40, L_41));
+		uint8_t L_43 = (L_39)->GetAt(static_cast<il2cpp_array_size_t>(L_42));
+		*((int8_t*)L_37) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_38^(int32_t)L_43)));
+		int32_t L_44 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_44, 1));
+	}
+
+IL_0110:
+	{
+		int32_t L_45 = V_1;
+		int32_t L_46 = ___2_assocLen;
+		if ((((int32_t)L_45) < ((int32_t)L_46)))
+		{
+			goto IL_00ef;
+		}
+	}
+	{
+		V_2 = 0;
+		goto IL_0135;
+	}
+
+IL_0118:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___macBlock;
+		int32_t L_48 = V_2;
+		NullCheck(L_47);
+		uint8_t* L_49 = ((L_47)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_48)));
+		int32_t L_50 = *((uint8_t*)L_49);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___buffer;
+		int32_t L_52 = V_2;
+		NullCheck(L_51);
+		int32_t L_53 = L_52;
+		uint8_t L_54 = (L_51)->GetAt(static_cast<il2cpp_array_size_t>(L_53));
+		*((int8_t*)L_49) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_50^(int32_t)L_54)));
+		int32_t L_55 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_55, 1));
+	}
+
+IL_0135:
+	{
+		int32_t L_56 = V_2;
+		RuntimeObject* L_57 = __this->___engine;
+		NullCheck(L_57);
+		int32_t L_58;
+		L_58 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_57);
+		if ((((int32_t)L_56) < ((int32_t)L_58)))
+		{
+			goto IL_0118;
+		}
+	}
+	{
+		RuntimeObject* L_59 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_61 = __this->___macBlock;
+		NullCheck(L_59);
+		int32_t L_62;
+		L_62 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_59, L_60, 0, L_61, 0);
+		return;
+	}
+
+IL_015e:
+	{
+		V_3 = 0;
+		goto IL_017f;
+	}
+
+IL_0162:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = __this->___macBlock;
+		int32_t L_64 = V_3;
+		NullCheck(L_63);
+		uint8_t* L_65 = ((L_63)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_64)));
+		int32_t L_66 = *((uint8_t*)L_65);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_67 = __this->___buffer;
+		int32_t L_68 = V_3;
+		NullCheck(L_67);
+		int32_t L_69 = L_68;
+		uint8_t L_70 = (L_67)->GetAt(static_cast<il2cpp_array_size_t>(L_69));
+		*((int8_t*)L_65) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_66^(int32_t)L_70)));
+		int32_t L_71 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_71, 1));
+	}
+
+IL_017f:
+	{
+		int32_t L_72 = V_3;
+		RuntimeObject* L_73 = __this->___engine;
+		NullCheck(L_73);
+		int32_t L_74;
+		L_74 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_73);
+		if ((((int32_t)L_72) < ((int32_t)L_74)))
+		{
+			goto IL_0162;
+		}
+	}
+	{
+		RuntimeObject* L_75 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___macBlock;
+		NullCheck(L_75);
+		int32_t L_78;
+		L_78 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_75, L_76, 0, L_77, 0);
+		int32_t L_79 = ___2_assocLen;
+		V_0 = L_79;
+		goto IL_0214;
+	}
+
+IL_01ab:
+	{
+		V_4 = 0;
+		goto IL_01ce;
+	}
+
+IL_01b0:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = __this->___macBlock;
+		int32_t L_81 = V_4;
+		NullCheck(L_80);
+		uint8_t* L_82 = ((L_80)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_81)));
+		int32_t L_83 = *((uint8_t*)L_82);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_84 = ___0_assocText;
+		int32_t L_85 = V_4;
+		int32_t L_86 = ___1_assocOff;
+		NullCheck(L_84);
+		int32_t L_87 = ((int32_t)il2cpp_codegen_add(L_85, L_86));
+		uint8_t L_88 = (L_84)->GetAt(static_cast<il2cpp_array_size_t>(L_87));
+		*((int8_t*)L_82) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_83^(int32_t)L_88)));
+		int32_t L_89 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_89, 1));
+	}
+
+IL_01ce:
+	{
+		int32_t L_90 = V_4;
+		RuntimeObject* L_91 = __this->___engine;
+		NullCheck(L_91);
+		int32_t L_92;
+		L_92 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_91);
+		if ((((int32_t)L_90) < ((int32_t)L_92)))
+		{
+			goto IL_01b0;
+		}
+	}
+	{
+		RuntimeObject* L_93 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_94 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_95 = __this->___macBlock;
+		NullCheck(L_93);
+		int32_t L_96;
+		L_96 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_93, L_94, 0, L_95, 0);
+		int32_t L_97 = ___1_assocOff;
+		RuntimeObject* L_98 = __this->___engine;
+		NullCheck(L_98);
+		int32_t L_99;
+		L_99 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_98);
+		___1_assocOff = ((int32_t)il2cpp_codegen_add(L_97, L_99));
+		int32_t L_100 = V_0;
+		RuntimeObject* L_101 = __this->___engine;
+		NullCheck(L_101);
+		int32_t L_102;
+		L_102 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_101);
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_100, L_102));
+	}
+
+IL_0214:
+	{
+		int32_t L_103 = V_0;
+		if (L_103)
+		{
+			goto IL_01ab;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_ProcessByte_m05A5C32F42E94801284739C1380B57ECE2FB2F7F (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, uint8_t ___0_input, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = __this->___data;
+		uint8_t L_1 = ___0_input;
+		NullCheck(L_0);
+		VirtualActionInvoker1< uint8_t >::Invoke(39, L_0, L_1);
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_ProcessBytes_m1CEBAB1977182CE21B70C6DCD3579028B88C9FCC (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_inLen, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = ___2_inLen;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = __this->___data;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_input;
+		int32_t L_5 = ___1_inOff;
+		int32_t L_6 = ___2_inLen;
+		NullCheck(L_3);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(37, L_3, L_4, L_5, L_6);
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_ProcessPacket_mC2C78352477C39B4BAD7E58452034D600DBF5628 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral593CBFE95E3FA15438E893EF8E8CBD31F861CDE1);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_7 = NULL;
+	int32_t V_8 = 0;
+	int32_t V_9 = 0;
+	int32_t V_10 = 0;
+	int32_t V_11 = 0;
+	int32_t G_B3_0 = 0;
+	int32_t G_B2_0 = 0;
+	int32_t G_B4_0 = 0;
+	int32_t G_B4_1 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = ___2_len;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___3_output;
+		int32_t L_4 = ___4_outOff;
+		int32_t L_5 = ___2_len;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_6 = __this->___associatedText;
+		NullCheck(L_6);
+		int64_t L_7;
+		L_7 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_6);
+		if ((((int64_t)L_7) <= ((int64_t)((int64_t)0))))
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_8 = __this->___associatedText;
+		NullCheck(L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9;
+		L_9 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(41, L_8);
+		V_0 = L_9;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_10 = __this->___associatedText;
+		NullCheck(L_10);
+		int64_t L_11;
+		L_11 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_10);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_12;
+		L_12 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_11, NULL);
+		V_1 = L_12;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_13 = __this->___data;
+		NullCheck(L_13);
+		int64_t L_14;
+		L_14 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_13);
+		int32_t L_15;
+		L_15 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_14, NULL);
+		bool L_16 = __this->___forEncryption;
+		if (L_16)
+		{
+			G_B3_0 = L_15;
+			goto IL_0068;
+		}
+		G_B2_0 = L_15;
+	}
+	{
+		int32_t L_17 = __this->___macSize;
+		G_B4_0 = L_17;
+		G_B4_1 = G_B2_0;
+		goto IL_0069;
+	}
+
+IL_0068:
+	{
+		G_B4_0 = 0;
+		G_B4_1 = G_B3_0;
+	}
+
+IL_0069:
+	{
+		V_2 = ((int32_t)il2cpp_codegen_subtract(G_B4_1, G_B4_0));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = V_0;
+		int32_t L_19 = V_1;
+		int32_t L_20 = V_2;
+		KCcmBlockCipher_ProcessAAD_m722B375E4210E58DBFA5D6ABF1076104D0D3DB01(__this, L_18, 0, L_19, L_20, NULL);
+	}
+
+IL_0075:
+	{
+		bool L_21 = __this->___forEncryption;
+		if (!L_21)
+		{
+			goto IL_01a3;
+		}
+	}
+	{
+		int32_t L_22 = ___2_len;
+		RuntimeObject* L_23 = __this->___engine;
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23);
+		Check_DataLength_m90CCC2AB9714A8B37824E07BCF040902A06A0ECF((bool)((!(((uint32_t)((int32_t)(L_22%L_24))) <= ((uint32_t)0)))? 1 : 0), _stringLiteral593CBFE95E3FA15438E893EF8E8CBD31F861CDE1, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = ___0_input;
+		int32_t L_26 = ___1_inOff;
+		int32_t L_27 = ___2_len;
+		KCcmBlockCipher_CalculateMac_mED1572685A1339F9F303B8106285F075BEED53A3(__this, L_25, L_26, L_27, NULL);
+		RuntimeObject* L_28 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = __this->___s;
+		NullCheck(L_28);
+		int32_t L_31;
+		L_31 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_28, L_29, 0, L_30, 0);
+		int32_t L_32 = ___2_len;
+		V_3 = L_32;
+		goto IL_00fa;
+	}
+
+IL_00c1:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = ___0_input;
+		int32_t L_34 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = ___3_output;
+		int32_t L_36 = ___4_outOff;
+		KCcmBlockCipher_ProcessBlock_m21638CE80407F66AA48AE9C890182FF541C571B2(__this, L_33, L_34, L_35, L_36, NULL);
+		int32_t L_37 = V_3;
+		RuntimeObject* L_38 = __this->___engine;
+		NullCheck(L_38);
+		int32_t L_39;
+		L_39 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_38);
+		V_3 = ((int32_t)il2cpp_codegen_subtract(L_37, L_39));
+		int32_t L_40 = ___1_inOff;
+		RuntimeObject* L_41 = __this->___engine;
+		NullCheck(L_41);
+		int32_t L_42;
+		L_42 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_41);
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_40, L_42));
+		int32_t L_43 = ___4_outOff;
+		RuntimeObject* L_44 = __this->___engine;
+		NullCheck(L_44);
+		int32_t L_45;
+		L_45 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_44);
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_43, L_45));
+	}
+
+IL_00fa:
+	{
+		int32_t L_46 = V_3;
+		if ((((int32_t)L_46) > ((int32_t)0)))
+		{
+			goto IL_00c1;
+		}
+	}
+	{
+		V_4 = 0;
+		goto IL_0124;
+	}
+
+IL_0103:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47 = __this->___s;
+		int32_t L_48 = V_4;
+		NullCheck(L_47);
+		uint8_t* L_49 = ((L_47)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_48)));
+		int32_t L_50 = *((uint8_t*)L_49);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___counter;
+		int32_t L_52 = V_4;
+		NullCheck(L_51);
+		int32_t L_53 = L_52;
+		uint8_t L_54 = (L_51)->GetAt(static_cast<il2cpp_array_size_t>(L_53));
+		*((int8_t*)L_49) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_50, (int32_t)L_54)));
+		int32_t L_55 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_add(L_55, 1));
+	}
+
+IL_0124:
+	{
+		int32_t L_56 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_57 = __this->___counter;
+		NullCheck(L_57);
+		if ((((int32_t)L_56) < ((int32_t)((int32_t)(((RuntimeArray*)L_57)->max_length)))))
+		{
+			goto IL_0103;
+		}
+	}
+	{
+		RuntimeObject* L_58 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = __this->___s;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = __this->___buffer;
+		NullCheck(L_58);
+		int32_t L_61;
+		L_61 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_58, L_59, 0, L_60, 0);
+		V_5 = 0;
+		goto IL_0171;
+	}
+
+IL_014f:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_62 = ___3_output;
+		int32_t L_63 = ___4_outOff;
+		int32_t L_64 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = __this->___buffer;
+		int32_t L_66 = V_5;
+		NullCheck(L_65);
+		int32_t L_67 = L_66;
+		uint8_t L_68 = (L_65)->GetAt(static_cast<il2cpp_array_size_t>(L_67));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_69 = __this->___macBlock;
+		int32_t L_70 = V_5;
+		NullCheck(L_69);
+		int32_t L_71 = L_70;
+		uint8_t L_72 = (L_69)->GetAt(static_cast<il2cpp_array_size_t>(L_71));
+		NullCheck(L_62);
+		(L_62)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_63, L_64))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_68^(int32_t)L_72))));
+		int32_t L_73 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_73, 1));
+	}
+
+IL_0171:
+	{
+		int32_t L_74 = V_5;
+		int32_t L_75 = __this->___macSize;
+		if ((((int32_t)L_74) < ((int32_t)L_75)))
+		{
+			goto IL_014f;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = __this->___mac;
+		int32_t L_78 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_76, 0, (RuntimeArray*)L_77, 0, L_78, NULL);
+		VirtualActionInvoker0::Invoke(29, __this);
+		int32_t L_79 = ___2_len;
+		int32_t L_80 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_79, L_80));
+	}
+
+IL_01a3:
+	{
+		int32_t L_81 = ___2_len;
+		int32_t L_82 = __this->___macSize;
+		RuntimeObject* L_83 = __this->___engine;
+		NullCheck(L_83);
+		int32_t L_84;
+		L_84 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_83);
+		Check_DataLength_m90CCC2AB9714A8B37824E07BCF040902A06A0ECF((bool)((!(((uint32_t)((int32_t)(((int32_t)il2cpp_codegen_subtract(L_81, L_82))%L_84))) <= ((uint32_t)0)))? 1 : 0), _stringLiteral593CBFE95E3FA15438E893EF8E8CBD31F861CDE1, NULL);
+		RuntimeObject* L_85 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = __this->___nonce;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_87 = __this->___s;
+		NullCheck(L_85);
+		int32_t L_88;
+		L_88 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_85, L_86, 0, L_87, 0);
+		int32_t L_89 = ___2_len;
+		RuntimeObject* L_90 = __this->___engine;
+		NullCheck(L_90);
+		int32_t L_91;
+		L_91 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_90);
+		V_6 = ((int32_t)(L_89/L_91));
+		V_8 = 0;
+		goto IL_0223;
+	}
+
+IL_01f2:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_92 = ___0_input;
+		int32_t L_93 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_94 = ___3_output;
+		int32_t L_95 = ___4_outOff;
+		KCcmBlockCipher_ProcessBlock_m21638CE80407F66AA48AE9C890182FF541C571B2(__this, L_92, L_93, L_94, L_95, NULL);
+		int32_t L_96 = ___1_inOff;
+		RuntimeObject* L_97 = __this->___engine;
+		NullCheck(L_97);
+		int32_t L_98;
+		L_98 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_97);
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_96, L_98));
+		int32_t L_99 = ___4_outOff;
+		RuntimeObject* L_100 = __this->___engine;
+		NullCheck(L_100);
+		int32_t L_101;
+		L_101 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_100);
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_99, L_101));
+		int32_t L_102 = V_8;
+		V_8 = ((int32_t)il2cpp_codegen_add(L_102, 1));
+	}
+
+IL_0223:
+	{
+		int32_t L_103 = V_8;
+		int32_t L_104 = V_6;
+		if ((((int32_t)L_103) < ((int32_t)L_104)))
+		{
+			goto IL_01f2;
+		}
+	}
+	{
+		int32_t L_105 = ___2_len;
+		int32_t L_106 = ___1_inOff;
+		if ((((int32_t)L_105) <= ((int32_t)L_106)))
+		{
+			goto IL_02b5;
+		}
+	}
+	{
+		V_9 = 0;
+		goto IL_0256;
+	}
+
+IL_0235:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_107 = __this->___s;
+		int32_t L_108 = V_9;
+		NullCheck(L_107);
+		uint8_t* L_109 = ((L_107)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_108)));
+		int32_t L_110 = *((uint8_t*)L_109);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_111 = __this->___counter;
+		int32_t L_112 = V_9;
+		NullCheck(L_111);
+		int32_t L_113 = L_112;
+		uint8_t L_114 = (L_111)->GetAt(static_cast<il2cpp_array_size_t>(L_113));
+		*((int8_t*)L_109) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_110, (int32_t)L_114)));
+		int32_t L_115 = V_9;
+		V_9 = ((int32_t)il2cpp_codegen_add(L_115, 1));
+	}
+
+IL_0256:
+	{
+		int32_t L_116 = V_9;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_117 = __this->___counter;
+		NullCheck(L_117);
+		if ((((int32_t)L_116) < ((int32_t)((int32_t)(((RuntimeArray*)L_117)->max_length)))))
+		{
+			goto IL_0235;
+		}
+	}
+	{
+		RuntimeObject* L_118 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_119 = __this->___s;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_120 = __this->___buffer;
+		NullCheck(L_118);
+		int32_t L_121;
+		L_121 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_118, L_119, 0, L_120, 0);
+		V_10 = 0;
+		goto IL_02a0;
+	}
+
+IL_0281:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_122 = ___3_output;
+		int32_t L_123 = ___4_outOff;
+		int32_t L_124 = V_10;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_125 = __this->___buffer;
+		int32_t L_126 = V_10;
+		NullCheck(L_125);
+		int32_t L_127 = L_126;
+		uint8_t L_128 = (L_125)->GetAt(static_cast<il2cpp_array_size_t>(L_127));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_129 = ___0_input;
+		int32_t L_130 = ___1_inOff;
+		int32_t L_131 = V_10;
+		NullCheck(L_129);
+		int32_t L_132 = ((int32_t)il2cpp_codegen_add(L_130, L_131));
+		uint8_t L_133 = (L_129)->GetAt(static_cast<il2cpp_array_size_t>(L_132));
+		NullCheck(L_122);
+		(L_122)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_123, L_124))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_128^(int32_t)L_133))));
+		int32_t L_134 = V_10;
+		V_10 = ((int32_t)il2cpp_codegen_add(L_134, 1));
+	}
+
+IL_02a0:
+	{
+		int32_t L_135 = V_10;
+		int32_t L_136 = __this->___macSize;
+		if ((((int32_t)L_135) < ((int32_t)L_136)))
+		{
+			goto IL_0281;
+		}
+	}
+	{
+		int32_t L_137 = ___4_outOff;
+		int32_t L_138 = __this->___macSize;
+		___4_outOff = ((int32_t)il2cpp_codegen_add(L_137, L_138));
+	}
+
+IL_02b5:
+	{
+		V_11 = 0;
+		goto IL_02db;
+	}
+
+IL_02ba:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_139 = __this->___s;
+		int32_t L_140 = V_11;
+		NullCheck(L_139);
+		uint8_t* L_141 = ((L_139)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_140)));
+		int32_t L_142 = *((uint8_t*)L_141);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_143 = __this->___counter;
+		int32_t L_144 = V_11;
+		NullCheck(L_143);
+		int32_t L_145 = L_144;
+		uint8_t L_146 = (L_143)->GetAt(static_cast<il2cpp_array_size_t>(L_145));
+		*((int8_t*)L_141) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_142, (int32_t)L_146)));
+		int32_t L_147 = V_11;
+		V_11 = ((int32_t)il2cpp_codegen_add(L_147, 1));
+	}
+
+IL_02db:
+	{
+		int32_t L_148 = V_11;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_149 = __this->___counter;
+		NullCheck(L_149);
+		if ((((int32_t)L_148) < ((int32_t)((int32_t)(((RuntimeArray*)L_149)->max_length)))))
+		{
+			goto IL_02ba;
+		}
+	}
+	{
+		RuntimeObject* L_150 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_151 = __this->___s;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_152 = __this->___buffer;
+		NullCheck(L_150);
+		int32_t L_153;
+		L_153 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_150, L_151, 0, L_152, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_154 = ___3_output;
+		int32_t L_155 = ___4_outOff;
+		int32_t L_156 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_157 = __this->___buffer;
+		int32_t L_158 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_154, ((int32_t)il2cpp_codegen_subtract(L_155, L_156)), (RuntimeArray*)L_157, 0, L_158, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_159 = ___3_output;
+		int32_t L_160 = ___4_outOff;
+		int32_t L_161 = __this->___macSize;
+		KCcmBlockCipher_CalculateMac_mED1572685A1339F9F303B8106285F075BEED53A3(__this, L_159, 0, ((int32_t)il2cpp_codegen_subtract(L_160, L_161)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_162 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_163 = __this->___mac;
+		int32_t L_164 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_162, 0, (RuntimeArray*)L_163, 0, L_164, NULL);
+		int32_t L_165 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_166 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_165);
+		V_7 = L_166;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_167 = __this->___buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_168 = V_7;
+		int32_t L_169 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_167, 0, (RuntimeArray*)L_168, 0, L_169, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_170 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_171 = V_7;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_172;
+		L_172 = Arrays_FixedTimeEquals_mF8AB839AD67FB321705BB75A4ED5D92868CDD155(L_170, L_171, NULL);
+		if (L_172)
+		{
+			goto IL_0385;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_173 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_173, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4BF2CE86BA69492C7DE55AB9B517CC2DAC4FB810)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_173, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCcmBlockCipher_ProcessPacket_mC2C78352477C39B4BAD7E58452034D600DBF5628_RuntimeMethod_var)));
+	}
+
+IL_0385:
+	{
+		VirtualActionInvoker0::Invoke(29, __this);
+		int32_t L_174 = ___2_len;
+		int32_t L_175 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_174, L_175));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_CalculateMac_mED1572685A1339F9F303B8106285F075BEED53A3 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_authText, int32_t ___1_authOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		RuntimeObject* L_0 = __this->___engine;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		V_0 = L_1;
+		int32_t L_2 = ___2_len;
+		V_1 = L_2;
+		goto IL_0055;
+	}
+
+IL_0010:
+	{
+		V_2 = 0;
+		goto IL_002e;
+	}
+
+IL_0014:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___macBlock;
+		int32_t L_4 = V_2;
+		NullCheck(L_3);
+		uint8_t* L_5 = ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4)));
+		int32_t L_6 = *((uint8_t*)L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_authText;
+		int32_t L_8 = ___1_authOff;
+		int32_t L_9 = V_2;
+		NullCheck(L_7);
+		int32_t L_10 = ((int32_t)il2cpp_codegen_add(L_8, L_9));
+		uint8_t L_11 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		*((int8_t*)L_5) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_6^(int32_t)L_11)));
+		int32_t L_12 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_002e:
+	{
+		int32_t L_13 = V_2;
+		int32_t L_14 = V_0;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		RuntimeObject* L_15 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = __this->___macBlock;
+		NullCheck(L_15);
+		int32_t L_18;
+		L_18 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_15, L_16, 0, L_17, 0);
+		int32_t L_19 = V_1;
+		int32_t L_20 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_19, L_20));
+		int32_t L_21 = ___1_authOff;
+		int32_t L_22 = V_0;
+		___1_authOff = ((int32_t)il2cpp_codegen_add(L_21, L_22));
+	}
+
+IL_0055:
+	{
+		int32_t L_23 = V_1;
+		if ((((int32_t)L_23) > ((int32_t)0)))
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_ProcessBlock_m21638CE80407F66AA48AE9C890182FF541C571B2 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		V_0 = 0;
+		goto IL_0021;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___s;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___counter;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_3, (int32_t)L_7)));
+		int32_t L_8 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+	}
+
+IL_0021:
+	{
+		int32_t L_9 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___counter;
+		NullCheck(L_10);
+		if ((((int32_t)L_9) < ((int32_t)((int32_t)(((RuntimeArray*)L_10)->max_length)))))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		RuntimeObject* L_11 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___s;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___buffer;
+		NullCheck(L_11);
+		int32_t L_14;
+		L_14 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_11, L_12, 0, L_13, 0);
+		V_1 = 0;
+		goto IL_0063;
+	}
+
+IL_004a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___2_output;
+		int32_t L_16 = ___3_outOff;
+		int32_t L_17 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___buffer;
+		int32_t L_19 = V_1;
+		NullCheck(L_18);
+		int32_t L_20 = L_19;
+		uint8_t L_21 = (L_18)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_input;
+		int32_t L_23 = ___1_inOff;
+		int32_t L_24 = V_1;
+		NullCheck(L_22);
+		int32_t L_25 = ((int32_t)il2cpp_codegen_add(L_23, L_24));
+		uint8_t L_26 = (L_22)->GetAt(static_cast<il2cpp_array_size_t>(L_25));
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_16, L_17))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_21^(int32_t)L_26))));
+		int32_t L_27 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_27, 1));
+	}
+
+IL_0063:
+	{
+		int32_t L_28 = V_1;
+		RuntimeObject* L_29 = __this->___engine;
+		NullCheck(L_29);
+		int32_t L_30;
+		L_30 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_29);
+		if ((((int32_t)L_28) < ((int32_t)L_30)))
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_DoFinal_m8356CE362D6B08082E61EDE511C99CFA346261BB (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = __this->___data;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(41, L_0);
+		V_0 = L_1;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = __this->___data;
+		NullCheck(L_2);
+		int64_t L_3;
+		L_3 = VirtualFuncInvoker0< int64_t >::Invoke(11, L_2);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_4;
+		L_4 = Convert_ToInt32_mA857F99F1CACB73D7DB85E26638E7CC1A2CD5C78(L_3, NULL);
+		V_1 = L_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		int32_t L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_output;
+		int32_t L_8 = ___1_outOff;
+		int32_t L_9;
+		L_9 = KCcmBlockCipher_ProcessPacket_mC2C78352477C39B4BAD7E58452034D600DBF5628(__this, L_5, 0, L_6, L_7, L_8, NULL);
+		VirtualActionInvoker0::Invoke(29, __this);
+		return L_9;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* KCcmBlockCipher_GetMac_m9E55593A5C3D8743C197A2C1FE5BE7E4BE39C377 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___mac;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_0, NULL);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_GetUpdateOutputSize_m2B06BA205D2D9A13172E7640826EF7319676A3E3 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_len;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCcmBlockCipher_GetOutputSize_mD0AFC26EDADF898E975764F8D4242E769B8FE2E5 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_0, L_1));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_Reset_mB621C302183CDE68E33BFAE020303D1E99309BF3 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___G1;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_0, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buffer;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_1, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___counter;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_2, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___macBlock;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_3, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___counter;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)1);
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_5 = __this->___data;
+		NullCheck(L_5);
+		VirtualActionInvoker1< int64_t >::Invoke(33, L_5, ((int64_t)0));
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_6 = __this->___associatedText;
+		NullCheck(L_6);
+		VirtualActionInvoker1< int64_t >::Invoke(33, L_6, ((int64_t)0));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___initialAssociatedText;
+		if (!L_7)
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___initialAssociatedText;
+		NullCheck(L_9);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(22, __this, L_8, 0, ((int32_t)(((RuntimeArray*)L_9)->max_length)));
+	}
+
+IL_0070:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher_intToBytes_m2E59B64D51D5BC0F079E547BDA1D73DC6A2900F8 (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, int32_t ___0_num, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_outBytes, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___1_outBytes;
+		int32_t L_1 = ___2_outOff;
+		int32_t L_2 = ___0_num;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_1, 3))), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_2>>((int32_t)24)))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___1_outBytes;
+		int32_t L_4 = ___2_outOff;
+		int32_t L_5 = ___0_num;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_4, 2))), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_5>>((int32_t)16)))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___1_outBytes;
+		int32_t L_7 = ___2_outOff;
+		int32_t L_8 = ___0_num;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_7, 1))), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_8>>8))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___1_outBytes;
+		int32_t L_10 = ___2_outOff;
+		int32_t L_11 = ___0_num;
+		NullCheck(L_9);
+		(L_9)->SetAt(static_cast<il2cpp_array_size_t>(L_10), (uint8_t)((int32_t)(uint8_t)L_11));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t KCcmBlockCipher_getFlag_m8783B5E89622C118BF4C503F7E78773199BE5E7B (KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567* __this, bool ___0_authTextPresents, int32_t ___1_macSize, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StringBuilder_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral01E187759622701239321907D0B46741BA9B86F5);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral508FADA7965A5CC9B9F3F205B9D7F61B002F4352);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6348AE9AC0D51DA91EE3554B61F63EF74190CB52);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral8FE94193A3EF39943F898714AC9062F7EBD96279);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9037918EF368FDB9869069C353AC1D0AA985BD83);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE91FE173F59B063D620A934CE1A010F2B114C1F3);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024);
+		s_Il2CppMethodInitialized = true;
+	}
+	StringBuilder_t* V_0 = NULL;
+	String_t* V_1 = NULL;
+	{
+		StringBuilder_t* L_0 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		StringBuilder__ctor_m1D99713357DE05DAFA296633639DB55F8C30587D(L_0, NULL);
+		V_0 = L_0;
+		bool L_1 = ___0_authTextPresents;
+		if (!L_1)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		StringBuilder_t* L_2 = V_0;
+		NullCheck(L_2);
+		StringBuilder_t* L_3;
+		L_3 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_2, _stringLiteralE91FE173F59B063D620A934CE1A010F2B114C1F3, NULL);
+		goto IL_0023;
+	}
+
+IL_0017:
+	{
+		StringBuilder_t* L_4 = V_0;
+		NullCheck(L_4);
+		StringBuilder_t* L_5;
+		L_5 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_4, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, NULL);
+	}
+
+IL_0023:
+	{
+		int32_t L_6 = ___1_macSize;
+		if ((((int32_t)L_6) > ((int32_t)((int32_t)16))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		int32_t L_7 = ___1_macSize;
+		if ((((int32_t)L_7) == ((int32_t)8)))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		int32_t L_8 = ___1_macSize;
+		if ((((int32_t)L_8) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_0052;
+		}
+	}
+	{
+		goto IL_0088;
+	}
+
+IL_0033:
+	{
+		int32_t L_9 = ___1_macSize;
+		if ((((int32_t)L_9) == ((int32_t)((int32_t)32))))
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		int32_t L_10 = ___1_macSize;
+		if ((((int32_t)L_10) == ((int32_t)((int32_t)48))))
+		{
+			goto IL_006e;
+		}
+	}
+	{
+		int32_t L_11 = ___1_macSize;
+		if ((((int32_t)L_11) == ((int32_t)((int32_t)64))))
+		{
+			goto IL_007c;
+		}
+	}
+	{
+		goto IL_0088;
+	}
+
+IL_0044:
+	{
+		StringBuilder_t* L_12 = V_0;
+		NullCheck(L_12);
+		StringBuilder_t* L_13;
+		L_13 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_12, _stringLiteral01E187759622701239321907D0B46741BA9B86F5, NULL);
+		goto IL_0088;
+	}
+
+IL_0052:
+	{
+		StringBuilder_t* L_14 = V_0;
+		NullCheck(L_14);
+		StringBuilder_t* L_15;
+		L_15 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_14, _stringLiteral508FADA7965A5CC9B9F3F205B9D7F61B002F4352, NULL);
+		goto IL_0088;
+	}
+
+IL_0060:
+	{
+		StringBuilder_t* L_16 = V_0;
+		NullCheck(L_16);
+		StringBuilder_t* L_17;
+		L_17 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_16, _stringLiteral8FE94193A3EF39943F898714AC9062F7EBD96279, NULL);
+		goto IL_0088;
+	}
+
+IL_006e:
+	{
+		StringBuilder_t* L_18 = V_0;
+		NullCheck(L_18);
+		StringBuilder_t* L_19;
+		L_19 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_18, _stringLiteral6348AE9AC0D51DA91EE3554B61F63EF74190CB52, NULL);
+		goto IL_0088;
+	}
+
+IL_007c:
+	{
+		StringBuilder_t* L_20 = V_0;
+		NullCheck(L_20);
+		StringBuilder_t* L_21;
+		L_21 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_20, _stringLiteral9037918EF368FDB9869069C353AC1D0AA985BD83, NULL);
+	}
+
+IL_0088:
+	{
+		int32_t L_22 = __this->___Nb_;
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		String_t* L_23;
+		L_23 = Convert_ToString_mC3349029FE37EB00B5BFCB1F87022458A3834E35(((int32_t)il2cpp_codegen_subtract(L_22, 1)), 2, NULL);
+		V_1 = L_23;
+		goto IL_00b0;
+	}
+
+IL_0099:
+	{
+		String_t* L_24 = V_1;
+		StringBuilder_t* L_25 = (StringBuilder_t*)il2cpp_codegen_object_new(StringBuilder_t_il2cpp_TypeInfo_var);
+		StringBuilder__ctor_mCD797D942316CB356205FD96415B0B7581CDAD60(L_25, L_24, NULL);
+		NullCheck(L_25);
+		StringBuilder_t* L_26;
+		L_26 = StringBuilder_Insert_mEA426100381DD65FB6A891BA28B5F1208BEDDD29(L_25, 0, _stringLiteralF944DCD635F9801F7AC90A407FBC479964DEC024, NULL);
+		NullCheck(L_26);
+		String_t* L_27;
+		L_27 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_26);
+		V_1 = L_27;
+	}
+
+IL_00b0:
+	{
+		String_t* L_28 = V_1;
+		NullCheck(L_28);
+		int32_t L_29;
+		L_29 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_28, NULL);
+		if ((((int32_t)L_29) < ((int32_t)4)))
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		StringBuilder_t* L_30 = V_0;
+		String_t* L_31 = V_1;
+		NullCheck(L_30);
+		StringBuilder_t* L_32;
+		L_32 = StringBuilder_Append_m08904D74E0C78E5F36DCD9C9303BDD07886D9F7D(L_30, L_31, NULL);
+		StringBuilder_t* L_33 = V_0;
+		NullCheck(L_33);
+		String_t* L_34;
+		L_34 = VirtualFuncInvoker0< String_t* >::Invoke(3, L_33);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		int32_t L_35;
+		L_35 = Convert_ToInt32_mD1B3AFBDA26E52D0382434804364FEF8BA241FB4(L_34, 2, NULL);
+		return (uint8_t)((int32_t)(uint8_t)L_35);
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCcmBlockCipher__cctor_m9403791A85B4D84ACF16FAC800D53700EEC65AD4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___BYTES_IN_INT = 4;
+		((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___BITS_IN_BYTE = 8;
+		((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___MAX_MAC_BIT_LENGTH = ((int32_t)512);
+		((KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_StaticFields*)il2cpp_codegen_static_fields_for(KCcmBlockCipher_t5D572DD70E58DA671E4FD8D7685D771856E4B567_il2cpp_TypeInfo_var))->___MIN_MAC_BIT_LENGTH = ((int32_t)64);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher__ctor_m027578ECEA4F9B0138DB947B807BB3FF9BF6ABF7 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_2);
+		__this->___IV = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_3);
+		RuntimeObject* L_4 = ___0_cipher;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4);
+		__this->___blockSize = L_5;
+		RuntimeObject* L_6 = ___0_cipher;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		__this->___ofbV = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbV), (void*)L_8);
+		RuntimeObject* L_9 = ___0_cipher;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_10);
+		__this->___ofbOutV = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbOutV), (void*)L_11);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* KCtrBlockCipher_get_UnderlyingCipher_m9DA476888D75C62C4A327969BF30ACC7617E85E6 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_Init_mB3976900D1FC600D03E097880BA5B1D1FA2CD2AF (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		__this->___initialised = (bool)1;
+		RuntimeObject* L_0 = ___1_parameters;
+		if (!((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_0, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___1_parameters;
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_2 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)CastclassClass((RuntimeObject*)L_1, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_2, NULL);
+		V_0 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___IV;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		NullCheck(L_5);
+		V_1 = ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_4)->max_length)), ((int32_t)(((RuntimeArray*)L_5)->max_length))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___IV;
+		NullCheck(L_7);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_6, 0, ((int32_t)(((RuntimeArray*)L_7)->max_length)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___IV;
+		int32_t L_10 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_0;
+		NullCheck(L_11);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, 0, (RuntimeArray*)L_9, L_10, ((int32_t)(((RuntimeArray*)L_11)->max_length)), NULL);
+		NullCheck(L_2);
+		RuntimeObject* L_12;
+		L_12 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_2, NULL);
+		___1_parameters = L_12;
+		goto IL_0062;
+	}
+
+IL_0057:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_13 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_13, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8A2FA226E0BD2F452D9FB468B577991FF60938CD)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_13, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&KCtrBlockCipher_Init_mB3976900D1FC600D03E097880BA5B1D1FA2CD2AF_RuntimeMethod_var)));
+	}
+
+IL_0062:
+	{
+		RuntimeObject* L_14 = ___1_parameters;
+		if (!L_14)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		RuntimeObject* L_15 = __this->___cipher;
+		RuntimeObject* L_16 = ___1_parameters;
+		NullCheck(L_15);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_15, (bool)1, L_16);
+	}
+
+IL_0072:
+	{
+		KCtrBlockCipher_Reset_m3BC1F5FBC7FF70876593563C9DC6AAC093AB374B(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* KCtrBlockCipher_get_AlgorithmName_mB2CF4C9A0AE68F4F37788CE856D756F2890D87B7 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC690C3E3484DF59A062AC0913B3AA0F9E608C757);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralC690C3E3484DF59A062AC0913B3AA0F9E608C757, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool KCtrBlockCipher_get_IsPartialBlockOkay_m5EDB634902EC15C5A124560DF89B2B259F77C962 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCtrBlockCipher_GetBlockSize_m1CC335F0D869B93FCB877B45D6CCCFFBE2869568 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t KCtrBlockCipher_ReturnByte_mB735DB41891EDAFEA2244C9E332F3ACE19A3A5A8 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	{
+		uint8_t L_0 = ___0_input;
+		uint8_t L_1;
+		L_1 = KCtrBlockCipher_CalculateByte_m745BF1E53CB94B270191912CC17A14371304A9D5(__this, L_0, NULL);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_ProcessBytes_mA7948DD58574EF87BD03255BFC8D0914193D5EC3 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = ___2_len;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___3_output;
+		int32_t L_4 = ___4_outOff;
+		int32_t L_5 = ___2_len;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_6 = ___1_inOff;
+		V_0 = L_6;
+		int32_t L_7 = ___1_inOff;
+		int32_t L_8 = ___2_len;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, L_8));
+		int32_t L_9 = ___4_outOff;
+		V_2 = L_9;
+		goto IL_003c;
+	}
+
+IL_0027:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___3_output;
+		int32_t L_11 = V_2;
+		int32_t L_12 = L_11;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ___0_input;
+		int32_t L_14 = V_0;
+		int32_t L_15 = L_14;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+		NullCheck(L_13);
+		int32_t L_16 = L_15;
+		uint8_t L_17 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		uint8_t L_18;
+		L_18 = KCtrBlockCipher_CalculateByte_m745BF1E53CB94B270191912CC17A14371304A9D5(__this, L_17, NULL);
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (uint8_t)L_18);
+	}
+
+IL_003c:
+	{
+		int32_t L_19 = V_0;
+		int32_t L_20 = V_1;
+		if ((((int32_t)L_19) < ((int32_t)L_20)))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t KCtrBlockCipher_CalculateByte_m745BF1E53CB94B270191912CC17A14371304A9D5 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, uint8_t ___0_b, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t G_B4_0 = 0;
+	int32_t G_B3_0 = 0;
+	{
+		int32_t L_0 = __this->___byteCount;
+		if (L_0)
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		KCtrBlockCipher_incrementCounterAt_mF283BE9E333497EB3FDABADE17A816AA162E115C(__this, 0, NULL);
+		KCtrBlockCipher_checkCounter_m89D4C2BADD96EA3F77121B61A65067154BA39591(__this, NULL);
+		RuntimeObject* L_1 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___ofbOutV;
+		NullCheck(L_1);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1, L_2, 0, L_3, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___ofbOutV;
+		int32_t L_6 = __this->___byteCount;
+		V_0 = L_6;
+		int32_t L_7 = V_0;
+		__this->___byteCount = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		int32_t L_8 = V_0;
+		NullCheck(L_5);
+		int32_t L_9 = L_8;
+		uint8_t L_10 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		uint8_t L_11 = ___0_b;
+		return (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_10^(int32_t)L_11)));
+	}
+
+IL_004b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___ofbOutV;
+		int32_t L_13 = __this->___byteCount;
+		V_0 = L_13;
+		int32_t L_14 = V_0;
+		__this->___byteCount = ((int32_t)il2cpp_codegen_add(L_14, 1));
+		int32_t L_15 = V_0;
+		NullCheck(L_12);
+		int32_t L_16 = L_15;
+		uint8_t L_17 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		uint8_t L_18 = ___0_b;
+		int32_t L_19 = __this->___byteCount;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___ofbV;
+		NullCheck(L_20);
+		if ((!(((uint32_t)L_19) == ((uint32_t)((int32_t)(((RuntimeArray*)L_20)->max_length))))))
+		{
+			G_B4_0 = ((int32_t)(uint8_t)((int32_t)((int32_t)L_17^(int32_t)L_18)));
+			goto IL_007d;
+		}
+		G_B3_0 = ((int32_t)(uint8_t)((int32_t)((int32_t)L_17^(int32_t)L_18)));
+	}
+	{
+		__this->___byteCount = 0;
+		G_B4_0 = G_B3_0;
+	}
+
+IL_007d:
+	{
+		return (uint8_t)G_B4_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t KCtrBlockCipher_ProcessBlock_mA893BBEE59DF9F565EC4DA8204D40C0FAA9ED2E3 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		int32_t L_0;
+		L_0 = KCtrBlockCipher_GetBlockSize_m1CC335F0D869B93FCB877B45D6CCCFFBE2869568(__this, NULL);
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_input;
+		int32_t L_2 = ___1_inOff;
+		int32_t L_3 = V_0;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_1, L_2, L_3, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___2_output;
+		int32_t L_5 = ___3_outOff;
+		int32_t L_6 = V_0;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_4, L_5, L_6, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_input;
+		int32_t L_8 = ___1_inOff;
+		int32_t L_9 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___2_output;
+		int32_t L_11 = ___3_outOff;
+		KCtrBlockCipher_ProcessBytes_mA7948DD58574EF87BD03255BFC8D0914193D5EC3(__this, L_7, L_8, L_9, L_10, L_11, NULL);
+		int32_t L_12 = V_0;
+		return L_12;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_Reset_m3BC1F5FBC7FF70876593563C9DC6AAC093AB374B (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		bool L_0 = __this->___initialised;
+		if (!L_0)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		RuntimeObject* L_1 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___ofbV;
+		NullCheck(L_1);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1, L_2, 0, L_3, 0);
+	}
+
+IL_0022:
+	{
+		__this->___byteCount = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_incrementCounterAt_mF283BE9E333497EB3FDABADE17A816AA162E115C (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, int32_t ___0_pos, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	uint8_t V_1 = 0x0;
+	{
+		int32_t L_0 = ___0_pos;
+		V_0 = L_0;
+		goto IL_001f;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___ofbV;
+		int32_t L_2 = V_0;
+		int32_t L_3 = L_2;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		NullCheck(L_1);
+		uint8_t* L_4 = ((L_1)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3)));
+		int32_t L_5 = *((uint8_t*)L_4);
+		V_1 = (uint8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_5, 1)));
+		uint8_t L_6 = V_1;
+		*((int8_t*)L_4) = (int8_t)L_6;
+		uint8_t L_7 = V_1;
+		if (L_7)
+		{
+			goto IL_002a;
+		}
+	}
+
+IL_001f:
+	{
+		int32_t L_8 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___ofbV;
+		NullCheck(L_9);
+		if ((((int32_t)L_8) < ((int32_t)((int32_t)(((RuntimeArray*)L_9)->max_length)))))
+		{
+			goto IL_0004;
+		}
+	}
+
+IL_002a:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void KCtrBlockCipher_checkCounter_m89D4C2BADD96EA3F77121B61A65067154BA39591 (KCtrBlockCipher_t995D62F9F0316CB22927797C8C1B7D33704D58C9* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, RuntimeObject* ___0_hashCipher, RuntimeObject* ___1_mainCipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)24));
+		__this->___Stretch = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Stretch), (void*)L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___OffsetMAIN_0 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OffsetMAIN_0), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___OffsetMAIN = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OffsetMAIN), (void*)L_2);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_3 = ___0_hashCipher;
+		if (L_3)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_4 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
+		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7F9A983F97E640754D4FF0C422EC4417D6927478)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var)));
+	}
+
+IL_003b:
+	{
+		RuntimeObject* L_5 = ___0_hashCipher;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5);
+		if ((((int32_t)L_6) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		V_0 = ((int32_t)16);
+		String_t* L_7;
+		L_7 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral41A2189BC076CA51A8306F66C8964C4E63B2B3CE)), L_7, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_9 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_9, L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7F9A983F97E640754D4FF0C422EC4417D6927478)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_9, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var)));
+	}
+
+IL_0064:
+	{
+		RuntimeObject* L_10 = ___1_mainCipher;
+		if (L_10)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_11 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
+		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_11, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC18D414929C4A2ACC69D7D2EF4A0C9D467BBFE2F)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_11, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var)));
+	}
+
+IL_0072:
+	{
+		RuntimeObject* L_12 = ___1_mainCipher;
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_12);
+		if ((((int32_t)L_13) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		V_0 = ((int32_t)16);
+		String_t* L_14;
+		L_14 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_15;
+		L_15 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral41A2189BC076CA51A8306F66C8964C4E63B2B3CE)), L_14, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_16 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_16, L_15, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC18D414929C4A2ACC69D7D2EF4A0C9D467BBFE2F)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_16, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var)));
+	}
+
+IL_009b:
+	{
+		RuntimeObject* L_17 = ___0_hashCipher;
+		NullCheck(L_17);
+		String_t* L_18;
+		L_18 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_17);
+		RuntimeObject* L_19 = ___1_mainCipher;
+		NullCheck(L_19);
+		String_t* L_20;
+		L_20 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_19);
+		NullCheck(L_18);
+		bool L_21;
+		L_21 = String_Equals_mCD5F35DEDCAFE51ACD4E033726FC2EF8DF7E9B4D(L_18, L_20, NULL);
+		if (L_21)
+		{
+			goto IL_00b9;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_22 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_22, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6A97AB369F86F4B2FA00721206E1CD3F3E97A1E5)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_22, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher__ctor_mE34457A78022AAE27473226D984E708EA0D43665_RuntimeMethod_var)));
+	}
+
+IL_00b9:
+	{
+		RuntimeObject* L_23 = ___0_hashCipher;
+		__this->___hashCipher = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hashCipher), (void*)L_23);
+		RuntimeObject* L_24 = ___1_mainCipher;
+		__this->___mainCipher = L_24;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mainCipher), (void*)L_24);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OcbBlockCipher_get_AlgorithmName_m828886F0884B5142C281AAA3E3F26877F7688274 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDF91F11D46E8807FE33EB79CAE11A89BB6018A3D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___mainCipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralDF91F11D46E8807FE33EB79CAE11A89BB6018A3D, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OcbBlockCipher_get_UnderlyingCipher_mF1C25D6B6010FED64C985CB6A9A06A2E8F7F9C39 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___mainCipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m8070151BA99349188C9F1457EC394480BE0D4ED4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* V_1 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* V_3 = NULL;
+	int32_t V_4 = 0;
+	int32_t V_5 = 0;
+	int32_t V_6 = 0;
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_7 = NULL;
+	int32_t V_8 = 0;
+	uint32_t V_9 = 0;
+	uint32_t V_10 = 0;
+	OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* G_B11_0 = NULL;
+	OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* G_B10_0 = NULL;
+	int32_t G_B12_0 = 0;
+	OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* G_B12_1 = NULL;
+	{
+		bool L_0 = __this->___forEncryption;
+		V_0 = L_0;
+		bool L_1 = ___0_forEncryption;
+		__this->___forEncryption = L_1;
+		__this->___macBlock = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		RuntimeObject* L_2 = ___1_parameters;
+		V_3 = ((AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380*)IsInstClass((RuntimeObject*)L_2, AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380_il2cpp_TypeInfo_var));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_3 = V_3;
+		if (!L_3)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_4 = V_3;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(7, L_4);
+		V_2 = L_5;
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_6 = V_3;
+		NullCheck(L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7;
+		L_7 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(6, L_6);
+		__this->___initialAssociatedText = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)L_7);
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_8 = V_3;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = VirtualFuncInvoker0< int32_t >::Invoke(5, L_8);
+		V_6 = L_9;
+		int32_t L_10 = V_6;
+		if ((((int32_t)L_10) < ((int32_t)((int32_t)64))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		int32_t L_11 = V_6;
+		if ((((int32_t)L_11) > ((int32_t)((int32_t)128))))
+		{
+			goto IL_004f;
+		}
+	}
+	{
+		int32_t L_12 = V_6;
+		if (!((int32_t)(L_12%8)))
+		{
+			goto IL_0066;
+		}
+	}
+
+IL_004f:
+	{
+		String_t* L_13;
+		L_13 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_6), NULL);
+		String_t* L_14;
+		L_14 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4EBDAE183BC30C2AD6BD85811A7DA978BDAB9809)), L_13, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_15 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_15, L_14, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_15, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866_RuntimeMethod_var)));
+	}
+
+IL_0066:
+	{
+		int32_t L_16 = V_6;
+		__this->___macSize = ((int32_t)(L_16/8));
+		AeadParameters_t93E8A1B127787EEFD141B5524E4DBA1E88C46380* L_17 = V_3;
+		NullCheck(L_17);
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_18;
+		L_18 = VirtualFuncInvoker0< KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* >::Invoke(4, L_17);
+		V_1 = L_18;
+		goto IL_00b6;
+	}
+
+IL_0079:
+	{
+		RuntimeObject* L_19 = ___1_parameters;
+		V_7 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_19, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_20 = V_7;
+		if (!L_20)
+		{
+			goto IL_00ab;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_21 = V_7;
+		NullCheck(L_21);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22;
+		L_22 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_21, NULL);
+		V_2 = L_22;
+		__this->___initialAssociatedText = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___initialAssociatedText), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		__this->___macSize = ((int32_t)16);
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_23 = V_7;
+		NullCheck(L_23);
+		RuntimeObject* L_24;
+		L_24 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_23, NULL);
+		V_1 = ((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_24, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var));
+		goto IL_00b6;
+	}
+
+IL_00ab:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_25 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_25, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4AEFBB61F65FCA6B5F41F05AB7DEEECF9118783C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_25, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866_RuntimeMethod_var)));
+	}
+
+IL_00b6:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___hashBlock = L_26;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___hashBlock), (void*)L_26);
+		bool L_27 = ___0_forEncryption;
+		if (L_27)
+		{
+			G_B11_0 = __this;
+			goto IL_00d2;
+		}
+		G_B10_0 = __this;
+	}
+	{
+		int32_t L_28 = __this->___macSize;
+		G_B12_0 = ((int32_t)il2cpp_codegen_add(((int32_t)16), L_28));
+		G_B12_1 = G_B10_0;
+		goto IL_00d4;
+	}
+
+IL_00d2:
+	{
+		G_B12_0 = ((int32_t)16);
+		G_B12_1 = G_B11_0;
+	}
+
+IL_00d4:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)G_B12_0);
+		NullCheck(G_B12_1);
+		G_B12_1->___mainBlock = L_29;
+		Il2CppCodeGenWriteBarrier((void**)(&G_B12_1->___mainBlock), (void*)L_29);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_2;
+		NullCheck(L_30);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_30)->max_length))) <= ((int32_t)((int32_t)15))))
+		{
+			goto IL_00f0;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_31 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_31, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralBC2647BD6DA802D3F62530E32EF626870E784F2C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_31, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866_RuntimeMethod_var)));
+	}
+
+IL_00f0:
+	{
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_32 = V_1;
+		if (!L_32)
+		{
+			goto IL_0116;
+		}
+	}
+	{
+		RuntimeObject* L_33 = __this->___hashCipher;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_34 = V_1;
+		NullCheck(L_33);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_33, (bool)1, L_34);
+		RuntimeObject* L_35 = __this->___mainCipher;
+		bool L_36 = ___0_forEncryption;
+		KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0* L_37 = V_1;
+		NullCheck(L_35);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_35, L_36, L_37);
+		__this->___KtopInput = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___KtopInput), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+		goto IL_0125;
+	}
+
+IL_0116:
+	{
+		bool L_38 = V_0;
+		bool L_39 = ___0_forEncryption;
+		if ((((int32_t)L_38) == ((int32_t)L_39)))
+		{
+			goto IL_0125;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_40 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_40, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8E0BB1099A2BB7E26AB1115B17E7A4107597EBF1)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_40, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_Init_m9A97D2A9939895730E1E69B04BF54498FB5A5866_RuntimeMethod_var)));
+	}
+
+IL_0125:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___L_Asterisk = L_41;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___L_Asterisk), (void*)L_41);
+		RuntimeObject* L_42 = __this->___hashCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___L_Asterisk;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = __this->___L_Asterisk;
+		NullCheck(L_42);
+		int32_t L_45;
+		L_45 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_42, L_43, 0, L_44, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = __this->___L_Asterisk;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_47;
+		L_47 = OcbBlockCipher_OCB_double_m589BF875B0C2917E521657E2687A8AB9690B7623(L_46, NULL);
+		__this->___L_Dollar = L_47;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___L_Dollar), (void*)L_47);
+		List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4* L_48 = (List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4*)il2cpp_codegen_object_new(List_1_tBFF9DD9FFA06F20E74F9D7AD36610BD754D353A4_il2cpp_TypeInfo_var);
+		List_1__ctor_m8070151BA99349188C9F1457EC394480BE0D4ED4(L_48, List_1__ctor_m8070151BA99349188C9F1457EC394480BE0D4ED4_RuntimeMethod_var);
+		__this->___L = L_48;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___L), (void*)L_48);
+		RuntimeObject* L_49 = __this->___L;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_50 = __this->___L_Dollar;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51;
+		L_51 = OcbBlockCipher_OCB_double_m589BF875B0C2917E521657E2687A8AB9690B7623(L_50, NULL);
+		NullCheck(L_49);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(2, ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var, L_49, L_51);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_52 = V_2;
+		int32_t L_53;
+		L_53 = VirtualFuncInvoker1< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(20, __this, L_52);
+		int32_t L_54 = L_53;
+		V_4 = ((int32_t)(L_54%8));
+		V_5 = ((int32_t)(L_54/8));
+		int32_t L_55 = V_4;
+		if (L_55)
+		{
+			goto IL_01aa;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___Stretch;
+		int32_t L_57 = V_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = __this->___OffsetMAIN_0;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_56, L_57, (RuntimeArray*)L_58, 0, ((int32_t)16), NULL);
+		goto IL_01f3;
+	}
+
+IL_01aa:
+	{
+		V_8 = 0;
+		goto IL_01ed;
+	}
+
+IL_01af:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_59 = __this->___Stretch;
+		int32_t L_60 = V_5;
+		NullCheck(L_59);
+		int32_t L_61 = L_60;
+		uint8_t L_62 = (L_59)->GetAt(static_cast<il2cpp_array_size_t>(L_61));
+		V_9 = L_62;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = __this->___Stretch;
+		int32_t L_64 = V_5;
+		int32_t L_65 = ((int32_t)il2cpp_codegen_add(L_64, 1));
+		V_5 = L_65;
+		NullCheck(L_63);
+		int32_t L_66 = L_65;
+		uint8_t L_67 = (L_63)->GetAt(static_cast<il2cpp_array_size_t>(L_66));
+		V_10 = L_67;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_68 = __this->___OffsetMAIN_0;
+		int32_t L_69 = V_8;
+		uint32_t L_70 = V_9;
+		int32_t L_71 = V_4;
+		uint32_t L_72 = V_10;
+		int32_t L_73 = V_4;
+		NullCheck(L_68);
+		(L_68)->SetAt(static_cast<il2cpp_array_size_t>(L_69), (uint8_t)((int32_t)(uint8_t)((int32_t)(((int32_t)((int32_t)L_70<<((int32_t)(L_71&((int32_t)31)))))|((int32_t)((uint32_t)L_72>>((int32_t)(((int32_t)il2cpp_codegen_subtract(8, L_73))&((int32_t)31)))))))));
+		int32_t L_74 = V_8;
+		V_8 = ((int32_t)il2cpp_codegen_add(L_74, 1));
+	}
+
+IL_01ed:
+	{
+		int32_t L_75 = V_8;
+		if ((((int32_t)L_75) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_01af;
+		}
+	}
+
+IL_01f3:
+	{
+		__this->___hashBlockPos = 0;
+		__this->___mainBlockPos = 0;
+		__this->___hashBlockCount = ((int64_t)0);
+		__this->___mainBlockCount = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___OffsetHASH = L_76;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___OffsetHASH), (void*)L_76);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_77 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___Sum = L_77;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Sum), (void*)L_77);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_78 = __this->___OffsetMAIN_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_79 = __this->___OffsetMAIN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_78, 0, (RuntimeArray*)L_79, 0, ((int32_t)16), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___Checksum = L_80;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Checksum), (void*)L_80);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = __this->___initialAssociatedText;
+		if (!L_81)
+		{
+			goto IL_026a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_82 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = __this->___initialAssociatedText;
+		NullCheck(L_83);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(26, __this, L_82, 0, ((int32_t)(((RuntimeArray*)L_83)->max_length)));
+	}
+
+IL_026a:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_ProcessNonce_m37EE6CC555B1577EC3AC9D714939010C49AECB15 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_N, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_N;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = V_0;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_N;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_N;
+		NullCheck(L_5);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_1, 0, (RuntimeArray*)L_2, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_3)->max_length)), ((int32_t)(((RuntimeArray*)L_4)->max_length)))), ((int32_t)(((RuntimeArray*)L_5)->max_length)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_0;
+		int32_t L_7 = __this->___macSize;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_7<<4))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___0_N;
+		NullCheck(L_9);
+		NullCheck(L_8);
+		uint8_t* L_10 = ((L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)15), ((int32_t)(((RuntimeArray*)L_9)->max_length)))))));
+		int32_t L_11 = *((uint8_t*)L_10);
+		*((int8_t*)L_10) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_11|1)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_0;
+		NullCheck(L_12);
+		int32_t L_13 = ((int32_t)15);
+		uint8_t L_14 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_13));
+		V_1 = ((int32_t)((int32_t)L_14&((int32_t)63)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = V_0;
+		NullCheck(L_15);
+		uint8_t* L_16 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)15))));
+		int32_t L_17 = *((uint8_t*)L_16);
+		*((int8_t*)L_16) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_17&((int32_t)192))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___KtopInput;
+		if (!L_18)
+		{
+			goto IL_0068;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___KtopInput;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_21;
+		L_21 = Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D(L_19, L_20, NULL);
+		if (L_21)
+		{
+			goto IL_00bd;
+		}
+	}
+
+IL_0068:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_2 = L_22;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = V_0;
+		__this->___KtopInput = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___KtopInput), (void*)L_23);
+		RuntimeObject* L_24 = __this->___hashCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___KtopInput;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = V_2;
+		NullCheck(L_24);
+		int32_t L_27;
+		L_27 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24, L_25, 0, L_26, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___Stretch;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_28, 0, (RuntimeArray*)L_29, 0, ((int32_t)16), NULL);
+		V_3 = 0;
+		goto IL_00b9;
+	}
+
+IL_00a0:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = __this->___Stretch;
+		int32_t L_31 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = V_2;
+		int32_t L_33 = V_3;
+		NullCheck(L_32);
+		int32_t L_34 = L_33;
+		uint8_t L_35 = (L_32)->GetAt(static_cast<il2cpp_array_size_t>(L_34));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = V_2;
+		int32_t L_37 = V_3;
+		NullCheck(L_36);
+		int32_t L_38 = ((int32_t)il2cpp_codegen_add(L_37, 1));
+		uint8_t L_39 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_38));
+		NullCheck(L_30);
+		(L_30)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)16), L_31))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_35^(int32_t)L_39))));
+		int32_t L_40 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_40, 1));
+	}
+
+IL_00b9:
+	{
+		int32_t L_41 = V_3;
+		if ((((int32_t)L_41) < ((int32_t)8)))
+		{
+			goto IL_00a0;
+		}
+	}
+
+IL_00bd:
+	{
+		int32_t L_42 = V_1;
+		return L_42;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_GetBlockSize_m9B9ED4080C8B04E05438C9FC83EA45CA0CFC4E7E (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	{
+		return ((int32_t)16);
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* OcbBlockCipher_GetMac_m5AFBADC818E6388A2DD3AA00416216FADCD3B5D4 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___macBlock;
+		if (!L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___macBlock;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
+		L_2 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_1, NULL);
+		return L_2;
+	}
+
+IL_0014:
+	{
+		int32_t L_3 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_GetOutputSize_m88F3932E05D8A6E3FF11D9CE61C7699BF74D8DAF (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___mainBlockPos;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_add(L_3, L_4));
+	}
+
+IL_001a:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		if ((((int32_t)L_5) < ((int32_t)L_6)))
+		{
+			goto IL_002c;
+		}
+	}
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = __this->___macSize;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, L_8));
+	}
+
+IL_002c:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_GetUpdateOutputSize_m10827E44B3FEEBD270B71DD7540C629BE9306569 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, int32_t ___0_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = ___0_len;
+		int32_t L_1 = __this->___mainBlockPos;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_0, L_1));
+		bool L_2 = __this->___forEncryption;
+		if (L_2)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		int32_t L_3 = V_0;
+		int32_t L_4 = __this->___macSize;
+		if ((((int32_t)L_3) >= ((int32_t)L_4)))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		return 0;
+	}
+
+IL_001c:
+	{
+		int32_t L_5 = V_0;
+		int32_t L_6 = __this->___macSize;
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_5, L_6));
+	}
+
+IL_0025:
+	{
+		int32_t L_7 = V_0;
+		int32_t L_8 = V_0;
+		return ((int32_t)il2cpp_codegen_subtract(L_7, ((int32_t)(L_8%((int32_t)16)))));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_ProcessAadByte_m6A1EA496CC0268B62D71B03238F39808B8B4BD67 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___hashBlock;
+		int32_t L_1 = __this->___hashBlockPos;
+		uint8_t L_2 = ___0_input;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_2);
+		int32_t L_3 = __this->___hashBlockPos;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		int32_t L_4 = V_0;
+		__this->___hashBlockPos = L_4;
+		int32_t L_5 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___hashBlock;
+		NullCheck(L_6);
+		if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)(((RuntimeArray*)L_6)->max_length))))))
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		VirtualActionInvoker0::Invoke(33, __this);
+	}
+
+IL_002f:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_ProcessAadBytes_mB96ED43B1FFEACA0F6F644D159072DC0A55302A4 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_off, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		V_0 = 0;
+		goto IL_003b;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___hashBlock;
+		int32_t L_1 = __this->___hashBlockPos;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_input;
+		int32_t L_3 = ___1_off;
+		int32_t L_4 = V_0;
+		NullCheck(L_2);
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		uint8_t L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_6);
+		int32_t L_7 = __this->___hashBlockPos;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		int32_t L_8 = V_1;
+		__this->___hashBlockPos = L_8;
+		int32_t L_9 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___hashBlock;
+		NullCheck(L_10);
+		if ((!(((uint32_t)L_9) == ((uint32_t)((int32_t)(((RuntimeArray*)L_10)->max_length))))))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		VirtualActionInvoker0::Invoke(33, __this);
+	}
+
+IL_0037:
+	{
+		int32_t L_11 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_003b:
+	{
+		int32_t L_12 = V_0;
+		int32_t L_13 = ___2_len;
+		if ((((int32_t)L_12) < ((int32_t)L_13)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_ProcessByte_m6CA97192DD232ACDBC76AA78DE5C535B013F59B4 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, uint8_t ___0_input, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, int32_t ___2_outOff, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___mainBlock;
+		int32_t L_1 = __this->___mainBlockPos;
+		uint8_t L_2 = ___0_input;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_2);
+		int32_t L_3 = __this->___mainBlockPos;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_3, 1));
+		int32_t L_4 = V_0;
+		__this->___mainBlockPos = L_4;
+		int32_t L_5 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___mainBlock;
+		NullCheck(L_6);
+		if ((!(((uint32_t)L_5) == ((uint32_t)((int32_t)(((RuntimeArray*)L_6)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___1_output;
+		int32_t L_8 = ___2_outOff;
+		VirtualActionInvoker2< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(34, __this, L_7, L_8);
+		return ((int32_t)16);
+	}
+
+IL_0034:
+	{
+		return 0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_ProcessBytes_mFD9DF88D3448616904CE329064F81B65F42923A6 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___3_output, int32_t ___4_outOff, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		V_0 = 0;
+		V_1 = 0;
+		goto IL_0048;
+	}
+
+IL_0006:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___mainBlock;
+		int32_t L_1 = __this->___mainBlockPos;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_input;
+		int32_t L_3 = ___1_inOff;
+		int32_t L_4 = V_1;
+		NullCheck(L_2);
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		uint8_t L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)L_6);
+		int32_t L_7 = __this->___mainBlockPos;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+		int32_t L_8 = V_2;
+		__this->___mainBlockPos = L_8;
+		int32_t L_9 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___mainBlock;
+		NullCheck(L_10);
+		if ((!(((uint32_t)L_9) == ((uint32_t)((int32_t)(((RuntimeArray*)L_10)->max_length))))))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___3_output;
+		int32_t L_12 = ___4_outOff;
+		int32_t L_13 = V_0;
+		VirtualActionInvoker2< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(34, __this, L_11, ((int32_t)il2cpp_codegen_add(L_12, L_13)));
+		int32_t L_14 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_14, ((int32_t)16)));
+	}
+
+IL_0044:
+	{
+		int32_t L_15 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
+	}
+
+IL_0048:
+	{
+		int32_t L_16 = V_1;
+		int32_t L_17 = ___2_len;
+		if ((((int32_t)L_16) < ((int32_t)L_17)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		int32_t L_18 = V_0;
+		return L_18;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_DoFinal_m7B8DC5D94DE40A467B8B1FFE58EAC12634CA4EAF (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	{
+		V_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		bool L_0 = __this->___forEncryption;
+		if (L_0)
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		int32_t L_1 = __this->___mainBlockPos;
+		int32_t L_2 = __this->___macSize;
+		if ((((int32_t)L_1) >= ((int32_t)L_2)))
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_3 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4901277BD17A5B2F9FD51DCD98D6CE81842202C4)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_DoFinal_m7B8DC5D94DE40A467B8B1FFE58EAC12634CA4EAF_RuntimeMethod_var)));
+	}
+
+IL_0023:
+	{
+		int32_t L_4 = __this->___mainBlockPos;
+		int32_t L_5 = __this->___macSize;
+		__this->___mainBlockPos = ((int32_t)il2cpp_codegen_subtract(L_4, L_5));
+		int32_t L_6 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		V_0 = L_7;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___mainBlock;
+		int32_t L_9 = __this->___mainBlockPos;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_0;
+		int32_t L_11 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, L_9, (RuntimeArray*)L_10, 0, L_11, NULL);
+	}
+
+IL_005b:
+	{
+		int32_t L_12 = __this->___hashBlockPos;
+		if ((((int32_t)L_12) <= ((int32_t)0)))
+		{
+			goto IL_0081;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___hashBlock;
+		int32_t L_14 = __this->___hashBlockPos;
+		OcbBlockCipher_OCB_extend_mE86D83AAFC1AF55C5F50017882A70AEC050307F9(L_13, L_14, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___L_Asterisk;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(36, __this, L_15);
+	}
+
+IL_0081:
+	{
+		int32_t L_16 = __this->___mainBlockPos;
+		if ((((int32_t)L_16) <= ((int32_t)0)))
+		{
+			goto IL_0141;
+		}
+	}
+	{
+		bool L_17 = __this->___forEncryption;
+		if (!L_17)
+		{
+			goto IL_00b7;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___mainBlock;
+		int32_t L_19 = __this->___mainBlockPos;
+		OcbBlockCipher_OCB_extend_mE86D83AAFC1AF55C5F50017882A70AEC050307F9(L_18, L_19, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___mainBlock;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_20, L_21, NULL);
+	}
+
+IL_00b7:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = __this->___OffsetMAIN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = __this->___L_Asterisk;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_22, L_23, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_2 = L_24;
+		RuntimeObject* L_25 = __this->___hashCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = __this->___OffsetMAIN;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = V_2;
+		NullCheck(L_25);
+		int32_t L_28;
+		L_28 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_25, L_26, 0, L_27, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_29 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = V_2;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_29, L_30, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = ___0_output;
+		int32_t L_32 = ___1_outOff;
+		int32_t L_33 = __this->___mainBlockPos;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_31, L_32, L_33, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_35 = ___0_output;
+		int32_t L_36 = ___1_outOff;
+		int32_t L_37 = __this->___mainBlockPos;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_34, 0, (RuntimeArray*)L_35, L_36, L_37, NULL);
+		bool L_38 = __this->___forEncryption;
+		if (L_38)
+		{
+			goto IL_0141;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_39 = __this->___mainBlock;
+		int32_t L_40 = __this->___mainBlockPos;
+		OcbBlockCipher_OCB_extend_mE86D83AAFC1AF55C5F50017882A70AEC050307F9(L_39, L_40, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42 = __this->___mainBlock;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_41, L_42, NULL);
+	}
+
+IL_0141:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_43 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = __this->___OffsetMAIN;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_43, L_44, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_46 = __this->___L_Dollar;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_45, L_46, NULL);
+		RuntimeObject* L_47 = __this->___hashCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_49 = __this->___Checksum;
+		NullCheck(L_47);
+		int32_t L_50;
+		L_50 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_47, L_48, 0, L_49, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_52 = __this->___Sum;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_51, L_52, NULL);
+		int32_t L_53 = __this->___macSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_53);
+		__this->___macBlock = L_54;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)L_54);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___macBlock;
+		int32_t L_57 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_55, 0, (RuntimeArray*)L_56, 0, L_57, NULL);
+		int32_t L_58 = __this->___mainBlockPos;
+		V_1 = L_58;
+		bool L_59 = __this->___forEncryption;
+		if (!L_59)
+		{
+			goto IL_01fc;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = ___0_output;
+		int32_t L_61 = ___1_outOff;
+		int32_t L_62 = V_1;
+		int32_t L_63 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_60, L_61, ((int32_t)il2cpp_codegen_add(L_62, L_63)), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_64 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = ___0_output;
+		int32_t L_66 = ___1_outOff;
+		int32_t L_67 = V_1;
+		int32_t L_68 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_64, 0, (RuntimeArray*)L_65, ((int32_t)il2cpp_codegen_add(L_66, L_67)), L_68, NULL);
+		int32_t L_69 = V_1;
+		int32_t L_70 = __this->___macSize;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_69, L_70));
+		goto IL_0215;
+	}
+
+IL_01fc:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_71 = __this->___macBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_72 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_73;
+		L_73 = Arrays_FixedTimeEquals_mF8AB839AD67FB321705BB75A4ED5D92868CDD155(L_71, L_72, NULL);
+		if (L_73)
+		{
+			goto IL_0215;
+		}
+	}
+	{
+		InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4* L_74 = (InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidCipherTextException_tEDDF53A39E29A7E233DC39CBCBF2B39DD1DA4DA4_il2cpp_TypeInfo_var)));
+		InvalidCipherTextException__ctor_m156E07D264648E7A2BE3951110CD880B6479C9B5(L_74, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA60FCC00D6D4CA6783A659EEC3F2851AEA8D66AD)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_74, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&OcbBlockCipher_DoFinal_m7B8DC5D94DE40A467B8B1FFE58EAC12634CA4EAF_RuntimeMethod_var)));
+	}
+
+IL_0215:
+	{
+		VirtualActionInvoker1< bool >::Invoke(35, __this, (bool)0);
+		int32_t L_75 = V_1;
+		return L_75;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Reset_mCD2C32493B6A2B165B0186B34D247EFF6BCB7C35 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	{
+		VirtualActionInvoker1< bool >::Invoke(35, __this, (bool)1);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Clear_m649B9778053A0F33A6EC6AE1B4C257BDD16A9AA3 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_bs, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_bs;
+		if (!L_0)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_bs;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_bs;
+		NullCheck(L_2);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), NULL);
+	}
+
+IL_000d:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* OcbBlockCipher_GetLSub_mE197AA886095DF3E3CE46EC7FA0695E9BD96B3FB (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, int32_t ___0_n, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_tDDC3FFA18EA64D141BD8A490F88DCA5704F735E2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		goto IL_002a;
+	}
+
+IL_0002:
+	{
+		RuntimeObject* L_0 = __this->___L;
+		RuntimeObject* L_1 = __this->___L;
+		RuntimeObject* L_2 = __this->___L;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(0, ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var, L_2);
+		NullCheck(L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = InterfaceFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(0, IList_1_tDDC3FFA18EA64D141BD8A490F88DCA5704F735E2_il2cpp_TypeInfo_var, L_1, ((int32_t)il2cpp_codegen_subtract(L_3, 1)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = OcbBlockCipher_OCB_double_m589BF875B0C2917E521657E2687A8AB9690B7623(L_4, NULL);
+		NullCheck(L_0);
+		InterfaceActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(2, ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var, L_0, L_5);
+	}
+
+IL_002a:
+	{
+		int32_t L_6 = ___0_n;
+		RuntimeObject* L_7 = __this->___L;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = InterfaceFuncInvoker0< int32_t >::Invoke(0, ICollection_1_t8E1E569DC2BDB3B70AA238AF330F9D8D73C50B8A_il2cpp_TypeInfo_var, L_7);
+		if ((((int32_t)L_6) >= ((int32_t)L_8)))
+		{
+			goto IL_0002;
+		}
+	}
+	{
+		RuntimeObject* L_9 = __this->___L;
+		int32_t L_10 = ___0_n;
+		NullCheck(L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11;
+		L_11 = InterfaceFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(0, IList_1_tDDC3FFA18EA64D141BD8A490F88DCA5704F735E2_il2cpp_TypeInfo_var, L_9, L_10);
+		return L_11;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_ProcessHashBlock_mD60DBAE1B88245A2E102D58A0CCCAE97DE37B392 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, const RuntimeMethod* method) 
+{
+	int64_t V_0 = 0;
+	{
+		int64_t L_0 = __this->___hashBlockCount;
+		V_0 = ((int64_t)il2cpp_codegen_add(L_0, ((int64_t)1)));
+		int64_t L_1 = V_0;
+		__this->___hashBlockCount = L_1;
+		int64_t L_2 = V_0;
+		int32_t L_3;
+		L_3 = OcbBlockCipher_OCB_ntz_m22C4102ACE5A82F1947BABA5F8D9E38EA34350E0(L_2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(32, __this, L_3);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(36, __this, L_4);
+		__this->___hashBlockPos = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_ProcessMainBlock_m0B7068876EF154DEBA9CCDA4C1E360B0058EFAE9 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	int64_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_output;
+		int32_t L_1 = ___1_outOff;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_0, L_1, ((int32_t)16), _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		bool L_2 = __this->___forEncryption;
+		if (!L_2)
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___mainBlock;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_3, L_4, NULL);
+		__this->___mainBlockPos = 0;
+	}
+
+IL_002e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___OffsetMAIN;
+		int64_t L_6 = __this->___mainBlockCount;
+		V_0 = ((int64_t)il2cpp_codegen_add(L_6, ((int64_t)1)));
+		int64_t L_7 = V_0;
+		__this->___mainBlockCount = L_7;
+		int64_t L_8 = V_0;
+		int32_t L_9;
+		L_9 = OcbBlockCipher_OCB_ntz_m22C4102ACE5A82F1947BABA5F8D9E38EA34350E0(L_8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10;
+		L_10 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(32, __this, L_9);
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_5, L_10, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___OffsetMAIN;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_11, L_12, NULL);
+		RuntimeObject* L_13 = __this->___mainCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___mainBlock;
+		NullCheck(L_13);
+		int32_t L_16;
+		L_16 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_13, L_14, 0, L_15, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___OffsetMAIN;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_17, L_18, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___0_output;
+		int32_t L_21 = ___1_outOff;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_19, 0, (RuntimeArray*)L_20, L_21, ((int32_t)16), NULL);
+		bool L_22 = __this->___forEncryption;
+		if (L_22)
+		{
+			goto IL_00e1;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = __this->___Checksum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___mainBlock;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_23, L_24, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___mainBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = __this->___mainBlock;
+		int32_t L_27 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_25, ((int32_t)16), (RuntimeArray*)L_26, 0, L_27, NULL);
+		int32_t L_28 = __this->___macSize;
+		__this->___mainBlockPos = L_28;
+	}
+
+IL_00e1:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Reset_mF306E9F28B27F9555974DC89D8CC301E04C011FE (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, bool ___0_clearMac, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___hashBlock;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(31, __this, L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___mainBlock;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(31, __this, L_1);
+		__this->___hashBlockPos = 0;
+		__this->___mainBlockPos = 0;
+		__this->___hashBlockCount = ((int64_t)0);
+		__this->___mainBlockCount = ((int64_t)0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___OffsetHASH;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(31, __this, L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___Sum;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(31, __this, L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___OffsetMAIN_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___OffsetMAIN;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_4, 0, (RuntimeArray*)L_5, 0, ((int32_t)16), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___Checksum;
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(31, __this, L_6);
+		bool L_7 = ___0_clearMac;
+		if (!L_7)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		__this->___macBlock = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___macBlock), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL);
+	}
+
+IL_0079:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___initialAssociatedText;
+		if (!L_8)
+		{
+			goto IL_0096;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___initialAssociatedText;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___initialAssociatedText;
+		NullCheck(L_10);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(26, __this, L_9, 0, ((int32_t)(((RuntimeArray*)L_10)->max_length)));
+	}
+
+IL_0096:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_UpdateHASH_m27D38E61843B2101D506C220DD114CD722BE7296 (OcbBlockCipher_t4956ECCB7EEA76E341D82037DF0A917B0B2E7F7E* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_LSub, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___OffsetHASH;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_LSub;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_0, L_1, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___hashBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___OffsetHASH;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_2, L_3, NULL);
+		RuntimeObject* L_4 = __this->___hashCipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___hashBlock;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___hashBlock;
+		NullCheck(L_4);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_4, L_5, 0, L_6, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___Sum;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___hashBlock;
+		OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C(L_8, L_9, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* OcbBlockCipher_OCB_double_m589BF875B0C2917E521657E2687A8AB9690B7623 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		V_0 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_block;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = V_0;
+		int32_t L_3;
+		L_3 = OcbBlockCipher_ShiftLeft_m9F2587FC71132CB26DC0096CC7029DB569C8B31D(L_1, L_2, NULL);
+		V_1 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
+		NullCheck(L_4);
+		uint8_t* L_5 = ((L_4)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)15))));
+		int32_t L_6 = *((uint8_t*)L_5);
+		int32_t L_7 = V_1;
+		*((int8_t*)L_5) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_6^((int32_t)(uint8_t)((int32_t)(((int32_t)135)>>((int32_t)(((int32_t)(((int32_t)il2cpp_codegen_subtract(1, L_7))<<3))&((int32_t)31)))))))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = V_0;
+		return L_8;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_OCB_extend_mE86D83AAFC1AF55C5F50017882A70AEC050307F9 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, int32_t ___1_pos, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_block;
+		int32_t L_1 = ___1_pos;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)((int32_t)128));
+		goto IL_000e;
+	}
+
+IL_000a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_block;
+		int32_t L_3 = ___1_pos;
+		NullCheck(L_2);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(L_3), (uint8_t)0);
+	}
+
+IL_000e:
+	{
+		int32_t L_4 = ___1_pos;
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_4, 1));
+		___1_pos = L_5;
+		if ((((int32_t)L_5) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_OCB_ntz_m22C4102ACE5A82F1947BABA5F8D9E38EA34350E0 (int64_t ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Longs_t3424154B3D734DA3BCC02C8F3C1C42402AFFD649_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int64_t L_0 = ___0_x;
+		il2cpp_codegen_runtime_class_init_inline(Longs_t3424154B3D734DA3BCC02C8F3C1C42402AFFD649_il2cpp_TypeInfo_var);
+		int32_t L_1;
+		L_1 = Longs_NumberOfTrailingZeros_m9F8F9542D96304C3F092E16072F44179908D4DE2(L_0, NULL);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OcbBlockCipher_ShiftLeft_m9F2587FC71132CB26DC0096CC7029DB569C8B31D (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	uint32_t V_1 = 0;
+	uint32_t V_2 = 0;
+	{
+		V_0 = ((int32_t)16);
+		V_1 = 0;
+		goto IL_001a;
+	}
+
+IL_0007:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_block;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		int32_t L_2 = L_1;
+		uint8_t L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		V_2 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_output;
+		int32_t L_5 = V_0;
+		uint32_t L_6 = V_2;
+		uint32_t L_7 = V_1;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(L_5), (uint8_t)((int32_t)(uint8_t)((int32_t)(((int32_t)((int32_t)L_6<<1))|(int32_t)L_7))));
+		uint32_t L_8 = V_2;
+		V_1 = ((int32_t)(((int32_t)((uint32_t)L_8>>7))&1));
+	}
+
+IL_001a:
+	{
+		int32_t L_9 = V_0;
+		int32_t L_10 = ((int32_t)il2cpp_codegen_subtract(L_9, 1));
+		V_0 = L_10;
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_0007;
+		}
+	}
+	{
+		uint32_t L_11 = V_1;
+		return L_11;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OcbBlockCipher_Xor_m315E1F87E155F58C3FD5A1F55B5E9C2B32BAA40C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_val, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___1_val;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_block;
+		Bytes_XorTo_m75C9F2308108D4F67F5F59C3C4BA1AEE7C3AECE1(((int32_t)16), L_0, L_1, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OfbBlockCipher__ctor_mD322C063778039D904A4112C9649B340C3A62545 (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, RuntimeObject* ___0_cipher, int32_t ___1_blockSize, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		int32_t L_1 = ___1_blockSize;
+		__this->___blockSize = ((int32_t)(L_1/8));
+		RuntimeObject* L_2 = ___0_cipher;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		__this->___IV = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_4);
+		RuntimeObject* L_5 = ___0_cipher;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		__this->___ofbV = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbV), (void*)L_7);
+		RuntimeObject* L_8 = ___0_cipher;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		__this->___ofbOutV = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ofbOutV), (void*)L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OfbBlockCipher_get_UnderlyingCipher_m39DE82F34346803EB0C8E8A3642097D41D7280AD (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OfbBlockCipher_Init_m0FBBF36F1A0523250155E9E797A103896390FA2C (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		RuntimeObject* L_0 = ___1_parameters;
+		V_0 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_0, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_007a;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_2 = V_0;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_2, NULL);
+		V_1 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_1;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___IV;
+		NullCheck(L_5);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))) >= ((int32_t)((int32_t)(((RuntimeArray*)L_5)->max_length)))))
+		{
+			goto IL_005c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___IV;
+		NullCheck(L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_1;
+		NullCheck(L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
+		NullCheck(L_10);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_6, 0, (RuntimeArray*)L_7, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_8)->max_length)), ((int32_t)(((RuntimeArray*)L_9)->max_length)))), ((int32_t)(((RuntimeArray*)L_10)->max_length)), NULL);
+		V_2 = 0;
+		goto IL_004b;
+	}
+
+IL_003e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___IV;
+		int32_t L_12 = V_2;
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(L_12), (uint8_t)0);
+		int32_t L_13 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_004b:
+	{
+		int32_t L_14 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___IV;
+		NullCheck(L_15);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_1;
+		NullCheck(L_16);
+		if ((((int32_t)L_14) < ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_15)->max_length)), ((int32_t)(((RuntimeArray*)L_16)->max_length)))))))
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		goto IL_0072;
+	}
+
+IL_005c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___IV;
+		NullCheck(L_19);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_17, 0, (RuntimeArray*)L_18, 0, ((int32_t)(((RuntimeArray*)L_19)->max_length)), NULL);
+	}
+
+IL_0072:
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_20 = V_0;
+		NullCheck(L_20);
+		RuntimeObject* L_21;
+		L_21 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_20, NULL);
+		___1_parameters = L_21;
+	}
+
+IL_007a:
+	{
+		OfbBlockCipher_Reset_mAE17B1052D6BABC892B0D50E276B00B67755B43B(__this, NULL);
+		RuntimeObject* L_22 = ___1_parameters;
+		if (!L_22)
+		{
+			goto IL_0090;
+		}
+	}
+	{
+		RuntimeObject* L_23 = __this->___cipher;
+		RuntimeObject* L_24 = ___1_parameters;
+		NullCheck(L_23);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23, (bool)1, L_24);
+	}
+
+IL_0090:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OfbBlockCipher_get_AlgorithmName_mE5FBBE915F25375C7B7450673E98CB6B9DF05B58 (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralED443665193280814467D04B48B265709B5BB7BB);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		int32_t L_2 = __this->___blockSize;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_2, 8));
+		String_t* L_3;
+		L_3 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_4;
+		L_4 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_1, _stringLiteralED443665193280814467D04B48B265709B5BB7BB, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OfbBlockCipher_get_IsPartialBlockOkay_m42597A7050F5AAC31C4B731849300F3F36D00932 (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OfbBlockCipher_GetBlockSize_mDBA5F58A6B1C705A00AF23F7009D74FEDC76ACEA (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___blockSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OfbBlockCipher_ProcessBlock_mAB43BD56480A96F8B631379F01CF7BFF61F8B94E (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = __this->___blockSize;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_output;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		RuntimeObject* L_6 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___ofbOutV;
+		NullCheck(L_6);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_6, L_7, 0, L_8, 0);
+		V_0 = 0;
+		goto IL_005c;
+	}
+
+IL_0043:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___2_output;
+		int32_t L_11 = ___3_outOff;
+		int32_t L_12 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___ofbOutV;
+		int32_t L_14 = V_0;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		uint8_t L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_input;
+		int32_t L_18 = ___1_inOff;
+		int32_t L_19 = V_0;
+		NullCheck(L_17);
+		int32_t L_20 = ((int32_t)il2cpp_codegen_add(L_18, L_19));
+		uint8_t L_21 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_11, L_12))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_16^(int32_t)L_21))));
+		int32_t L_22 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+	}
+
+IL_005c:
+	{
+		int32_t L_23 = V_0;
+		int32_t L_24 = __this->___blockSize;
+		if ((((int32_t)L_23) < ((int32_t)L_24)))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___ofbV;
+		int32_t L_26 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = __this->___ofbV;
+		NullCheck(L_28);
+		int32_t L_29 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_25, L_26, (RuntimeArray*)L_27, 0, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_28)->max_length)), L_29)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = __this->___ofbOutV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___ofbV;
+		NullCheck(L_32);
+		int32_t L_33 = __this->___blockSize;
+		int32_t L_34 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_30, 0, (RuntimeArray*)L_31, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_32)->max_length)), L_33)), L_34, NULL);
+		int32_t L_35 = __this->___blockSize;
+		return L_35;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OfbBlockCipher_Reset_mAE17B1052D6BABC892B0D50E276B00B67755B43B (OfbBlockCipher_tF42A3C917E43875DFD8FADFBB2E076BB85452A61* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___ofbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___IV;
+		NullCheck(L_2);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_0, 0, (RuntimeArray*)L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenPgpCfbBlockCipher__ctor_mA7BC9A69083049653D70287F0FEA06C81ED39934 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		__this->___blockSize = L_2;
+		int32_t L_3 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		__this->___IV = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_4);
+		int32_t L_5 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_5);
+		__this->___FR = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___FR), (void*)L_6);
+		int32_t L_7 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		__this->___FRE = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___FRE), (void*)L_8);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* OpenPgpCfbBlockCipher_get_UnderlyingCipher_mB378E9ED9901F8531A397AFA77D304297450B231 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* OpenPgpCfbBlockCipher_get_AlgorithmName_m74EFD60396ADAB82CC6AE40EDAF18342C3B8C468 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBC8251D29BA8DB6132478DCBA316EB17DC929F67);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteralBC8251D29BA8DB6132478DCBA316EB17DC929F67, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool OpenPgpCfbBlockCipher_get_IsPartialBlockOkay_mE93DCA1B6BE82C6B7F33AD0A4B5B9C9D26AF9AE6 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_GetBlockSize_m354269E0F7A751DC289C93B9BF73156E17C53D16 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_ProcessBlock_mA50CD3BDDC78B964F6AD0A5D94A71B71F82F8EF1 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___forEncryption;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_input;
+		int32_t L_2 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_output;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5;
+		L_5 = OpenPgpCfbBlockCipher_DecryptBlock_m5F53EA74648C8F351F93CA91D08166EA9B2EF5B2(__this, L_1, L_2, L_3, L_4, NULL);
+		return L_5;
+	}
+
+IL_0014:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_input;
+		int32_t L_7 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___2_output;
+		int32_t L_9 = ___3_outOff;
+		int32_t L_10;
+		L_10 = OpenPgpCfbBlockCipher_EncryptBlock_m949E12FB6824C9EE414C644C502FCDA7B8F251FF(__this, L_6, L_7, L_8, L_9, NULL);
+		return L_10;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenPgpCfbBlockCipher_Reset_m22887A450BE3B78480A4641F9ED0B4C38BBFCC46 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->___count = 0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___FR;
+		NullCheck(L_2);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_0, 0, (RuntimeArray*)L_1, 0, ((int32_t)(((RuntimeArray*)L_2)->max_length)), NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OpenPgpCfbBlockCipher_Init_mD937FFB717972B5B96E11E175A07BF87CF3C0EBA (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		bool L_0 = ___0_forEncryption;
+		__this->___forEncryption = L_0;
+		RuntimeObject* L_1 = ___1_parameters;
+		V_0 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_1, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_2 = V_0;
+		if (!L_2)
+		{
+			goto IL_0081;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_3 = V_0;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_3, NULL);
+		V_1 = L_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_1;
+		NullCheck(L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___IV;
+		NullCheck(L_6);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_5)->max_length))) >= ((int32_t)((int32_t)(((RuntimeArray*)L_6)->max_length)))))
+		{
+			goto IL_0063;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___IV;
+		NullCheck(L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
+		NullCheck(L_10);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_1;
+		NullCheck(L_11);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_7, 0, (RuntimeArray*)L_8, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_9)->max_length)), ((int32_t)(((RuntimeArray*)L_10)->max_length)))), ((int32_t)(((RuntimeArray*)L_11)->max_length)), NULL);
+		V_2 = 0;
+		goto IL_0052;
+	}
+
+IL_0045:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___IV;
+		int32_t L_13 = V_2;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(L_13), (uint8_t)0);
+		int32_t L_14 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_14, 1));
+	}
+
+IL_0052:
+	{
+		int32_t L_15 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___IV;
+		NullCheck(L_16);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_1;
+		NullCheck(L_17);
+		if ((((int32_t)L_15) < ((int32_t)((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_16)->max_length)), ((int32_t)(((RuntimeArray*)L_17)->max_length)))))))
+		{
+			goto IL_0045;
+		}
+	}
+	{
+		goto IL_0079;
+	}
+
+IL_0063:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___IV;
+		NullCheck(L_20);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_18, 0, (RuntimeArray*)L_19, 0, ((int32_t)(((RuntimeArray*)L_20)->max_length)), NULL);
+	}
+
+IL_0079:
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_21 = V_0;
+		NullCheck(L_21);
+		RuntimeObject* L_22;
+		L_22 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_21, NULL);
+		___1_parameters = L_22;
+	}
+
+IL_0081:
+	{
+		OpenPgpCfbBlockCipher_Reset_m22887A450BE3B78480A4641F9ED0B4C38BBFCC46(__this, NULL);
+		RuntimeObject* L_23 = __this->___cipher;
+		RuntimeObject* L_24 = ___1_parameters;
+		NullCheck(L_23);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_23, (bool)1, L_24);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint8_t OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, uint8_t ___0_data, int32_t ___1_blockOff, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___FRE;
+		int32_t L_1 = ___1_blockOff;
+		NullCheck(L_0);
+		int32_t L_2 = L_1;
+		uint8_t L_3 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_2));
+		uint8_t L_4 = ___0_data;
+		return (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_3^(int32_t)L_4)));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_EncryptBlock_m949E12FB6824C9EE414C644C502FCDA7B8F251FF (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint8_t V_0 = 0x0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = __this->___blockSize;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_outBytes;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_6 = __this->___count;
+		int32_t L_7 = __this->___blockSize;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___FR;
+		int32_t L_9 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___2_outBytes;
+		int32_t L_11 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = ___0_input;
+		int32_t L_13 = ___1_inOff;
+		NullCheck(L_12);
+		int32_t L_14 = L_13;
+		uint8_t L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
+		int32_t L_16 = __this->___blockSize;
+		uint8_t L_17;
+		L_17 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_15, ((int32_t)il2cpp_codegen_subtract(L_16, 2)), NULL);
+		uint8_t L_18 = L_17;
+		V_0 = L_18;
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (uint8_t)L_18);
+		uint8_t L_19 = V_0;
+		NullCheck(L_8);
+		(L_8)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_9, 2))), (uint8_t)L_19);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___FR;
+		int32_t L_21 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___2_outBytes;
+		int32_t L_23 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_input;
+		int32_t L_25 = ___1_inOff;
+		NullCheck(L_24);
+		int32_t L_26 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+		uint8_t L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+		int32_t L_28 = __this->___blockSize;
+		uint8_t L_29;
+		L_29 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_27, ((int32_t)il2cpp_codegen_subtract(L_28, 1)), NULL);
+		uint8_t L_30 = L_29;
+		V_0 = L_30;
+		NullCheck(L_22);
+		(L_22)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_23, 1))), (uint8_t)L_30);
+		uint8_t L_31 = V_0;
+		NullCheck(L_20);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_21, 1))), (uint8_t)L_31);
+		RuntimeObject* L_32 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___FRE;
+		NullCheck(L_32);
+		int32_t L_35;
+		L_35 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_32, L_33, 0, L_34, 0);
+		V_1 = 2;
+		goto IL_00cb;
+	}
+
+IL_00a6:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = __this->___FR;
+		int32_t L_37 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38 = ___2_outBytes;
+		int32_t L_39 = ___3_outOff;
+		int32_t L_40 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = ___0_input;
+		int32_t L_42 = ___1_inOff;
+		int32_t L_43 = V_1;
+		NullCheck(L_41);
+		int32_t L_44 = ((int32_t)il2cpp_codegen_add(L_42, L_43));
+		uint8_t L_45 = (L_41)->GetAt(static_cast<il2cpp_array_size_t>(L_44));
+		int32_t L_46 = V_1;
+		uint8_t L_47;
+		L_47 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_45, ((int32_t)il2cpp_codegen_subtract(L_46, 2)), NULL);
+		uint8_t L_48 = L_47;
+		V_0 = L_48;
+		NullCheck(L_38);
+		(L_38)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_39, L_40))), (uint8_t)L_48);
+		uint8_t L_49 = V_0;
+		NullCheck(L_36);
+		(L_36)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_37, 2))), (uint8_t)L_49);
+		int32_t L_50 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_50, 1));
+	}
+
+IL_00cb:
+	{
+		int32_t L_51 = V_1;
+		int32_t L_52 = __this->___blockSize;
+		if ((((int32_t)L_51) < ((int32_t)L_52)))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		goto IL_021d;
+	}
+
+IL_00d9:
+	{
+		int32_t L_53 = __this->___count;
+		if (L_53)
+		{
+			goto IL_0141;
+		}
+	}
+	{
+		RuntimeObject* L_54 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___FRE;
+		NullCheck(L_54);
+		int32_t L_57;
+		L_57 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_54, L_55, 0, L_56, 0);
+		V_2 = 0;
+		goto IL_0120;
+	}
+
+IL_00ff:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = __this->___FR;
+		int32_t L_59 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = ___2_outBytes;
+		int32_t L_61 = ___3_outOff;
+		int32_t L_62 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63 = ___0_input;
+		int32_t L_64 = ___1_inOff;
+		int32_t L_65 = V_2;
+		NullCheck(L_63);
+		int32_t L_66 = ((int32_t)il2cpp_codegen_add(L_64, L_65));
+		uint8_t L_67 = (L_63)->GetAt(static_cast<il2cpp_array_size_t>(L_66));
+		int32_t L_68 = V_2;
+		uint8_t L_69;
+		L_69 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_67, L_68, NULL);
+		uint8_t L_70 = L_69;
+		V_0 = L_70;
+		NullCheck(L_60);
+		(L_60)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_61, L_62))), (uint8_t)L_70);
+		uint8_t L_71 = V_0;
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(L_59), (uint8_t)L_71);
+		int32_t L_72 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_72, 1));
+	}
+
+IL_0120:
+	{
+		int32_t L_73 = V_2;
+		int32_t L_74 = __this->___blockSize;
+		if ((((int32_t)L_73) < ((int32_t)L_74)))
+		{
+			goto IL_00ff;
+		}
+	}
+	{
+		int32_t L_75 = __this->___count;
+		int32_t L_76 = __this->___blockSize;
+		__this->___count = ((int32_t)il2cpp_codegen_add(L_75, L_76));
+		goto IL_021d;
+	}
+
+IL_0141:
+	{
+		int32_t L_77 = __this->___count;
+		int32_t L_78 = __this->___blockSize;
+		if ((!(((uint32_t)L_77) == ((uint32_t)L_78))))
+		{
+			goto IL_021d;
+		}
+	}
+	{
+		RuntimeObject* L_79 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_80 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_81 = __this->___FRE;
+		NullCheck(L_79);
+		int32_t L_82;
+		L_82 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_79, L_80, 0, L_81, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = ___2_outBytes;
+		int32_t L_84 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_85 = ___0_input;
+		int32_t L_86 = ___1_inOff;
+		NullCheck(L_85);
+		int32_t L_87 = L_86;
+		uint8_t L_88 = (L_85)->GetAt(static_cast<il2cpp_array_size_t>(L_87));
+		uint8_t L_89;
+		L_89 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_88, 0, NULL);
+		NullCheck(L_83);
+		(L_83)->SetAt(static_cast<il2cpp_array_size_t>(L_84), (uint8_t)L_89);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_90 = ___2_outBytes;
+		int32_t L_91 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_92 = ___0_input;
+		int32_t L_93 = ___1_inOff;
+		NullCheck(L_92);
+		int32_t L_94 = ((int32_t)il2cpp_codegen_add(L_93, 1));
+		uint8_t L_95 = (L_92)->GetAt(static_cast<il2cpp_array_size_t>(L_94));
+		uint8_t L_96;
+		L_96 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_95, 1, NULL);
+		NullCheck(L_90);
+		(L_90)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_91, 1))), (uint8_t)L_96);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_97 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_98 = __this->___FR;
+		int32_t L_99 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_97, 2, (RuntimeArray*)L_98, 0, ((int32_t)il2cpp_codegen_subtract(L_99, 2)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_100 = ___2_outBytes;
+		int32_t L_101 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_102 = __this->___FR;
+		int32_t L_103 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_100, L_101, (RuntimeArray*)L_102, ((int32_t)il2cpp_codegen_subtract(L_103, 2)), 2, NULL);
+		RuntimeObject* L_104 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_105 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_106 = __this->___FRE;
+		NullCheck(L_104);
+		int32_t L_107;
+		L_107 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_104, L_105, 0, L_106, 0);
+		V_3 = 2;
+		goto IL_0201;
+	}
+
+IL_01dc:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_108 = __this->___FR;
+		int32_t L_109 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_110 = ___2_outBytes;
+		int32_t L_111 = ___3_outOff;
+		int32_t L_112 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_113 = ___0_input;
+		int32_t L_114 = ___1_inOff;
+		int32_t L_115 = V_3;
+		NullCheck(L_113);
+		int32_t L_116 = ((int32_t)il2cpp_codegen_add(L_114, L_115));
+		uint8_t L_117 = (L_113)->GetAt(static_cast<il2cpp_array_size_t>(L_116));
+		int32_t L_118 = V_3;
+		uint8_t L_119;
+		L_119 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_117, ((int32_t)il2cpp_codegen_subtract(L_118, 2)), NULL);
+		uint8_t L_120 = L_119;
+		V_0 = L_120;
+		NullCheck(L_110);
+		(L_110)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_111, L_112))), (uint8_t)L_120);
+		uint8_t L_121 = V_0;
+		NullCheck(L_108);
+		(L_108)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_109, 2))), (uint8_t)L_121);
+		int32_t L_122 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_122, 1));
+	}
+
+IL_0201:
+	{
+		int32_t L_123 = V_3;
+		int32_t L_124 = __this->___blockSize;
+		if ((((int32_t)L_123) < ((int32_t)L_124)))
+		{
+			goto IL_01dc;
+		}
+	}
+	{
+		int32_t L_125 = __this->___count;
+		int32_t L_126 = __this->___blockSize;
+		__this->___count = ((int32_t)il2cpp_codegen_add(L_125, L_126));
+	}
+
+IL_021d:
+	{
+		int32_t L_127 = __this->___blockSize;
+		return L_127;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t OpenPgpCfbBlockCipher_DecryptBlock_m5F53EA74648C8F351F93CA91D08166EA9B2EF5B2 (OpenPgpCfbBlockCipher_t42F413E3D8E62A79DD47111E2DBF356227BEB9B0* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint8_t V_0 = 0x0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	uint8_t V_3 = 0x0;
+	uint8_t V_4 = 0x0;
+	int32_t V_5 = 0;
+	uint8_t V_6 = 0x0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = __this->___blockSize;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_outBytes;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		int32_t L_6 = __this->___count;
+		int32_t L_7 = __this->___blockSize;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_00d9;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_input;
+		int32_t L_9 = ___1_inOff;
+		NullCheck(L_8);
+		int32_t L_10 = L_9;
+		uint8_t L_11 = (L_8)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_0 = L_11;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___FR;
+		int32_t L_13 = __this->___blockSize;
+		uint8_t L_14 = V_0;
+		NullCheck(L_12);
+		(L_12)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_13, 2))), (uint8_t)L_14);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = ___2_outBytes;
+		int32_t L_16 = ___3_outOff;
+		uint8_t L_17 = V_0;
+		int32_t L_18 = __this->___blockSize;
+		uint8_t L_19;
+		L_19 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_17, ((int32_t)il2cpp_codegen_subtract(L_18, 2)), NULL);
+		NullCheck(L_15);
+		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(L_16), (uint8_t)L_19);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___0_input;
+		int32_t L_21 = ___1_inOff;
+		NullCheck(L_20);
+		int32_t L_22 = ((int32_t)il2cpp_codegen_add(L_21, 1));
+		uint8_t L_23 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_22));
+		V_0 = L_23;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___FR;
+		int32_t L_25 = __this->___blockSize;
+		uint8_t L_26 = V_0;
+		NullCheck(L_24);
+		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_25, 1))), (uint8_t)L_26);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = ___2_outBytes;
+		int32_t L_28 = ___3_outOff;
+		uint8_t L_29 = V_0;
+		int32_t L_30 = __this->___blockSize;
+		uint8_t L_31;
+		L_31 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_29, ((int32_t)il2cpp_codegen_subtract(L_30, 1)), NULL);
+		NullCheck(L_27);
+		(L_27)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_28, 1))), (uint8_t)L_31);
+		RuntimeObject* L_32 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___FRE;
+		NullCheck(L_32);
+		int32_t L_35;
+		L_35 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_32, L_33, 0, L_34, 0);
+		V_1 = 2;
+		goto IL_00cb;
+	}
+
+IL_00a6:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = ___0_input;
+		int32_t L_37 = ___1_inOff;
+		int32_t L_38 = V_1;
+		NullCheck(L_36);
+		int32_t L_39 = ((int32_t)il2cpp_codegen_add(L_37, L_38));
+		uint8_t L_40 = (L_36)->GetAt(static_cast<il2cpp_array_size_t>(L_39));
+		V_0 = L_40;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_41 = __this->___FR;
+		int32_t L_42 = V_1;
+		uint8_t L_43 = V_0;
+		NullCheck(L_41);
+		(L_41)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_42, 2))), (uint8_t)L_43);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44 = ___2_outBytes;
+		int32_t L_45 = ___3_outOff;
+		int32_t L_46 = V_1;
+		uint8_t L_47 = V_0;
+		int32_t L_48 = V_1;
+		uint8_t L_49;
+		L_49 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_47, ((int32_t)il2cpp_codegen_subtract(L_48, 2)), NULL);
+		NullCheck(L_44);
+		(L_44)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_45, L_46))), (uint8_t)L_49);
+		int32_t L_50 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_50, 1));
+	}
+
+IL_00cb:
+	{
+		int32_t L_51 = V_1;
+		int32_t L_52 = __this->___blockSize;
+		if ((((int32_t)L_51) < ((int32_t)L_52)))
+		{
+			goto IL_00a6;
+		}
+	}
+	{
+		goto IL_023a;
+	}
+
+IL_00d9:
+	{
+		int32_t L_53 = __this->___count;
+		if (L_53)
+		{
+			goto IL_0143;
+		}
+	}
+	{
+		RuntimeObject* L_54 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_55 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = __this->___FRE;
+		NullCheck(L_54);
+		int32_t L_57;
+		L_57 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_54, L_55, 0, L_56, 0);
+		V_2 = 0;
+		goto IL_0122;
+	}
+
+IL_00ff:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_58 = __this->___FR;
+		int32_t L_59 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_60 = ___0_input;
+		int32_t L_61 = ___1_inOff;
+		int32_t L_62 = V_2;
+		NullCheck(L_60);
+		int32_t L_63 = ((int32_t)il2cpp_codegen_add(L_61, L_62));
+		uint8_t L_64 = (L_60)->GetAt(static_cast<il2cpp_array_size_t>(L_63));
+		NullCheck(L_58);
+		(L_58)->SetAt(static_cast<il2cpp_array_size_t>(L_59), (uint8_t)L_64);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_65 = ___2_outBytes;
+		int32_t L_66 = ___3_outOff;
+		int32_t L_67 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_68 = ___0_input;
+		int32_t L_69 = ___1_inOff;
+		int32_t L_70 = V_2;
+		NullCheck(L_68);
+		int32_t L_71 = ((int32_t)il2cpp_codegen_add(L_69, L_70));
+		uint8_t L_72 = (L_68)->GetAt(static_cast<il2cpp_array_size_t>(L_71));
+		int32_t L_73 = V_2;
+		uint8_t L_74;
+		L_74 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_72, L_73, NULL);
+		NullCheck(L_65);
+		(L_65)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_66, L_67))), (uint8_t)L_74);
+		int32_t L_75 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_75, 1));
+	}
+
+IL_0122:
+	{
+		int32_t L_76 = V_2;
+		int32_t L_77 = __this->___blockSize;
+		if ((((int32_t)L_76) < ((int32_t)L_77)))
+		{
+			goto IL_00ff;
+		}
+	}
+	{
+		int32_t L_78 = __this->___count;
+		int32_t L_79 = __this->___blockSize;
+		__this->___count = ((int32_t)il2cpp_codegen_add(L_78, L_79));
+		goto IL_023a;
+	}
+
+IL_0143:
+	{
+		int32_t L_80 = __this->___count;
+		int32_t L_81 = __this->___blockSize;
+		if ((!(((uint32_t)L_80) == ((uint32_t)L_81))))
+		{
+			goto IL_023a;
+		}
+	}
+	{
+		RuntimeObject* L_82 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_83 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_84 = __this->___FRE;
+		NullCheck(L_82);
+		int32_t L_85;
+		L_85 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_82, L_83, 0, L_84, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_86 = ___0_input;
+		int32_t L_87 = ___1_inOff;
+		NullCheck(L_86);
+		int32_t L_88 = L_87;
+		uint8_t L_89 = (L_86)->GetAt(static_cast<il2cpp_array_size_t>(L_88));
+		V_3 = L_89;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_90 = ___0_input;
+		int32_t L_91 = ___1_inOff;
+		NullCheck(L_90);
+		int32_t L_92 = ((int32_t)il2cpp_codegen_add(L_91, 1));
+		uint8_t L_93 = (L_90)->GetAt(static_cast<il2cpp_array_size_t>(L_92));
+		V_4 = L_93;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_94 = ___2_outBytes;
+		int32_t L_95 = ___3_outOff;
+		uint8_t L_96 = V_3;
+		uint8_t L_97;
+		L_97 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_96, 0, NULL);
+		NullCheck(L_94);
+		(L_94)->SetAt(static_cast<il2cpp_array_size_t>(L_95), (uint8_t)L_97);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_98 = ___2_outBytes;
+		int32_t L_99 = ___3_outOff;
+		uint8_t L_100 = V_4;
+		uint8_t L_101;
+		L_101 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_100, 1, NULL);
+		NullCheck(L_98);
+		(L_98)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_99, 1))), (uint8_t)L_101);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_102 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_103 = __this->___FR;
+		int32_t L_104 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_102, 2, (RuntimeArray*)L_103, 0, ((int32_t)il2cpp_codegen_subtract(L_104, 2)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_105 = __this->___FR;
+		int32_t L_106 = __this->___blockSize;
+		uint8_t L_107 = V_3;
+		NullCheck(L_105);
+		(L_105)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_106, 2))), (uint8_t)L_107);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_108 = __this->___FR;
+		int32_t L_109 = __this->___blockSize;
+		uint8_t L_110 = V_4;
+		NullCheck(L_108);
+		(L_108)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_109, 1))), (uint8_t)L_110);
+		RuntimeObject* L_111 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_112 = __this->___FR;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_113 = __this->___FRE;
+		NullCheck(L_111);
+		int32_t L_114;
+		L_114 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_111, L_112, 0, L_113, 0);
+		V_5 = 2;
+		goto IL_021d;
+	}
+
+IL_01ef:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_115 = ___0_input;
+		int32_t L_116 = ___1_inOff;
+		int32_t L_117 = V_5;
+		NullCheck(L_115);
+		int32_t L_118 = ((int32_t)il2cpp_codegen_add(L_116, L_117));
+		uint8_t L_119 = (L_115)->GetAt(static_cast<il2cpp_array_size_t>(L_118));
+		V_6 = L_119;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_120 = __this->___FR;
+		int32_t L_121 = V_5;
+		uint8_t L_122 = V_6;
+		NullCheck(L_120);
+		(L_120)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_121, 2))), (uint8_t)L_122);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_123 = ___2_outBytes;
+		int32_t L_124 = ___3_outOff;
+		int32_t L_125 = V_5;
+		uint8_t L_126 = V_6;
+		int32_t L_127 = V_5;
+		uint8_t L_128;
+		L_128 = OpenPgpCfbBlockCipher_EncryptByte_m16CCC6DC35171308969D2A009EF9DA830C67CE79(__this, L_126, ((int32_t)il2cpp_codegen_subtract(L_127, 2)), NULL);
+		NullCheck(L_123);
+		(L_123)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_124, L_125))), (uint8_t)L_128);
+		int32_t L_129 = V_5;
+		V_5 = ((int32_t)il2cpp_codegen_add(L_129, 1));
+	}
+
+IL_021d:
+	{
+		int32_t L_130 = V_5;
+		int32_t L_131 = __this->___blockSize;
+		if ((((int32_t)L_130) < ((int32_t)L_131)))
+		{
+			goto IL_01ef;
+		}
+	}
+	{
+		int32_t L_132 = __this->___count;
+		int32_t L_133 = __this->___blockSize;
+		__this->___count = ((int32_t)il2cpp_codegen_add(L_132, L_133));
+	}
+
+IL_023a:
+	{
+		int32_t L_134 = __this->___blockSize;
+		return L_134;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SicBlockCipher__ctor_mD624F760F88962677F6DCB47A926AAFC0443F51B (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		__this->___blockSize = L_2;
+		int32_t L_3 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		__this->___counter = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___counter), (void*)L_4);
+		int32_t L_5 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_5);
+		__this->___counterOut = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___counterOut), (void*)L_6);
+		int32_t L_7 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		__this->___IV = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_8);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* SicBlockCipher_get_UnderlyingCipher_mC6090F88B181F8B46A3FC9911727816B0B9F6E38 (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SicBlockCipher_Init_mB68A0C11267E6C49B6EDEF207DEDDA78F7394D4C (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		RuntimeObject* L_0 = ___1_parameters;
+		V_0 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_0, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_1 = V_0;
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral6E28B77701E12A1794C995C45F1EF36494F5492C)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC611A012636D51B5EBBC7ADEBD3C8631EA8DAF13)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SicBlockCipher_Init_mB68A0C11267E6C49B6EDEF207DEDDA78F7394D4C_RuntimeMethod_var)));
+	}
+
+IL_001a:
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_3 = V_0;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4;
+		L_4 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_3, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_4, NULL);
+		__this->___IV = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_5);
+		int32_t L_6 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___IV;
+		NullCheck(L_7);
+		if ((((int32_t)L_6) >= ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
+		{
+			goto IL_005e;
+		}
+	}
+	{
+		int32_t L_8 = __this->___blockSize;
+		V_2 = L_8;
+		String_t* L_9;
+		L_9 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_2), NULL);
+		String_t* L_10;
+		L_10 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA45007D7F3EEE3049CA245286566C5CA15FF403B)), L_9, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8020C7D6696CB083F06538A14CF53AFC87D4339B)), NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_11 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_11, L_10, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_11, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SicBlockCipher_Init_mB68A0C11267E6C49B6EDEF207DEDDA78F7394D4C_RuntimeMethod_var)));
+	}
+
+IL_005e:
+	{
+		int32_t L_12 = __this->___blockSize;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		int32_t L_13;
+		L_13 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(8, ((int32_t)(L_12/2)), NULL);
+		V_1 = L_13;
+		int32_t L_14 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___IV;
+		NullCheck(L_15);
+		int32_t L_16 = V_1;
+		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_14, ((int32_t)(((RuntimeArray*)L_15)->max_length))))) <= ((int32_t)L_16)))
+		{
+			goto IL_00a4;
+		}
+	}
+	{
+		int32_t L_17 = __this->___blockSize;
+		int32_t L_18 = V_1;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_17, L_18));
+		String_t* L_19;
+		L_19 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_2), NULL);
+		String_t* L_20;
+		L_20 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral4C272B1013F6BCFD2376C951EF8457C19DC5E555)), L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8020C7D6696CB083F06538A14CF53AFC87D4339B)), NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_21 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_21, L_20, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_21, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SicBlockCipher_Init_mB68A0C11267E6C49B6EDEF207DEDDA78F7394D4C_RuntimeMethod_var)));
+	}
+
+IL_00a4:
+	{
+		VirtualActionInvoker0::Invoke(16, __this);
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_22 = V_0;
+		NullCheck(L_22);
+		RuntimeObject* L_23;
+		L_23 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_22, NULL);
+		if (!L_23)
+		{
+			goto IL_00c4;
+		}
+	}
+	{
+		RuntimeObject* L_24 = __this->___cipher;
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_25 = V_0;
+		NullCheck(L_25);
+		RuntimeObject* L_26;
+		L_26 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_25, NULL);
+		NullCheck(L_24);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24, (bool)1, L_26);
+	}
+
+IL_00c4:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SicBlockCipher_get_AlgorithmName_mAFCC62947F0FD68EC82D4A9B607CDE9E5A0BB15F (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral283A7D32B5B4E6B494E6701B8AD8381563ED4FFD);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, _stringLiteral283A7D32B5B4E6B494E6701B8AD8381563ED4FFD, NULL);
+		return L_2;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SicBlockCipher_get_IsPartialBlockOkay_mFA408CE51C5457EBC439C030F306FA7C6DE76C06 (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SicBlockCipher_GetBlockSize_m7EBD1BE3F4E43B394B444DE86AAF34D96A8E6243 (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t SicBlockCipher_ProcessBlock_m46B931CC2F2463B24A8D76BC81475047262C5524 (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_output, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	uint8_t V_2 = 0x0;
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___counter;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___counterOut;
+		NullCheck(L_0);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0, L_1, 0, L_2, 0);
+		V_1 = 0;
+		goto IL_0037;
+	}
+
+IL_001e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___2_output;
+		int32_t L_5 = ___3_outOff;
+		int32_t L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___counterOut;
+		int32_t L_8 = V_1;
+		NullCheck(L_7);
+		int32_t L_9 = L_8;
+		uint8_t L_10 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_9));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___0_input;
+		int32_t L_12 = ___1_inOff;
+		int32_t L_13 = V_1;
+		NullCheck(L_11);
+		int32_t L_14 = ((int32_t)il2cpp_codegen_add(L_12, L_13));
+		uint8_t L_15 = (L_11)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_5, L_6))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_10^(int32_t)L_15))));
+		int32_t L_16 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_16, 1));
+	}
+
+IL_0037:
+	{
+		int32_t L_17 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___counterOut;
+		NullCheck(L_18);
+		if ((((int32_t)L_17) < ((int32_t)((int32_t)(((RuntimeArray*)L_18)->max_length)))))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___counter;
+		NullCheck(L_19);
+		V_0 = ((int32_t)(((RuntimeArray*)L_19)->max_length));
+	}
+
+IL_004b:
+	{
+		int32_t L_20 = V_0;
+		int32_t L_21 = ((int32_t)il2cpp_codegen_subtract(L_20, 1));
+		V_0 = L_21;
+		if ((((int32_t)L_21) < ((int32_t)0)))
+		{
+			goto IL_006a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = __this->___counter;
+		int32_t L_23 = V_0;
+		NullCheck(L_22);
+		uint8_t* L_24 = ((L_22)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_23)));
+		int32_t L_25 = *((uint8_t*)L_24);
+		V_2 = (uint8_t)((int32_t)(uint8_t)((int32_t)il2cpp_codegen_add(L_25, 1)));
+		uint8_t L_26 = V_2;
+		*((int8_t*)L_24) = (int8_t)L_26;
+		uint8_t L_27 = V_2;
+		if (!L_27)
+		{
+			goto IL_004b;
+		}
+	}
+
+IL_006a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = __this->___counter;
+		NullCheck(L_28);
+		return ((int32_t)(((RuntimeArray*)L_28)->max_length));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SicBlockCipher_Reset_mFF20FC69DDFD51907E46CB54C69DEA6DCE99A6D8 (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___counter;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_0, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___counter;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___IV;
+		NullCheck(L_3);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_1, 0, (RuntimeArray*)L_2, 0, ((int32_t)(((RuntimeArray*)L_3)->max_length)), NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmExponentiator_Init_m0A885CF71EF655C3AE793F0C5A414C95A453BD2E (BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_1 = (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86*)(&__this->___x);
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmExponentiator_ExponentiateX_m33F4A17E7992E8CF48F1ADADF5184205E27ABA03 (BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B* __this, int64_t ___0_pow, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) 
+{
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		GcmUtilities_One_mB2CFEC1E95605D1597201F31260AE00813D3DA44((&V_0), NULL);
+		int64_t L_0 = ___0_pow;
+		if ((((int64_t)L_0) <= ((int64_t)((int64_t)0))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_1 = __this->___x;
+		V_1 = L_1;
+	}
+
+IL_0013:
+	{
+		int64_t L_2 = ___0_pow;
+		if (!((int64_t)(L_2&((int64_t)1))))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E((&V_0), (&V_1), NULL);
+	}
+
+IL_0022:
+	{
+		GcmUtilities_Square_m1BD651AC0006038BD0D9464651EF771F5257FCE1((&V_1), NULL);
+		int64_t L_3 = ___0_pow;
+		___0_pow = ((int64_t)(L_3>>1));
+		int64_t L_4 = ___0_pow;
+		if ((((int64_t)L_4) > ((int64_t)((int64_t)0))))
+		{
+			goto IL_0013;
+		}
+	}
+
+IL_0033:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___1_output;
+		GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline((&V_0), L_5, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmExponentiator__ctor_m0F59EEF1F4E6D82DF2936441BB8C0656A426F633 (BasicGcmExponentiator_t89E1104D95FCCD4A96ED649C95BBEF53CA8D361B* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool BasicGcmMultiplier_get_IsHardwareAccelerated_mD4BFE17CC1CCEC33AE2EB62DE0CD5919C61299F8 (const RuntimeMethod* method) 
+{
+	{
+		return (bool)0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmMultiplier_Init_mDD8CCF10057EEBC4DA87D730EA418B14BFF499F2 (BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_H, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_H;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_1 = (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86*)(&__this->___H);
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_0, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmMultiplier_MultiplyH_m260A4CFCB0D8FE4CFDF5DE5E1CAF82D64E277420 (BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_0, (&V_0), NULL);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_1 = (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86*)(&__this->___H);
+		GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E((&V_0), L_1, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_x;
+		GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline((&V_0), L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BasicGcmMultiplier__ctor_m9E14FEF81151AEC1B189F4E7D9F28DD1ED129B37 (BasicGcmMultiplier_t1ED55378FE7458D5D9CF752A2FD304C891A77F24* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_One_mB2CFEC1E95605D1597201F31260AE00813D3DA44 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		L_0->___n0 = ((int64_t)(std::numeric_limits<int64_t>::min)());
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_1 = ___0_x;
+		L_1->___n1 = ((int64_t)0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566 (uint64_t ___0_x0, uint64_t ___1_x1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_z, const RuntimeMethod* method) 
+{
+	{
+		uint64_t L_0 = ___0_x0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___2_z;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(L_0, L_1, 0, NULL);
+		uint64_t L_2 = ___1_x1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_z;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(L_2, L_3, 8, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_z, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_z;
+		GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline(L_1, L_3, L_4, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_z, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___1_z;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_x;
+		uint64_t L_2;
+		L_2 = Pack_BE_To_UInt64_mBAD65F4F2F56020123C739E646EC1732A5AA1847(L_1, 0, NULL);
+		L_0->___n0 = L_2;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_3 = ___1_z;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_x;
+		uint64_t L_5;
+		L_5 = Pack_BE_To_UInt64_mBAD65F4F2F56020123C739E646EC1732A5AA1847(L_4, 8, NULL);
+		L_3->___n1 = L_5;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_DivideP_m01C0D2A508919060196229B2F93CBA07D85C034E (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_z, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		V_0 = L_1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_1 = L_3;
+		uint64_t L_4 = V_0;
+		V_2 = ((int64_t)((int64_t)L_4>>((int32_t)63)));
+		uint64_t L_5 = V_0;
+		uint64_t L_6 = V_2;
+		V_0 = ((int64_t)((int64_t)L_5^((int64_t)((int64_t)L_6&((int64_t)-2233785415175766016LL)))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_7 = ___1_z;
+		uint64_t L_8 = V_0;
+		uint64_t L_9 = V_1;
+		L_7->___n0 = ((int64_t)(((int64_t)((int64_t)L_8<<1))|((int64_t)((uint64_t)L_9>>((int32_t)63)))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_10 = ___1_z;
+		uint64_t L_11 = V_1;
+		uint64_t L_12 = V_2;
+		L_10->___n1 = ((int64_t)(((int64_t)((int64_t)L_11<<1))|((-((int64_t)L_12)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Multiply_mE077DD04BF23DA843379FD1246A71E2CE0AF9C9B (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, const RuntimeMethod* method) 
+{
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_0, (&V_0), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___1_y;
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_1, (&V_1), NULL);
+		GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E((&V_0), (&V_1), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_x;
+		GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline((&V_0), L_2, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Longs_t3424154B3D734DA3BCC02C8F3C1C42402AFFD649_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	uint64_t V_3 = 0;
+	uint64_t V_4 = 0;
+	uint64_t V_5 = 0;
+	uint64_t V_6 = 0;
+	uint64_t V_7 = 0;
+	uint64_t V_8 = 0;
+	uint64_t V_9 = 0;
+	uint64_t V_10 = 0;
+	uint64_t V_11 = 0;
+	uint64_t V_12 = 0;
+	uint64_t V_13 = 0;
+	uint64_t V_14 = 0;
+	uint64_t V_15 = 0;
+	uint64_t V_16 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_3 = L_3;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_4 = ___1_y;
+		uint64_t L_5 = L_4->___n0;
+		V_4 = L_5;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_6 = ___1_y;
+		uint64_t L_7 = L_6->___n1;
+		V_5 = L_7;
+		uint64_t L_8 = L_1;
+		il2cpp_codegen_runtime_class_init_inline(Longs_t3424154B3D734DA3BCC02C8F3C1C42402AFFD649_il2cpp_TypeInfo_var);
+		uint64_t L_9;
+		L_9 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_8, NULL);
+		V_6 = L_9;
+		uint64_t L_10 = V_3;
+		uint64_t L_11;
+		L_11 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_10, NULL);
+		V_7 = L_11;
+		uint64_t L_12 = V_4;
+		uint64_t L_13;
+		L_13 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_12, NULL);
+		V_8 = L_13;
+		uint64_t L_14 = V_5;
+		uint64_t L_15;
+		L_15 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_14, NULL);
+		V_9 = L_15;
+		uint64_t L_16 = V_6;
+		uint64_t L_17 = V_8;
+		uint64_t L_18;
+		L_18 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(L_16, L_17, NULL);
+		uint64_t L_19;
+		L_19 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_18, NULL);
+		V_11 = L_19;
+		uint64_t L_20 = L_8;
+		uint64_t L_21 = V_4;
+		uint64_t L_22;
+		L_22 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(L_20, L_21, NULL);
+		V_12 = ((int64_t)((int64_t)L_22<<1));
+		uint64_t L_23 = V_7;
+		uint64_t L_24 = V_9;
+		uint64_t L_25;
+		L_25 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(L_23, L_24, NULL);
+		uint64_t L_26;
+		L_26 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_25, NULL);
+		V_13 = L_26;
+		uint64_t L_27 = V_3;
+		uint64_t L_28 = V_5;
+		uint64_t L_29;
+		L_29 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(L_27, L_28, NULL);
+		V_14 = ((int64_t)((int64_t)L_29<<1));
+		uint64_t L_30 = V_6;
+		uint64_t L_31 = V_7;
+		uint64_t L_32 = V_8;
+		uint64_t L_33 = V_9;
+		uint64_t L_34;
+		L_34 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(((int64_t)((int64_t)L_30^(int64_t)L_31)), ((int64_t)((int64_t)L_32^(int64_t)L_33)), NULL);
+		uint64_t L_35;
+		L_35 = Longs_Reverse_mEFFA161E230979D7206406944E930C730050CB7B(L_34, NULL);
+		V_15 = L_35;
+		uint64_t L_36 = V_3;
+		uint64_t L_37 = V_4;
+		uint64_t L_38 = V_5;
+		uint64_t L_39;
+		L_39 = GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5(((int64_t)((int64_t)L_20^(int64_t)L_36)), ((int64_t)((int64_t)L_37^(int64_t)L_38)), NULL);
+		V_16 = ((int64_t)((int64_t)L_39<<1));
+		uint64_t L_40 = V_11;
+		V_0 = L_40;
+		uint64_t L_41 = V_12;
+		uint64_t L_42 = V_11;
+		uint64_t L_43 = V_13;
+		uint64_t L_44 = V_15;
+		V_1 = ((int64_t)(((int64_t)(((int64_t)((int64_t)L_41^(int64_t)L_42))^(int64_t)L_43))^(int64_t)L_44));
+		uint64_t L_45 = V_13;
+		uint64_t L_46 = V_12;
+		uint64_t L_47 = V_14;
+		uint64_t L_48 = V_16;
+		V_2 = ((int64_t)(((int64_t)(((int64_t)((int64_t)L_45^(int64_t)L_46))^(int64_t)L_47))^(int64_t)L_48));
+		uint64_t L_49 = V_14;
+		V_10 = L_49;
+		uint64_t L_50 = V_1;
+		uint64_t L_51 = V_10;
+		uint64_t L_52 = V_10;
+		uint64_t L_53 = V_10;
+		uint64_t L_54 = V_10;
+		V_1 = ((int64_t)((int64_t)L_50^((int64_t)(((int64_t)(((int64_t)((int64_t)L_51^((int64_t)((uint64_t)L_52>>1))))^((int64_t)((uint64_t)L_53>>2))))^((int64_t)((uint64_t)L_54>>7))))));
+		uint64_t L_55 = V_2;
+		uint64_t L_56 = V_10;
+		uint64_t L_57 = V_10;
+		V_2 = ((int64_t)((int64_t)L_55^((int64_t)(((int64_t)((int64_t)L_56<<((int32_t)62)))^((int64_t)((int64_t)L_57<<((int32_t)57)))))));
+		uint64_t L_58 = V_0;
+		uint64_t L_59 = V_2;
+		uint64_t L_60 = V_2;
+		uint64_t L_61 = V_2;
+		uint64_t L_62 = V_2;
+		V_0 = ((int64_t)((int64_t)L_58^((int64_t)(((int64_t)(((int64_t)((int64_t)L_59^((int64_t)((uint64_t)L_60>>1))))^((int64_t)((uint64_t)L_61>>2))))^((int64_t)((uint64_t)L_62>>7))))));
+		uint64_t L_63 = V_1;
+		uint64_t L_64 = V_2;
+		uint64_t L_65 = V_2;
+		uint64_t L_66 = V_2;
+		V_1 = ((int64_t)((int64_t)L_63^((int64_t)(((int64_t)(((int64_t)((int64_t)L_64<<((int32_t)63)))^((int64_t)((int64_t)L_65<<((int32_t)62)))))^((int64_t)((int64_t)L_66<<((int32_t)57)))))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_67 = ___0_x;
+		uint64_t L_68 = V_0;
+		L_67->___n0 = L_68;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_69 = ___0_x;
+		uint64_t L_70 = V_1;
+		L_69->___n1 = L_70;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP7_m87E5FB300AF6416CBC407B46C1270CC3B252EE58 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		V_0 = L_1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_1 = L_3;
+		uint64_t L_4 = V_1;
+		V_2 = ((int64_t)((int64_t)L_4<<((int32_t)57)));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_5 = ___0_x;
+		uint64_t L_6 = V_0;
+		uint64_t L_7 = V_2;
+		uint64_t L_8 = V_2;
+		uint64_t L_9 = V_2;
+		uint64_t L_10 = V_2;
+		L_5->___n0 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((uint64_t)L_6>>7))^(int64_t)L_7))^((int64_t)((uint64_t)L_8>>1))))^((int64_t)((uint64_t)L_9>>2))))^((int64_t)((uint64_t)L_10>>7))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_11 = ___0_x;
+		uint64_t L_12 = V_1;
+		uint64_t L_13 = V_0;
+		L_11->___n1 = ((int64_t)(((int64_t)((uint64_t)L_12>>7))|((int64_t)((int64_t)L_13<<((int32_t)57)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP8_m0BCC5E965218E2246E08CBC76B89621CC62FD55E (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		V_0 = L_1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_1 = L_3;
+		uint64_t L_4 = V_1;
+		V_2 = ((int64_t)((int64_t)L_4<<((int32_t)56)));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_5 = ___0_x;
+		uint64_t L_6 = V_0;
+		uint64_t L_7 = V_2;
+		uint64_t L_8 = V_2;
+		uint64_t L_9 = V_2;
+		uint64_t L_10 = V_2;
+		L_5->___n0 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((uint64_t)L_6>>8))^(int64_t)L_7))^((int64_t)((uint64_t)L_8>>1))))^((int64_t)((uint64_t)L_9>>2))))^((int64_t)((uint64_t)L_10>>7))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_11 = ___0_x;
+		uint64_t L_12 = V_1;
+		uint64_t L_13 = V_0;
+		L_11->___n1 = ((int64_t)(((int64_t)((uint64_t)L_12>>8))|((int64_t)((int64_t)L_13<<((int32_t)56)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP8_m6C201D2665C4D3ACB6B155FC0EAF39705EBC10C6 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		V_0 = L_1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_1 = L_3;
+		uint64_t L_4 = V_1;
+		V_2 = ((int64_t)((int64_t)L_4<<((int32_t)56)));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_5 = ___1_y;
+		uint64_t L_6 = V_0;
+		uint64_t L_7 = V_2;
+		uint64_t L_8 = V_2;
+		uint64_t L_9 = V_2;
+		uint64_t L_10 = V_2;
+		L_5->___n0 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((uint64_t)L_6>>8))^(int64_t)L_7))^((int64_t)((uint64_t)L_8>>1))))^((int64_t)((uint64_t)L_9>>2))))^((int64_t)((uint64_t)L_10>>7))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_11 = ___1_y;
+		uint64_t L_12 = V_1;
+		uint64_t L_13 = V_0;
+		L_11->___n1 = ((int64_t)(((int64_t)((uint64_t)L_12>>8))|((int64_t)((int64_t)L_13<<((int32_t)56)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_MultiplyP16_m12514D6662E7DE7C00A0F7DC1A5AED8507A80F7F (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		V_0 = L_1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		V_1 = L_3;
+		uint64_t L_4 = V_1;
+		V_2 = ((int64_t)((int64_t)L_4<<((int32_t)48)));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_5 = ___0_x;
+		uint64_t L_6 = V_0;
+		uint64_t L_7 = V_2;
+		uint64_t L_8 = V_2;
+		uint64_t L_9 = V_2;
+		uint64_t L_10 = V_2;
+		L_5->___n0 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((uint64_t)L_6>>((int32_t)16)))^(int64_t)L_7))^((int64_t)((uint64_t)L_8>>1))))^((int64_t)((uint64_t)L_9>>2))))^((int64_t)((uint64_t)L_10>>7))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_11 = ___0_x;
+		uint64_t L_12 = V_1;
+		uint64_t L_13 = V_0;
+		L_11->___n1 = ((int64_t)(((int64_t)((uint64_t)L_12>>((int32_t)16)))|((int64_t)((int64_t)L_13<<((int32_t)48)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Square_m1BD651AC0006038BD0D9464651EF771F5257FCE1 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	uint64_t V_3 = 0;
+	uint64_t V_4 = 0;
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		uint64_t L_2;
+		L_2 = Interleave_Expand64To128Rev_m7776F2A3386A68204D19E71807D0B1B08813929B(L_1, (&V_0), NULL);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_3 = ___0_x;
+		uint64_t L_4 = L_3->___n1;
+		uint64_t L_5;
+		L_5 = Interleave_Expand64To128Rev_m7776F2A3386A68204D19E71807D0B1B08813929B(L_4, (&V_2), NULL);
+		V_1 = L_5;
+		uint64_t L_6 = V_1;
+		uint64_t L_7 = V_1;
+		uint64_t L_8 = V_1;
+		uint64_t L_9 = V_1;
+		V_3 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)((int64_t)L_2^(int64_t)L_6))^((int64_t)((uint64_t)L_7>>1))))^((int64_t)((uint64_t)L_8>>2))))^((int64_t)((uint64_t)L_9>>7))));
+		uint64_t L_10 = V_2;
+		uint64_t L_11 = V_1;
+		uint64_t L_12 = V_1;
+		V_4 = ((int64_t)(((int64_t)((int64_t)L_10^((int64_t)((int64_t)L_11<<((int32_t)62)))))^((int64_t)((int64_t)L_12<<((int32_t)57)))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_13 = ___0_x;
+		uint64_t L_14 = V_0;
+		uint64_t L_15 = V_4;
+		uint64_t L_16 = V_4;
+		uint64_t L_17 = V_4;
+		uint64_t L_18 = V_4;
+		L_13->___n0 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)((int64_t)L_14^(int64_t)L_15))^((int64_t)((uint64_t)L_16>>1))))^((int64_t)((uint64_t)L_17>>2))))^((int64_t)((uint64_t)L_18>>7))));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_19 = ___0_x;
+		uint64_t L_20 = V_3;
+		uint64_t L_21 = V_2;
+		uint64_t L_22 = V_2;
+		L_19->___n1 = ((int64_t)(((int64_t)((int64_t)L_20^((int64_t)((int64_t)L_21<<((int32_t)62)))))^((int64_t)((int64_t)L_22<<((int32_t)57)))));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m1D0D1BCDEE756B99685FB68ADF33B3FD20DFA2B8 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+	}
+
+IL_0002:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_y;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		uint8_t L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_3^(int32_t)L_7)));
+		int32_t L_8 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___0_x;
+		int32_t L_10 = V_0;
+		NullCheck(L_9);
+		uint8_t* L_11 = ((L_9)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_10)));
+		int32_t L_12 = *((uint8_t*)L_11);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ___1_y;
+		int32_t L_14 = V_0;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		uint8_t L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		*((int8_t*)L_11) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_12^(int32_t)L_16)));
+		int32_t L_17 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_17, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = ___0_x;
+		int32_t L_19 = V_0;
+		NullCheck(L_18);
+		uint8_t* L_20 = ((L_18)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_19)));
+		int32_t L_21 = *((uint8_t*)L_20);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___1_y;
+		int32_t L_23 = V_0;
+		NullCheck(L_22);
+		int32_t L_24 = L_23;
+		uint8_t L_25 = (L_22)->GetAt(static_cast<il2cpp_array_size_t>(L_24));
+		*((int8_t*)L_20) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_21^(int32_t)L_25)));
+		int32_t L_26 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_26, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = ___0_x;
+		int32_t L_28 = V_0;
+		NullCheck(L_27);
+		uint8_t* L_29 = ((L_27)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_28)));
+		int32_t L_30 = *((uint8_t*)L_29);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = ___1_y;
+		int32_t L_32 = V_0;
+		NullCheck(L_31);
+		int32_t L_33 = L_32;
+		uint8_t L_34 = (L_31)->GetAt(static_cast<il2cpp_array_size_t>(L_33));
+		*((int8_t*)L_29) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_30^(int32_t)L_34)));
+		int32_t L_35 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_35, 1));
+		int32_t L_36 = V_0;
+		if ((((int32_t)L_36) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0002;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m40F7E1794FCC81D9B1A032B1E0E6F4359BBE74F8 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, int32_t ___2_yOff, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+	}
+
+IL_0002:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		int32_t L_1 = V_0;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_y;
+		int32_t L_5 = ___2_yOff;
+		int32_t L_6 = V_0;
+		NullCheck(L_4);
+		int32_t L_7 = ((int32_t)il2cpp_codegen_add(L_5, L_6));
+		uint8_t L_8 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_3^(int32_t)L_8)));
+		int32_t L_9 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___0_x;
+		int32_t L_11 = V_0;
+		NullCheck(L_10);
+		uint8_t* L_12 = ((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_11)));
+		int32_t L_13 = *((uint8_t*)L_12);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = ___1_y;
+		int32_t L_15 = ___2_yOff;
+		int32_t L_16 = V_0;
+		NullCheck(L_14);
+		int32_t L_17 = ((int32_t)il2cpp_codegen_add(L_15, L_16));
+		uint8_t L_18 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		*((int8_t*)L_12) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_13^(int32_t)L_18)));
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___0_x;
+		int32_t L_21 = V_0;
+		NullCheck(L_20);
+		uint8_t* L_22 = ((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_21)));
+		int32_t L_23 = *((uint8_t*)L_22);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___1_y;
+		int32_t L_25 = ___2_yOff;
+		int32_t L_26 = V_0;
+		NullCheck(L_24);
+		int32_t L_27 = ((int32_t)il2cpp_codegen_add(L_25, L_26));
+		uint8_t L_28 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_27));
+		*((int8_t*)L_22) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_23^(int32_t)L_28)));
+		int32_t L_29 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_29, 1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = ___0_x;
+		int32_t L_31 = V_0;
+		NullCheck(L_30);
+		uint8_t* L_32 = ((L_30)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_31)));
+		int32_t L_33 = *((uint8_t*)L_32);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = ___1_y;
+		int32_t L_35 = ___2_yOff;
+		int32_t L_36 = V_0;
+		NullCheck(L_34);
+		int32_t L_37 = ((int32_t)il2cpp_codegen_add(L_35, L_36));
+		uint8_t L_38 = (L_34)->GetAt(static_cast<il2cpp_array_size_t>(L_37));
+		*((int8_t*)L_32) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_33^(int32_t)L_38)));
+		int32_t L_39 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_39, 1));
+		int32_t L_40 = V_0;
+		if ((((int32_t)L_40) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0002;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m1AAE0E35AB2EEFC54852F46A9C88171243799183 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_y, int32_t ___2_yOff, int32_t ___3_yLen, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0013;
+	}
+
+IL_0002:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		int32_t L_1 = ___3_yLen;
+		NullCheck(L_0);
+		uint8_t* L_2 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1)));
+		int32_t L_3 = *((uint8_t*)L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_y;
+		int32_t L_5 = ___2_yOff;
+		int32_t L_6 = ___3_yLen;
+		NullCheck(L_4);
+		int32_t L_7 = ((int32_t)il2cpp_codegen_add(L_5, L_6));
+		uint8_t L_8 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		*((int8_t*)L_2) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_3^(int32_t)L_8)));
+	}
+
+IL_0013:
+	{
+		int32_t L_9 = ___3_yLen;
+		int32_t L_10 = ((int32_t)il2cpp_codegen_subtract(L_9, 1));
+		___3_yLen = L_10;
+		if ((((int32_t)L_10) >= ((int32_t)0)))
+		{
+			goto IL_0002;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m3E63BB921F57899504E8DD584CACAE89907B840B (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, int32_t ___1_xOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_y, int32_t ___3_yOff, int32_t ___4_len, const RuntimeMethod* method) 
+{
+	{
+		goto IL_0017;
+	}
+
+IL_0002:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		int32_t L_1 = ___1_xOff;
+		int32_t L_2 = ___4_len;
+		NullCheck(L_0);
+		uint8_t* L_3 = ((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_1, L_2)))));
+		int32_t L_4 = *((uint8_t*)L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___2_y;
+		int32_t L_6 = ___3_yOff;
+		int32_t L_7 = ___4_len;
+		NullCheck(L_5);
+		int32_t L_8 = ((int32_t)il2cpp_codegen_add(L_6, L_7));
+		uint8_t L_9 = (L_5)->GetAt(static_cast<il2cpp_array_size_t>(L_8));
+		*((int8_t*)L_3) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_4^(int32_t)L_9)));
+	}
+
+IL_0017:
+	{
+		int32_t L_10 = ___4_len;
+		int32_t L_11 = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
+		___4_len = L_11;
+		if ((((int32_t)L_11) >= ((int32_t)0)))
+		{
+			goto IL_0002;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_m31FE5C795210CD2C86F8441C6F1CFE693CA62CCA (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t* L_1 = (uint64_t*)(&L_0->___n0);
+		uint64_t* L_2 = L_1;
+		int64_t L_3 = *((int64_t*)L_2);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_4 = ___1_y;
+		uint64_t L_5 = L_4->___n0;
+		*((int64_t*)L_2) = (int64_t)((int64_t)(L_3^(int64_t)L_5));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_6 = ___0_x;
+		uint64_t* L_7 = (uint64_t*)(&L_6->___n1);
+		uint64_t* L_8 = L_7;
+		int64_t L_9 = *((int64_t*)L_8);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_10 = ___1_y;
+		uint64_t L_11 = L_10->___n1;
+		*((int64_t*)L_8) = (int64_t)((int64_t)(L_9^(int64_t)L_11));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GcmUtilities_Xor_mEE86E2980AB38B9569C01D1CDA465AF01947F501 (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_y, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___2_z, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___2_z;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_1 = ___0_x;
+		uint64_t L_2 = L_1->___n0;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_3 = ___1_y;
+		uint64_t L_4 = L_3->___n0;
+		L_0->___n0 = ((int64_t)((int64_t)L_2^(int64_t)L_4));
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_5 = ___2_z;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_6 = ___0_x;
+		uint64_t L_7 = L_6->___n1;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_8 = ___1_y;
+		uint64_t L_9 = L_8->___n1;
+		L_5->___n1 = ((int64_t)((int64_t)L_7^(int64_t)L_9));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR uint64_t GcmUtilities_ImplMul64_m8203A8A4F663FF1D0D48DE5C80A9568438784DF5 (uint64_t ___0_x, uint64_t ___1_y, const RuntimeMethod* method) 
+{
+	uint64_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	uint64_t V_3 = 0;
+	uint64_t V_4 = 0;
+	uint64_t V_5 = 0;
+	uint64_t V_6 = 0;
+	uint64_t V_7 = 0;
+	uint64_t V_8 = 0;
+	uint64_t V_9 = 0;
+	uint64_t V_10 = 0;
+	{
+		uint64_t L_0 = ___0_x;
+		uint64_t L_1 = ___0_x;
+		V_0 = ((int64_t)((int64_t)L_1&((int64_t)2459565876494606882LL)));
+		uint64_t L_2 = ___0_x;
+		V_1 = ((int64_t)((int64_t)L_2&((int64_t)4919131752989213764LL)));
+		uint64_t L_3 = ___0_x;
+		V_2 = ((int64_t)((int64_t)L_3&((int64_t)-8608480567731124088LL)));
+		uint64_t L_4 = ___1_y;
+		V_3 = ((int64_t)((int64_t)L_4&((int64_t)1229782938247303441LL)));
+		uint64_t L_5 = ___1_y;
+		V_4 = ((int64_t)((int64_t)L_5&((int64_t)2459565876494606882LL)));
+		uint64_t L_6 = ___1_y;
+		V_5 = ((int64_t)((int64_t)L_6&((int64_t)4919131752989213764LL)));
+		uint64_t L_7 = ___1_y;
+		V_6 = ((int64_t)((int64_t)L_7&((int64_t)-8608480567731124088LL)));
+		int64_t L_8 = ((int64_t)((int64_t)L_0&((int64_t)1229782938247303441LL)));
+		uint64_t L_9 = V_3;
+		uint64_t L_10 = V_0;
+		uint64_t L_11 = V_6;
+		uint64_t L_12 = V_1;
+		uint64_t L_13 = V_5;
+		uint64_t L_14 = V_2;
+		uint64_t L_15 = V_4;
+		V_7 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)il2cpp_codegen_multiply(L_8, (int64_t)L_9))^((int64_t)il2cpp_codegen_multiply((int64_t)L_10, (int64_t)L_11))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_12, (int64_t)L_13))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_14, (int64_t)L_15))));
+		int64_t L_16 = L_8;
+		uint64_t L_17 = V_4;
+		uint64_t L_18 = V_0;
+		uint64_t L_19 = V_3;
+		uint64_t L_20 = V_1;
+		uint64_t L_21 = V_6;
+		uint64_t L_22 = V_2;
+		uint64_t L_23 = V_5;
+		V_8 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)il2cpp_codegen_multiply(L_16, (int64_t)L_17))^((int64_t)il2cpp_codegen_multiply((int64_t)L_18, (int64_t)L_19))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_20, (int64_t)L_21))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_22, (int64_t)L_23))));
+		int64_t L_24 = L_16;
+		uint64_t L_25 = V_5;
+		uint64_t L_26 = V_0;
+		uint64_t L_27 = V_4;
+		uint64_t L_28 = V_1;
+		uint64_t L_29 = V_3;
+		uint64_t L_30 = V_2;
+		uint64_t L_31 = V_6;
+		V_9 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)il2cpp_codegen_multiply(L_24, (int64_t)L_25))^((int64_t)il2cpp_codegen_multiply((int64_t)L_26, (int64_t)L_27))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_28, (int64_t)L_29))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_30, (int64_t)L_31))));
+		uint64_t L_32 = V_6;
+		uint64_t L_33 = V_0;
+		uint64_t L_34 = V_5;
+		uint64_t L_35 = V_1;
+		uint64_t L_36 = V_4;
+		uint64_t L_37 = V_2;
+		uint64_t L_38 = V_3;
+		V_10 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)il2cpp_codegen_multiply(L_24, (int64_t)L_32))^((int64_t)il2cpp_codegen_multiply((int64_t)L_33, (int64_t)L_34))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_35, (int64_t)L_36))))^((int64_t)il2cpp_codegen_multiply((int64_t)L_37, (int64_t)L_38))));
+		uint64_t L_39 = V_7;
+		V_7 = ((int64_t)((int64_t)L_39&((int64_t)1229782938247303441LL)));
+		uint64_t L_40 = V_8;
+		V_8 = ((int64_t)((int64_t)L_40&((int64_t)2459565876494606882LL)));
+		uint64_t L_41 = V_9;
+		V_9 = ((int64_t)((int64_t)L_41&((int64_t)4919131752989213764LL)));
+		uint64_t L_42 = V_10;
+		V_10 = ((int64_t)((int64_t)L_42&((int64_t)-8608480567731124088LL)));
+		uint64_t L_43 = V_7;
+		uint64_t L_44 = V_8;
+		uint64_t L_45 = V_9;
+		uint64_t L_46 = V_10;
+		return ((int64_t)(((int64_t)(((int64_t)((int64_t)L_43|(int64_t)L_44))|(int64_t)L_45))|(int64_t)L_46));
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables1kGcmExponentiator_Init_mE380AFFC161FE34258BF7E83DFE5837E70563624 (Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_0, (&V_0), NULL);
+		RuntimeObject* L_1 = __this->___lookupPowX2;
+		if (!L_1)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		RuntimeObject* L_2 = __this->___lookupPowX2;
+		NullCheck(L_2);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_3;
+		L_3 = InterfaceFuncInvoker1< FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86, int32_t >::Invoke(0, IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var, L_2, 0);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_4 = L_3;
+		RuntimeObject* L_5 = Box(FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86_il2cpp_TypeInfo_var, &L_4);
+		Il2CppFakeBox<FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86> L_6(FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86_il2cpp_TypeInfo_var, (&V_0));
+		bool L_7;
+		L_7 = ValueType_Equals_mCA5344597A8055EC544855AD60A983B10E0EE67D((ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F*)(&L_6), L_5, NULL);
+		if (!L_7)
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0031:
+	{
+		List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF* L_8 = (List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF*)il2cpp_codegen_object_new(List_1_tA1D2B6B1190C7133F01E77B6FDFC582CCF7F2DDF_il2cpp_TypeInfo_var);
+		List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC(L_8, 8, List_1__ctor_mEE185E32E08970A973A583E96F3B2299538ED7BC_RuntimeMethod_var);
+		__this->___lookupPowX2 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___lookupPowX2), (void*)L_8);
+		RuntimeObject* L_9 = __this->___lookupPowX2;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_10 = V_0;
+		NullCheck(L_9);
+		InterfaceActionInvoker1< FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 >::Invoke(2, ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var, L_9, L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables1kGcmExponentiator_ExponentiateX_m595DB47971F02F41D0E9D52094B5987AA0F07AA3 (Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC* __this, int64_t ___0_pow, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	int32_t V_1 = 0;
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		GcmUtilities_One_mB2CFEC1E95605D1597201F31260AE00813D3DA44((&V_0), NULL);
+		V_1 = 0;
+		goto IL_0037;
+	}
+
+IL_000b:
+	{
+		int64_t L_0 = ___0_pow;
+		if (!((int64_t)(L_0&((int64_t)1))))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		int32_t L_1 = V_1;
+		Tables1kGcmExponentiator_EnsureAvailable_mDE0DB66A2F1360AA357247F6AF2EE1066B0ED3BA(__this, L_1, NULL);
+		RuntimeObject* L_2 = __this->___lookupPowX2;
+		int32_t L_3 = V_1;
+		NullCheck(L_2);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_4;
+		L_4 = InterfaceFuncInvoker1< FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86, int32_t >::Invoke(0, IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var, L_2, L_3);
+		V_2 = L_4;
+		GcmUtilities_Multiply_m471281595CD0EDCCA4D4D48DADB274F787A76A5E((&V_0), (&V_2), NULL);
+	}
+
+IL_002e:
+	{
+		int32_t L_5 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		int64_t L_6 = ___0_pow;
+		___0_pow = ((int64_t)(L_6>>1));
+	}
+
+IL_0037:
+	{
+		int64_t L_7 = ___0_pow;
+		if ((((int64_t)L_7) > ((int64_t)((int64_t)0))))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___1_output;
+		GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline((&V_0), L_8, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables1kGcmExponentiator_EnsureAvailable_mDE0DB66A2F1360AA357247F6AF2EE1066B0ED3BA (Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC* __this, int32_t ___0_bit, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		RuntimeObject* L_0 = __this->___lookupPowX2;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(0, ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var, L_0);
+		V_0 = L_1;
+		int32_t L_2 = V_0;
+		int32_t L_3 = ___0_bit;
+		if ((((int32_t)L_2) > ((int32_t)L_3)))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		RuntimeObject* L_4 = __this->___lookupPowX2;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_6;
+		L_6 = InterfaceFuncInvoker1< FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86, int32_t >::Invoke(0, IList_1_t2CBD4D4D244135AB4F5CCB95BD05838827F0E35C_il2cpp_TypeInfo_var, L_4, ((int32_t)il2cpp_codegen_subtract(L_5, 1)));
+		V_1 = L_6;
+	}
+
+IL_001f:
+	{
+		GcmUtilities_Square_m1BD651AC0006038BD0D9464651EF771F5257FCE1((&V_1), NULL);
+		RuntimeObject* L_7 = __this->___lookupPowX2;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 L_8 = V_1;
+		NullCheck(L_7);
+		InterfaceActionInvoker1< FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86 >::Invoke(2, ICollection_1_t8062A59B09453A6603B993301F7A80BFBEC9EA15_il2cpp_TypeInfo_var, L_7, L_8);
+		int32_t L_9 = V_0;
+		int32_t L_10 = ((int32_t)il2cpp_codegen_add(L_9, 1));
+		V_0 = L_10;
+		int32_t L_11 = ___0_bit;
+		if ((((int32_t)L_10) <= ((int32_t)L_11)))
+		{
+			goto IL_001f;
+		}
+	}
+
+IL_003a:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables1kGcmExponentiator__ctor_m8F40394740B7E0D64A81C4A47E475DCCBD9BAA9A (Tables1kGcmExponentiator_tE653A5D332E914747600DF95FD3DB9BDE917B6CC* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables4kGcmMultiplier_Init_mA84F06B60BF5687E01DF6D9863825AB64660509F (Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_H, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_0 = __this->___T;
+		if (L_0)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_1 = (FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)SZArrayNew(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var, (uint32_t)((int32_t)256));
+		__this->___T = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___T), (void*)L_1);
+		goto IL_0029;
+	}
+
+IL_001a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___H;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0029:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_5, NULL);
+		__this->___H = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___H), (void*)L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___H;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_8 = __this->___T;
+		NullCheck(L_8);
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_7, ((L_8)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_9 = __this->___T;
+		NullCheck(L_9);
+		GcmUtilities_MultiplyP7_m87E5FB300AF6416CBC407B46C1270CC3B252EE58(((L_9)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		V_0 = 1;
+		goto IL_00b3;
+	}
+
+IL_0061:
+	{
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_10 = __this->___T;
+		int32_t L_11 = V_0;
+		NullCheck(L_10);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_12 = __this->___T;
+		int32_t L_13 = V_0;
+		NullCheck(L_12);
+		GcmUtilities_DivideP_m01C0D2A508919060196229B2F93CBA07D85C034E(((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_11))), ((L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_13<<1))))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_14 = __this->___T;
+		int32_t L_15 = V_0;
+		NullCheck(L_14);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_16 = __this->___T;
+		NullCheck(L_16);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_17 = __this->___T;
+		int32_t L_18 = V_0;
+		NullCheck(L_17);
+		GcmUtilities_Xor_mEE86E2980AB38B9569C01D1CDA465AF01947F501(((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_15<<1))))), ((L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), ((L_17)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)(L_18<<1)), 1))))), NULL);
+		int32_t L_19 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_00b3:
+	{
+		int32_t L_20 = V_0;
+		if ((((int32_t)L_20) < ((int32_t)((int32_t)128))))
+		{
+			goto IL_0061;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables4kGcmMultiplier_MultiplyH_m38CF9669BF16E16B4076DB8DE67995841CC075D5 (Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	uint64_t V_1 = 0;
+	uint64_t V_2 = 0;
+	int32_t V_3 = 0;
+	uint64_t V_4 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_x;
+		NullCheck(L_0);
+		int32_t L_1 = ((int32_t)15);
+		uint8_t L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		V_0 = L_2;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_3 = __this->___T;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		uint64_t L_5 = ((L_3)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_4)))->___n0;
+		V_1 = L_5;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_6 = __this->___T;
+		int32_t L_7 = V_0;
+		NullCheck(L_6);
+		uint64_t L_8 = ((L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_7)))->___n1;
+		V_2 = L_8;
+		V_3 = ((int32_t)14);
+		goto IL_007f;
+	}
+
+IL_002e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___0_x;
+		int32_t L_10 = V_3;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		uint8_t L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		V_0 = L_12;
+		uint64_t L_13 = V_2;
+		V_4 = ((int64_t)((int64_t)L_13<<((int32_t)56)));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_14 = __this->___T;
+		int32_t L_15 = V_0;
+		NullCheck(L_14);
+		uint64_t L_16 = ((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_15)))->___n1;
+		uint64_t L_17 = V_2;
+		uint64_t L_18 = V_1;
+		V_2 = ((int64_t)((int64_t)L_16^((int64_t)(((int64_t)((uint64_t)L_17>>8))|((int64_t)((int64_t)L_18<<((int32_t)56)))))));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_19 = __this->___T;
+		int32_t L_20 = V_0;
+		NullCheck(L_19);
+		uint64_t L_21 = ((L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_20)))->___n0;
+		uint64_t L_22 = V_1;
+		uint64_t L_23 = V_4;
+		uint64_t L_24 = V_4;
+		uint64_t L_25 = V_4;
+		uint64_t L_26 = V_4;
+		V_1 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((int64_t)L_21^((int64_t)((uint64_t)L_22>>8))))^(int64_t)L_23))^((int64_t)((uint64_t)L_24>>1))))^((int64_t)((uint64_t)L_25>>2))))^((int64_t)((uint64_t)L_26>>7))));
+		int32_t L_27 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_subtract(L_27, 1));
+	}
+
+IL_007f:
+	{
+		int32_t L_28 = V_3;
+		if ((((int32_t)L_28) >= ((int32_t)0)))
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		uint64_t L_29 = V_1;
+		uint64_t L_30 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31 = ___0_x;
+		GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline(L_29, L_30, L_31, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables4kGcmMultiplier__ctor_m10E4DC99771C478352A68077E6D1A929C85C1E3F (Tables4kGcmMultiplier_t81695EE8B8281CF0D41998822CAB975BBA006AD9* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables64kGcmMultiplier_Init_m6CD011453D53E7AE01AE16E3D78DEC725CEEAB98 (Tables64kGcmMultiplier_t57BE9907F044432F2FA04E582C34CC9D3082A389* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_H, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_1 = NULL;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_0 = __this->___T;
+		if (L_0)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_1 = (FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555*)(FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555*)SZArrayNew(FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555_il2cpp_TypeInfo_var, (uint32_t)((int32_t)16));
+		__this->___T = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___T), (void*)L_1);
+		goto IL_0026;
+	}
+
+IL_0017:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___H;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0026:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_5, NULL);
+		__this->___H = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___H), (void*)L_6);
+		V_0 = 0;
+		goto IL_00d7;
+	}
+
+IL_0039:
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_7 = __this->___T;
+		int32_t L_8 = V_0;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_9 = (FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)SZArrayNew(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var, (uint32_t)((int32_t)256));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_10 = L_9;
+		V_2 = L_10;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)L_10);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_11 = V_2;
+		V_1 = L_11;
+		int32_t L_12 = V_0;
+		if (L_12)
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___H;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_14 = V_1;
+		NullCheck(L_14);
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_13, ((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_15 = V_1;
+		NullCheck(L_15);
+		GcmUtilities_MultiplyP7_m87E5FB300AF6416CBC407B46C1270CC3B252EE58(((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		goto IL_008e;
+	}
+
+IL_0072:
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_16 = __this->___T;
+		int32_t L_17 = V_0;
+		NullCheck(L_16);
+		int32_t L_18 = ((int32_t)il2cpp_codegen_subtract(L_17, 1));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		NullCheck(L_19);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_20 = V_1;
+		NullCheck(L_20);
+		GcmUtilities_MultiplyP8_m6C201D2665C4D3ACB6B155FC0EAF39705EBC10C6(((L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), ((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+	}
+
+IL_008e:
+	{
+		V_3 = 1;
+		goto IL_00cb;
+	}
+
+IL_0092:
+	{
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_21 = V_1;
+		int32_t L_22 = V_3;
+		NullCheck(L_21);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_23 = V_1;
+		int32_t L_24 = V_3;
+		NullCheck(L_23);
+		GcmUtilities_DivideP_m01C0D2A508919060196229B2F93CBA07D85C034E(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), ((L_23)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_24<<1))))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_25 = V_1;
+		int32_t L_26 = V_3;
+		NullCheck(L_25);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_27 = V_1;
+		NullCheck(L_27);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_28 = V_1;
+		int32_t L_29 = V_3;
+		NullCheck(L_28);
+		GcmUtilities_Xor_mEE86E2980AB38B9569C01D1CDA465AF01947F501(((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_26<<1))))), ((L_27)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), ((L_28)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)(L_29<<1)), 1))))), NULL);
+		int32_t L_30 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+	}
+
+IL_00cb:
+	{
+		int32_t L_31 = V_3;
+		if ((((int32_t)L_31) < ((int32_t)((int32_t)128))))
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		int32_t L_32 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_32, 1));
+	}
+
+IL_00d7:
+	{
+		int32_t L_33 = V_0;
+		if ((((int32_t)L_33) < ((int32_t)((int32_t)16))))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables64kGcmMultiplier_MultiplyH_mE0C3C93BA011586B29744991628D44FB2CB1E8BE (Tables64kGcmMultiplier_t57BE9907F044432F2FA04E582C34CC9D3082A389* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_0 = NULL;
+	int32_t V_1 = 0;
+	uint64_t V_2 = 0;
+	uint64_t V_3 = 0;
+	int32_t V_4 = 0;
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_0 = __this->___T;
+		NullCheck(L_0);
+		int32_t L_1 = ((int32_t)15);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		V_0 = L_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_x;
+		NullCheck(L_3);
+		int32_t L_4 = ((int32_t)15);
+		uint8_t L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_1 = L_5;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_6 = V_0;
+		int32_t L_7 = V_1;
+		NullCheck(L_6);
+		uint64_t L_8 = ((L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_7)))->___n0;
+		V_2 = L_8;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_9 = V_0;
+		int32_t L_10 = V_1;
+		NullCheck(L_9);
+		uint64_t L_11 = ((L_9)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_10)))->___n1;
+		V_3 = L_11;
+		V_4 = ((int32_t)14);
+		goto IL_0062;
+	}
+
+IL_002f:
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_12 = __this->___T;
+		int32_t L_13 = V_4;
+		NullCheck(L_12);
+		int32_t L_14 = L_13;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_15 = (L_12)->GetAt(static_cast<il2cpp_array_size_t>(L_14));
+		V_0 = L_15;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = ___0_x;
+		int32_t L_17 = V_4;
+		NullCheck(L_16);
+		int32_t L_18 = L_17;
+		uint8_t L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		V_1 = L_19;
+		uint64_t L_20 = V_2;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_21 = V_0;
+		int32_t L_22 = V_1;
+		NullCheck(L_21);
+		uint64_t L_23 = ((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22)))->___n0;
+		V_2 = ((int64_t)((int64_t)L_20^(int64_t)L_23));
+		uint64_t L_24 = V_3;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_25 = V_0;
+		int32_t L_26 = V_1;
+		NullCheck(L_25);
+		uint64_t L_27 = ((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_26)))->___n1;
+		V_3 = ((int64_t)((int64_t)L_24^(int64_t)L_27));
+		int32_t L_28 = V_4;
+		V_4 = ((int32_t)il2cpp_codegen_subtract(L_28, 1));
+	}
+
+IL_0062:
+	{
+		int32_t L_29 = V_4;
+		if ((((int32_t)L_29) >= ((int32_t)0)))
+		{
+			goto IL_002f;
+		}
+	}
+	{
+		uint64_t L_30 = V_2;
+		uint64_t L_31 = V_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = ___0_x;
+		GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline(L_30, L_31, L_32, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables64kGcmMultiplier__ctor_mBB9C4BDC44FB14F7DD6502F12AC50504D1D3DE79 (Tables64kGcmMultiplier_t57BE9907F044432F2FA04E582C34CC9D3082A389* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables8kGcmMultiplier_Init_m7258CE14C1CFC9A917587BEF5D9EA16EAB53A708 (Tables8kGcmMultiplier_tEE3E9418F4B26B96D4F708D1D23B7F4A79FB5ADC* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_H, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_1 = NULL;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_2 = NULL;
+	int32_t V_3 = 0;
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_0 = __this->___T;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_1 = (FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555*)(FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555*)SZArrayNew(FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555_il2cpp_TypeInfo_var, (uint32_t)2);
+		__this->___T = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___T), (void*)L_1);
+		goto IL_0025;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___H;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Arrays_AreEqual_m4E248C1DEB6047BBE798A8A978B2098279A3BF0D(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0025:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_H;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Arrays_Clone_m3447725699DFC9BC50FB07E820FBA4CC454E198C(L_5, NULL);
+		__this->___H = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___H), (void*)L_6);
+		V_0 = 0;
+		goto IL_00d6;
+	}
+
+IL_0038:
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_7 = __this->___T;
+		int32_t L_8 = V_0;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_9 = (FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)SZArrayNew(FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B_il2cpp_TypeInfo_var, (uint32_t)((int32_t)256));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_10 = L_9;
+		V_2 = L_10;
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B*)L_10);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_11 = V_2;
+		V_1 = L_11;
+		int32_t L_12 = V_0;
+		if (L_12)
+		{
+			goto IL_0071;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___H;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_14 = V_1;
+		NullCheck(L_14);
+		GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline(L_13, ((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_15 = V_1;
+		NullCheck(L_15);
+		GcmUtilities_MultiplyP7_m87E5FB300AF6416CBC407B46C1270CC3B252EE58(((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+		goto IL_008d;
+	}
+
+IL_0071:
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_16 = __this->___T;
+		int32_t L_17 = V_0;
+		NullCheck(L_16);
+		int32_t L_18 = ((int32_t)il2cpp_codegen_subtract(L_17, 1));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_19 = (L_16)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+		NullCheck(L_19);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_20 = V_1;
+		NullCheck(L_20);
+		GcmUtilities_MultiplyP8_m6C201D2665C4D3ACB6B155FC0EAF39705EBC10C6(((L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), ((L_20)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), NULL);
+	}
+
+IL_008d:
+	{
+		V_3 = 1;
+		goto IL_00ca;
+	}
+
+IL_0091:
+	{
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_21 = V_1;
+		int32_t L_22 = V_3;
+		NullCheck(L_21);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_23 = V_1;
+		int32_t L_24 = V_3;
+		NullCheck(L_23);
+		GcmUtilities_DivideP_m01C0D2A508919060196229B2F93CBA07D85C034E(((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22))), ((L_23)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_24<<1))))), NULL);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_25 = V_1;
+		int32_t L_26 = V_3;
+		NullCheck(L_25);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_27 = V_1;
+		NullCheck(L_27);
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_28 = V_1;
+		int32_t L_29 = V_3;
+		NullCheck(L_28);
+		GcmUtilities_Xor_mEE86E2980AB38B9569C01D1CDA465AF01947F501(((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)(L_26<<1))))), ((L_27)->GetAddressAt(static_cast<il2cpp_array_size_t>(1))), ((L_28)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(((int32_t)(L_29<<1)), 1))))), NULL);
+		int32_t L_30 = V_3;
+		V_3 = ((int32_t)il2cpp_codegen_add(L_30, 1));
+	}
+
+IL_00ca:
+	{
+		int32_t L_31 = V_3;
+		if ((((int32_t)L_31) < ((int32_t)((int32_t)128))))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		int32_t L_32 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_32, 1));
+	}
+
+IL_00d6:
+	{
+		int32_t L_33 = V_0;
+		if ((((int32_t)L_33) < ((int32_t)2)))
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables8kGcmMultiplier_MultiplyH_mC8A4059D56298B95C7DD438D15374098767056F4 (Tables8kGcmMultiplier_tEE3E9418F4B26B96D4F708D1D23B7F4A79FB5ADC* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, const RuntimeMethod* method) 
+{
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_0 = NULL;
+	FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* V_1 = NULL;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	uint64_t V_4 = 0;
+	uint64_t V_5 = 0;
+	int32_t V_6 = 0;
+	uint64_t V_7 = 0;
+	{
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_0 = __this->___T;
+		NullCheck(L_0);
+		int32_t L_1 = 0;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		V_0 = L_2;
+		FieldElementU5BU5DU5BU5D_tE0DC1FCB024EBF91F1A31630B3FA90CEBA744555* L_3 = __this->___T;
+		NullCheck(L_3);
+		int32_t L_4 = 1;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		V_1 = L_5;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___0_x;
+		NullCheck(L_6);
+		int32_t L_7 = ((int32_t)15);
+		uint8_t L_8 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		V_2 = L_8;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___0_x;
+		NullCheck(L_9);
+		int32_t L_10 = ((int32_t)14);
+		uint8_t L_11 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		V_3 = L_11;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_12 = V_0;
+		int32_t L_13 = V_3;
+		NullCheck(L_12);
+		uint64_t L_14 = ((L_12)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_13)))->___n1;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_15 = V_1;
+		int32_t L_16 = V_2;
+		NullCheck(L_15);
+		uint64_t L_17 = ((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_16)))->___n1;
+		V_4 = ((int64_t)((int64_t)L_14^(int64_t)L_17));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_18 = V_0;
+		int32_t L_19 = V_3;
+		NullCheck(L_18);
+		uint64_t L_20 = ((L_18)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_19)))->___n0;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_21 = V_1;
+		int32_t L_22 = V_2;
+		NullCheck(L_21);
+		uint64_t L_23 = ((L_21)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_22)))->___n0;
+		V_5 = ((int64_t)((int64_t)L_20^(int64_t)L_23));
+		V_6 = ((int32_t)12);
+		goto IL_00cb;
+	}
+
+IL_0058:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_x;
+		int32_t L_25 = V_6;
+		NullCheck(L_24);
+		int32_t L_26 = ((int32_t)il2cpp_codegen_add(L_25, 1));
+		uint8_t L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+		V_2 = L_27;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = ___0_x;
+		int32_t L_29 = V_6;
+		NullCheck(L_28);
+		int32_t L_30 = L_29;
+		uint8_t L_31 = (L_28)->GetAt(static_cast<il2cpp_array_size_t>(L_30));
+		V_3 = L_31;
+		uint64_t L_32 = V_4;
+		V_7 = ((int64_t)((int64_t)L_32<<((int32_t)48)));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_33 = V_0;
+		int32_t L_34 = V_3;
+		NullCheck(L_33);
+		uint64_t L_35 = ((L_33)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_34)))->___n1;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_36 = V_1;
+		int32_t L_37 = V_2;
+		NullCheck(L_36);
+		uint64_t L_38 = ((L_36)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_37)))->___n1;
+		uint64_t L_39 = V_4;
+		uint64_t L_40 = V_5;
+		V_4 = ((int64_t)(((int64_t)((int64_t)L_35^(int64_t)L_38))^((int64_t)(((int64_t)((uint64_t)L_39>>((int32_t)16)))|((int64_t)((int64_t)L_40<<((int32_t)48)))))));
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_41 = V_0;
+		int32_t L_42 = V_3;
+		NullCheck(L_41);
+		uint64_t L_43 = ((L_41)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_42)))->___n0;
+		FieldElementU5BU5D_t86881BAC9BE78D69173695C0ED5D98B9C1C86E9B* L_44 = V_1;
+		int32_t L_45 = V_2;
+		NullCheck(L_44);
+		uint64_t L_46 = ((L_44)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_45)))->___n0;
+		uint64_t L_47 = V_5;
+		uint64_t L_48 = V_7;
+		uint64_t L_49 = V_7;
+		uint64_t L_50 = V_7;
+		uint64_t L_51 = V_7;
+		V_5 = ((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)(((int64_t)((int64_t)L_43^(int64_t)L_46))^((int64_t)((uint64_t)L_47>>((int32_t)16)))))^(int64_t)L_48))^((int64_t)((uint64_t)L_49>>1))))^((int64_t)((uint64_t)L_50>>2))))^((int64_t)((uint64_t)L_51>>7))));
+		int32_t L_52 = V_6;
+		V_6 = ((int32_t)il2cpp_codegen_subtract(L_52, 2));
+	}
+
+IL_00cb:
+	{
+		int32_t L_53 = V_6;
+		if ((((int32_t)L_53) >= ((int32_t)0)))
+		{
+			goto IL_0058;
+		}
+	}
+	{
+		uint64_t L_54 = V_5;
+		uint64_t L_55 = V_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_56 = ___0_x;
+		GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline(L_54, L_55, L_56, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Tables8kGcmMultiplier__ctor_mF842ED9E37C3B4EB2A519FB87CDFFF96FA1300D0 (Tables8kGcmMultiplier_tEE3E9418F4B26B96D4F708D1D23B7F4A79FB5ADC* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac__ctor_m73C254151706F68BD89CAAF5E44E2B6E75E60A49 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376(__this, L_0, ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_2, 8))/2)), (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac__ctor_m9D71373F6D8ECD7034FDE8D990546B6AE46B04D1 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_cipher, RuntimeObject* ___1_padding, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		RuntimeObject* L_3 = ___1_padding;
+		CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376(__this, L_0, ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_2, 8))/2)), L_3, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac__ctor_m683E0397E2836FDE70B6AF754E3CCD230B5E8845 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_cipher, int32_t ___1_macSizeInBits, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		int32_t L_1 = ___1_macSizeInBits;
+		CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376(__this, L_0, L_1, (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_cipher, int32_t ___1_macSizeInBits, RuntimeObject* ___2_padding, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___1_macSizeInBits;
+		if (!((int32_t)(L_0%8)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA1C93C4701E9DEBBB21F7804FB0D557305BF116)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CbcBlockCipherMac__ctor_m53F3481B2ADCF0949B79DFEFCDEB54F0D9CAF376_RuntimeMethod_var)));
+	}
+
+IL_0016:
+	{
+		RuntimeObject* L_2 = ___0_cipher;
+		CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F* L_3 = (CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F*)il2cpp_codegen_object_new(CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var);
+		CbcBlockCipher__ctor_m4C0C6E1798114618887B4C5ABE88630E2A625FFA(L_3, L_2, NULL);
+		__this->___m_cipherMode = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_cipherMode), (void*)L_3);
+		RuntimeObject* L_4 = ___2_padding;
+		__this->___padding = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___padding), (void*)L_4);
+		int32_t L_5 = ___1_macSizeInBits;
+		__this->___macSize = ((int32_t)(L_5/8));
+		RuntimeObject* L_6 = ___0_cipher;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_6);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_7);
+		__this->___buf = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___buf), (void*)L_8);
+		__this->___bufOff = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CbcBlockCipherMac_get_AlgorithmName_mCF77104E1C58F664B802BCEA87DA6B9E2D5CE838 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipherMode;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac_Init_mBEB1340B4A46F2BBF37ABCB236C564F61DE2E11A (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, RuntimeObject* ___0_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		CbcBlockCipherMac_Reset_m6243C036CAAD73A93B31CCB1BBC5421C98704C99(__this, NULL);
+		RuntimeObject* L_0 = __this->___m_cipherMode;
+		RuntimeObject* L_1 = ___0_parameters;
+		NullCheck(L_0);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0, (bool)1, L_1);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CbcBlockCipherMac_GetMacSize_m5D66B4106339B24A100281E148FC01249CAE1E30 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___macSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac_Update_mF3B66312B3DE2BECA4321A3C97CC07EFDD2B972D (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___buf;
+		NullCheck(L_2);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2, L_3, 0, L_4, 0);
+		__this->___bufOff = 0;
+	}
+
+IL_0031:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___buf;
+		int32_t L_7 = __this->___bufOff;
+		V_0 = L_7;
+		int32_t L_8 = V_0;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_9 = V_0;
+		uint8_t L_10 = ___0_input;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (uint8_t)L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac_BlockUpdate_mC0303F1E8FCAF6F0C55A5AF3EC1EABA68DE52083 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = ___2_len;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CbcBlockCipherMac_BlockUpdate_mC0303F1E8FCAF6F0C55A5AF3EC1EABA68DE52083_RuntimeMethod_var)));
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		V_0 = L_3;
+		int32_t L_4 = V_0;
+		int32_t L_5 = __this->___bufOff;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_4, L_5));
+		int32_t L_6 = ___2_len;
+		int32_t L_7 = V_1;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_008c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_input;
+		int32_t L_9 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___buf;
+		int32_t L_11 = __this->___bufOff;
+		int32_t L_12 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, L_9, (RuntimeArray*)L_10, L_11, L_12, NULL);
+		RuntimeObject* L_13 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___buf;
+		NullCheck(L_13);
+		int32_t L_16;
+		L_16 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_13, L_14, 0, L_15, 0);
+		__this->___bufOff = 0;
+		int32_t L_17 = ___2_len;
+		int32_t L_18 = V_1;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_17, L_18));
+		int32_t L_19 = ___1_inOff;
+		int32_t L_20 = V_1;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_19, L_20));
+		goto IL_0088;
+	}
+
+IL_0069:
+	{
+		RuntimeObject* L_21 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_input;
+		int32_t L_23 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___buf;
+		NullCheck(L_21);
+		int32_t L_25;
+		L_25 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_21, L_22, L_23, L_24, 0);
+		int32_t L_26 = ___2_len;
+		int32_t L_27 = V_0;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_26, L_27));
+		int32_t L_28 = ___1_inOff;
+		int32_t L_29 = V_0;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_28, L_29));
+	}
+
+IL_0088:
+	{
+		int32_t L_30 = ___2_len;
+		int32_t L_31 = V_0;
+		if ((((int32_t)L_30) > ((int32_t)L_31)))
+		{
+			goto IL_0069;
+		}
+	}
+
+IL_008c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = ___0_input;
+		int32_t L_33 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___buf;
+		int32_t L_35 = __this->___bufOff;
+		int32_t L_36 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_32, L_33, (RuntimeArray*)L_34, L_35, L_36, NULL);
+		int32_t L_37 = __this->___bufOff;
+		int32_t L_38 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_37, L_38));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CbcBlockCipherMac_DoFinal_m5776782247064743891E0775B6D003F2A70B98B7 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		RuntimeObject* L_0 = __this->___m_cipherMode;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		V_0 = L_1;
+		RuntimeObject* L_2 = __this->___padding;
+		if (L_2)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		goto IL_002f;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___buf;
+		int32_t L_4 = __this->___bufOff;
+		V_1 = L_4;
+		int32_t L_5 = V_1;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		int32_t L_6 = V_1;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (uint8_t)0);
+	}
+
+IL_002f:
+	{
+		int32_t L_7 = __this->___bufOff;
+		int32_t L_8 = V_0;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		goto IL_007c;
+	}
+
+IL_003a:
+	{
+		int32_t L_9 = __this->___bufOff;
+		int32_t L_10 = V_0;
+		if ((!(((uint32_t)L_9) == ((uint32_t)L_10))))
+		{
+			goto IL_0064;
+		}
+	}
+	{
+		RuntimeObject* L_11 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___buf;
+		NullCheck(L_11);
+		int32_t L_14;
+		L_14 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_11, L_12, 0, L_13, 0);
+		__this->___bufOff = 0;
+	}
+
+IL_0064:
+	{
+		RuntimeObject* L_15 = __this->___padding;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___buf;
+		int32_t L_17 = __this->___bufOff;
+		NullCheck(L_15);
+		int32_t L_18;
+		L_18 = InterfaceFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(2, IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985_il2cpp_TypeInfo_var, L_15, L_16, L_17);
+	}
+
+IL_007c:
+	{
+		RuntimeObject* L_19 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = __this->___buf;
+		NullCheck(L_19);
+		int32_t L_22;
+		L_22 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_19, L_20, 0, L_21, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_output;
+		int32_t L_25 = ___1_outOff;
+		int32_t L_26 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_23, 0, (RuntimeArray*)L_24, L_25, L_26, NULL);
+		CbcBlockCipherMac_Reset_m6243C036CAAD73A93B31CCB1BBC5421C98704C99(__this, NULL);
+		int32_t L_27 = __this->___macSize;
+		return L_27;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CbcBlockCipherMac_Reset_m6243C036CAAD73A93B31CCB1BBC5421C98704C99 (CbcBlockCipherMac_t3D0642747F4AC66D883C2321AE78A7538E3459CE* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_0, 0, ((int32_t)(((RuntimeArray*)L_1)->max_length)), NULL);
+		__this->___bufOff = 0;
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		NullCheck(L_2);
+		InterfaceActionInvoker0::Invoke(2, IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var, L_2);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher__ctor_m70CB88AFF849E4DF0EAD45482482E951FC2D5E7F (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, RuntimeObject* ___0_cipher, int32_t ___1_bitBlockSize, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		RuntimeObject* L_0 = ___0_cipher;
+		__this->___cipher = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_0);
+		int32_t L_1 = ___1_bitBlockSize;
+		__this->___blockSize = ((int32_t)(L_1/8));
+		RuntimeObject* L_2 = ___0_cipher;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		__this->___IV = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___IV), (void*)L_4);
+		RuntimeObject* L_5 = ___0_cipher;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		__this->___cfbV = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cfbV), (void*)L_7);
+		RuntimeObject* L_8 = ___0_cipher;
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		__this->___cfbOutV = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cfbOutV), (void*)L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_Init_mDDA0D7051342C3C68FD7BF24C13D00CC1AF1A755 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, bool ___0_forEncryption, RuntimeObject* ___1_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* V_0 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	{
+		RuntimeObject* L_0 = ___1_parameters;
+		V_0 = ((ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54*)IsInstClass((RuntimeObject*)L_0, ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54_il2cpp_TypeInfo_var));
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_005a;
+		}
+	}
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_2 = V_0;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = ParametersWithIV_GetIV_m40B44C89F5FB59DD7F08898B5223238123C037AA(L_2, NULL);
+		V_1 = L_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_1;
+		NullCheck(L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___IV;
+		NullCheck(L_5);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))) >= ((int32_t)((int32_t)(((RuntimeArray*)L_5)->max_length)))))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___IV;
+		NullCheck(L_8);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_1;
+		NullCheck(L_9);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = V_1;
+		NullCheck(L_10);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_6, 0, (RuntimeArray*)L_7, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_8)->max_length)), ((int32_t)(((RuntimeArray*)L_9)->max_length)))), ((int32_t)(((RuntimeArray*)L_10)->max_length)), NULL);
+		goto IL_0052;
+	}
+
+IL_003c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___IV;
+		NullCheck(L_13);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_11, 0, (RuntimeArray*)L_12, 0, ((int32_t)(((RuntimeArray*)L_13)->max_length)), NULL);
+	}
+
+IL_0052:
+	{
+		ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* L_14 = V_0;
+		NullCheck(L_14);
+		RuntimeObject* L_15;
+		L_15 = ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline(L_14, NULL);
+		___1_parameters = L_15;
+	}
+
+IL_005a:
+	{
+		MacCfbBlockCipher_Reset_m8D3451FD5C34942BFEFAF7D47E258AB19B4A70CC(__this, NULL);
+		RuntimeObject* L_16 = __this->___cipher;
+		RuntimeObject* L_17 = ___1_parameters;
+		NullCheck(L_16);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_16, (bool)1, L_17);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MacCfbBlockCipher_get_AlgorithmName_mAE1299F2B356AF8385F6D88822D778303748169A (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral65D1B0E1FA928C5674E15C89FEC7B4B01353ACBF);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		int32_t L_2 = __this->___blockSize;
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_2, 8));
+		String_t* L_3;
+		L_3 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_4;
+		L_4 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_1, _stringLiteral65D1B0E1FA928C5674E15C89FEC7B4B01353ACBF, L_3, NULL);
+		return L_4;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* MacCfbBlockCipher_get_UnderlyingCipher_mEE963C86E621266EDE654F6F6D2E7115E2B081FD (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool MacCfbBlockCipher_get_IsPartialBlockOkay_m0BFE8AE42BC0C3C537C8010648408A691E576605 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	{
+		return (bool)1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___blockSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_outBytes, int32_t ___3_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = __this->___blockSize;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_outBytes;
+		int32_t L_4 = ___3_outOff;
+		int32_t L_5 = __this->___blockSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		RuntimeObject* L_6 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___cfbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___cfbOutV;
+		NullCheck(L_6);
+		int32_t L_9;
+		L_9 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_6, L_7, 0, L_8, 0);
+		V_0 = 0;
+		goto IL_005c;
+	}
+
+IL_0043:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = ___2_outBytes;
+		int32_t L_11 = ___3_outOff;
+		int32_t L_12 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___cfbOutV;
+		int32_t L_14 = V_0;
+		NullCheck(L_13);
+		int32_t L_15 = L_14;
+		uint8_t L_16 = (L_13)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_input;
+		int32_t L_18 = ___1_inOff;
+		int32_t L_19 = V_0;
+		NullCheck(L_17);
+		int32_t L_20 = ((int32_t)il2cpp_codegen_add(L_18, L_19));
+		uint8_t L_21 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_20));
+		NullCheck(L_10);
+		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_11, L_12))), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_16^(int32_t)L_21))));
+		int32_t L_22 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_22, 1));
+	}
+
+IL_005c:
+	{
+		int32_t L_23 = V_0;
+		int32_t L_24 = __this->___blockSize;
+		if ((((int32_t)L_23) < ((int32_t)L_24)))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___cfbV;
+		int32_t L_26 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = __this->___cfbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = __this->___cfbV;
+		NullCheck(L_28);
+		int32_t L_29 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_25, L_26, (RuntimeArray*)L_27, 0, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_28)->max_length)), L_29)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = ___2_outBytes;
+		int32_t L_31 = ___3_outOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = __this->___cfbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33 = __this->___cfbV;
+		NullCheck(L_33);
+		int32_t L_34 = __this->___blockSize;
+		int32_t L_35 = __this->___blockSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_30, L_31, (RuntimeArray*)L_32, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_33)->max_length)), L_34)), L_35, NULL);
+		int32_t L_36 = __this->___blockSize;
+		return L_36;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_Reset_m8D3451FD5C34942BFEFAF7D47E258AB19B4A70CC (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___IV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___cfbV;
+		NullCheck((RuntimeArray*)L_0);
+		Array_CopyTo_mFD42E3443AB3B850ED6F19359698E242A08E1BAB((RuntimeArray*)L_0, (RuntimeArray*)L_1, 0, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MacCfbBlockCipher_GetMacBlock_m07998682DE84806739711966EC2CAF48A6DA7E81 (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_mac, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___cfbV;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_mac;
+		NullCheck(L_0);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0, L_1, 0, L_2, 0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac__ctor_m12849D1FC2ACBC9E67A6718BA74A57B159756874 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250(__this, L_0, 8, ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_2, 8))/2)), (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac__ctor_m5583AB7C52795E0EDF619608B6E17EECD0C7AA7F (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_cipher, RuntimeObject* ___1_padding, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		RuntimeObject* L_3 = ___1_padding;
+		CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250(__this, L_0, 8, ((int32_t)(((int32_t)il2cpp_codegen_multiply(L_2, 8))/2)), L_3, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac__ctor_m6BB4B1D843FC2C3B99096A98031C2E8D1871DE37 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_cipher, int32_t ___1_cfbBitSize, int32_t ___2_macSizeInBits, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		int32_t L_1 = ___1_cfbBitSize;
+		int32_t L_2 = ___2_macSizeInBits;
+		CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250(__this, L_0, L_1, L_2, (RuntimeObject*)NULL, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_cipher, int32_t ___1_cfbBitSize, int32_t ___2_macSizeInBits, RuntimeObject* ___3_padding, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___2_macSizeInBits;
+		if (!((int32_t)(L_0%8)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA1C93C4701E9DEBBB21F7804FB0D557305BF116)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CfbBlockCipherMac__ctor_m3BCE347571D0FA4C08CC64A4E88CE77FCE519250_RuntimeMethod_var)));
+	}
+
+IL_0016:
+	{
+		RuntimeObject* L_2 = ___0_cipher;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_3);
+		__this->___mac = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mac), (void*)L_4);
+		RuntimeObject* L_5 = ___0_cipher;
+		int32_t L_6 = ___1_cfbBitSize;
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_7 = (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F*)il2cpp_codegen_object_new(MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F_il2cpp_TypeInfo_var);
+		MacCfbBlockCipher__ctor_m70CB88AFF849E4DF0EAD45482482E951FC2D5E7F(L_7, L_5, L_6, NULL);
+		__this->___cipher = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cipher), (void*)L_7);
+		RuntimeObject* L_8 = ___3_padding;
+		__this->___padding = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___padding), (void*)L_8);
+		int32_t L_9 = ___2_macSizeInBits;
+		__this->___macSize = ((int32_t)(L_9/8));
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_10 = __this->___cipher;
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA_inline(L_10, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_11);
+		__this->___Buffer = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Buffer), (void*)L_12);
+		__this->___bufOff = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CfbBlockCipherMac_get_AlgorithmName_mE5EBB93314FC8FD27502A5E8C6C146BA4A85697F (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, const RuntimeMethod* method) 
+{
+	{
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = MacCfbBlockCipher_get_AlgorithmName_mAE1299F2B356AF8385F6D88822D778303748169A(L_0, NULL);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac_Init_m4B01390C5094FFDB7A9D04AFE5A6657CCEABE0A8 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, RuntimeObject* ___0_parameters, const RuntimeMethod* method) 
+{
+	{
+		CfbBlockCipherMac_Reset_m707234251747FC4B74D6A1F6BB0112A51A832E89(__this, NULL);
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_0 = __this->___cipher;
+		RuntimeObject* L_1 = ___0_parameters;
+		NullCheck(L_0);
+		MacCfbBlockCipher_Init_mDDA0D7051342C3C68FD7BF24C13D00CC1AF1A755(L_0, (bool)1, L_1, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CfbBlockCipherMac_GetMacSize_m0A505E5026F2066C91736A48F22F3EFE8FE3DFE4 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___macSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac_Update_mB7C3B3092EC5E54B92DCA9A97B90B7567F7F741D (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___Buffer;
+		NullCheck(L_1);
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_2 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___Buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___mac;
+		NullCheck(L_2);
+		int32_t L_5;
+		L_5 = MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643(L_2, L_3, 0, L_4, 0, NULL);
+		__this->___bufOff = 0;
+	}
+
+IL_0031:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___Buffer;
+		int32_t L_7 = __this->___bufOff;
+		V_0 = L_7;
+		int32_t L_8 = V_0;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_9 = V_0;
+		uint8_t L_10 = ___0_input;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (uint8_t)L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac_BlockUpdate_mF948131474E22BB61F4E9811FDACEAAB361D238F (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		int32_t L_0 = ___2_len;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CfbBlockCipherMac_BlockUpdate_mF948131474E22BB61F4E9811FDACEAAB361D238F_RuntimeMethod_var)));
+	}
+
+IL_000f:
+	{
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_2 = __this->___cipher;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA_inline(L_2, NULL);
+		V_0 = L_3;
+		V_1 = 0;
+		int32_t L_4 = V_0;
+		int32_t L_5 = __this->___bufOff;
+		V_2 = ((int32_t)il2cpp_codegen_subtract(L_4, L_5));
+		int32_t L_6 = ___2_len;
+		int32_t L_7 = V_2;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_input;
+		int32_t L_9 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___Buffer;
+		int32_t L_11 = __this->___bufOff;
+		int32_t L_12 = V_2;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, L_9, (RuntimeArray*)L_10, L_11, L_12, NULL);
+		int32_t L_13 = V_1;
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_14 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___Buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___mac;
+		NullCheck(L_14);
+		int32_t L_17;
+		L_17 = MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643(L_14, L_15, 0, L_16, 0, NULL);
+		V_1 = ((int32_t)il2cpp_codegen_add(L_13, L_17));
+		__this->___bufOff = 0;
+		int32_t L_18 = ___2_len;
+		int32_t L_19 = V_2;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_18, L_19));
+		int32_t L_20 = ___1_inOff;
+		int32_t L_21 = V_2;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_20, L_21));
+		goto IL_008e;
+	}
+
+IL_006d:
+	{
+		int32_t L_22 = V_1;
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_23 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = ___0_input;
+		int32_t L_25 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = __this->___mac;
+		NullCheck(L_23);
+		int32_t L_27;
+		L_27 = MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643(L_23, L_24, L_25, L_26, 0, NULL);
+		V_1 = ((int32_t)il2cpp_codegen_add(L_22, L_27));
+		int32_t L_28 = ___2_len;
+		int32_t L_29 = V_0;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_28, L_29));
+		int32_t L_30 = ___1_inOff;
+		int32_t L_31 = V_0;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_30, L_31));
+	}
+
+IL_008e:
+	{
+		int32_t L_32 = ___2_len;
+		int32_t L_33 = V_0;
+		if ((((int32_t)L_32) > ((int32_t)L_33)))
+		{
+			goto IL_006d;
+		}
+	}
+
+IL_0092:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = ___0_input;
+		int32_t L_35 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = __this->___Buffer;
+		int32_t L_37 = __this->___bufOff;
+		int32_t L_38 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_34, L_35, (RuntimeArray*)L_36, L_37, L_38, NULL);
+		int32_t L_39 = __this->___bufOff;
+		int32_t L_40 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_39, L_40));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CfbBlockCipherMac_DoFinal_m41E354346F1849BFB807B5D0439287EF1F5FE5EA (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_0 = __this->___cipher;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA_inline(L_0, NULL);
+		V_0 = L_1;
+		RuntimeObject* L_2 = __this->___padding;
+		if (L_2)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		goto IL_002f;
+	}
+
+IL_0016:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___Buffer;
+		int32_t L_4 = __this->___bufOff;
+		V_1 = L_4;
+		int32_t L_5 = V_1;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		int32_t L_6 = V_1;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (uint8_t)0);
+	}
+
+IL_002f:
+	{
+		int32_t L_7 = __this->___bufOff;
+		int32_t L_8 = V_0;
+		if ((((int32_t)L_7) < ((int32_t)L_8)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		goto IL_0052;
+	}
+
+IL_003a:
+	{
+		RuntimeObject* L_9 = __this->___padding;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___Buffer;
+		int32_t L_11 = __this->___bufOff;
+		NullCheck(L_9);
+		int32_t L_12;
+		L_12 = InterfaceFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(2, IBlockCipherPadding_tD2160357480C77745BC99810A3450240A54BA985_il2cpp_TypeInfo_var, L_9, L_10, L_11);
+	}
+
+IL_0052:
+	{
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_13 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___Buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___mac;
+		NullCheck(L_13);
+		int32_t L_16;
+		L_16 = MacCfbBlockCipher_ProcessBlock_m2CDBCCE67E13548FCB1C2BA5D8198CBBFDE9B643(L_13, L_14, 0, L_15, 0, NULL);
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_17 = __this->___cipher;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___mac;
+		NullCheck(L_17);
+		MacCfbBlockCipher_GetMacBlock_m07998682DE84806739711966EC2CAF48A6DA7E81(L_17, L_18, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ___0_output;
+		int32_t L_21 = ___1_outOff;
+		int32_t L_22 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_19, 0, (RuntimeArray*)L_20, L_21, L_22, NULL);
+		CfbBlockCipherMac_Reset_m707234251747FC4B74D6A1F6BB0112A51A832E89(__this, NULL);
+		int32_t L_23 = __this->___macSize;
+		return L_23;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CfbBlockCipherMac_Reset_m707234251747FC4B74D6A1F6BB0112A51A832E89 (CfbBlockCipherMac_t533D4CB89780EA1C999EB0D677E8FFCF91B9A822* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___Buffer;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___Buffer;
+		NullCheck(L_1);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_0, 0, ((int32_t)(((RuntimeArray*)L_1)->max_length)), NULL);
+		__this->___bufOff = 0;
+		MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* L_2 = __this->___cipher;
+		NullCheck(L_2);
+		MacCfbBlockCipher_Reset_m8D3451FD5C34942BFEFAF7D47E258AB19B4A70CC(L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac__ctor_mF6812875FACF127FC08DE3CBE4DFCDD97202D742 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, RuntimeObject* ___0_cipher, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_cipher;
+		RuntimeObject* L_1 = ___0_cipher;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1);
+		CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3(__this, L_0, ((int32_t)il2cpp_codegen_multiply(L_2, 8)), NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, RuntimeObject* ___0_cipher, int32_t ___1_macSizeInBits, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___1_macSizeInBits;
+		if (!((int32_t)(L_0%8)))
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFA1C93C4701E9DEBBB21F7804FB0D557305BF116)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3_RuntimeMethod_var)));
+	}
+
+IL_0016:
+	{
+		int32_t L_2 = ___1_macSizeInBits;
+		RuntimeObject* L_3 = ___0_cipher;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_3);
+		if ((((int32_t)L_2) <= ((int32_t)((int32_t)il2cpp_codegen_multiply(L_4, 8)))))
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		RuntimeObject* L_5 = ___0_cipher;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = InterfaceFuncInvoker0< int32_t >::Invoke(2, ((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var)), L_5);
+		V_0 = ((int32_t)il2cpp_codegen_multiply(L_6, 8));
+		String_t* L_7;
+		L_7 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_0), NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral1A58DB7BFCB1182D82C8575955DE92285B1D9B49)), L_7, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_9 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_9, L_8, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_9, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3_RuntimeMethod_var)));
+	}
+
+IL_0041:
+	{
+		RuntimeObject* L_10 = ___0_cipher;
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_10);
+		if ((((int32_t)L_11) == ((int32_t)8)))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		RuntimeObject* L_12 = ___0_cipher;
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_12);
+		if ((((int32_t)L_13) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_005f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_14 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_14, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralDD3CC45459A96F58457572A63B4B9F9EFBD4DC7C)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CMac__ctor_m66D6943B871984ADFDA200B188273DD69A123FD3_RuntimeMethod_var)));
+	}
+
+IL_005f:
+	{
+		RuntimeObject* L_15 = ___0_cipher;
+		CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F* L_16 = (CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F*)il2cpp_codegen_object_new(CbcBlockCipher_tAAE29C2EAAED4BC7F793A7E6A83F5F3D33E2896F_il2cpp_TypeInfo_var);
+		CbcBlockCipher__ctor_m4C0C6E1798114618887B4C5ABE88630E2A625FFA(L_16, L_15, NULL);
+		__this->___m_cipherMode = L_16;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_cipherMode), (void*)L_16);
+		int32_t L_17 = ___1_macSizeInBits;
+		__this->___macSize = ((int32_t)(L_17/8));
+		RuntimeObject* L_18 = ___0_cipher;
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_18);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_19);
+		__this->___mac = L_20;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___mac), (void*)L_20);
+		RuntimeObject* L_21 = ___0_cipher;
+		NullCheck(L_21);
+		int32_t L_22;
+		L_22 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_21);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_22);
+		__this->___buf = L_23;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___buf), (void*)L_23);
+		RuntimeObject* L_24 = ___0_cipher;
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_24);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_25);
+		__this->___ZEROES = L_26;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___ZEROES), (void*)L_26);
+		__this->___bufOff = 0;
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* CMac_get_AlgorithmName_mFAAB96D0908EBA7AD10BD6D768CB8E78BEEB9269 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = __this->___m_cipherMode;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = InterfaceFuncInvoker0< String_t* >::Invoke(0, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		return L_1;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CMac_ShiftLeft_mED6525B73057A7FCF97C6918E546B55F3FC1C7F9 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_block, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_output, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	uint32_t V_1 = 0;
+	uint32_t V_2 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_block;
+		NullCheck(L_0);
+		V_0 = ((int32_t)(((RuntimeArray*)L_0)->max_length));
+		V_1 = 0;
+		goto IL_001b;
+	}
+
+IL_0008:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_block;
+		int32_t L_2 = V_0;
+		NullCheck(L_1);
+		int32_t L_3 = L_2;
+		uint8_t L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+		V_2 = L_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___1_output;
+		int32_t L_6 = V_0;
+		uint32_t L_7 = V_2;
+		uint32_t L_8 = V_1;
+		NullCheck(L_5);
+		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (uint8_t)((int32_t)(uint8_t)((int32_t)(((int32_t)((int32_t)L_7<<1))|(int32_t)L_8))));
+		uint32_t L_9 = V_2;
+		V_1 = ((int32_t)(((int32_t)((uint32_t)L_9>>7))&1));
+	}
+
+IL_001b:
+	{
+		int32_t L_10 = V_0;
+		int32_t L_11 = ((int32_t)il2cpp_codegen_subtract(L_10, 1));
+		V_0 = L_11;
+		if ((((int32_t)L_11) >= ((int32_t)0)))
+		{
+			goto IL_0008;
+		}
+	}
+	{
+		uint32_t L_12 = V_1;
+		return L_12;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* CMac_DoubleLu_m3A7ADB04B2D7F3282236BA4CD97E009708586A62 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t G_B3_0 = 0;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_0)->max_length)));
+		V_0 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_input;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = V_0;
+		int32_t L_4;
+		L_4 = CMac_ShiftLeft_mED6525B73057A7FCF97C6918E546B55F3FC1C7F9(L_2, L_3, NULL);
+		V_1 = L_4;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___0_input;
+		NullCheck(L_5);
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_5)->max_length))) == ((int32_t)((int32_t)16))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		G_B3_0 = ((int32_t)27);
+		goto IL_0021;
+	}
+
+IL_001c:
+	{
+		G_B3_0 = ((int32_t)135);
+	}
+
+IL_0021:
+	{
+		V_2 = G_B3_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___0_input;
+		NullCheck(L_7);
+		NullCheck(L_6);
+		uint8_t* L_8 = ((L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_7)->max_length)), 1)))));
+		int32_t L_9 = *((uint8_t*)L_8);
+		int32_t L_10 = V_2;
+		int32_t L_11 = V_1;
+		*((int8_t*)L_8) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_9^((int32_t)(uint8_t)((int32_t)(L_10>>((int32_t)(((int32_t)(((int32_t)il2cpp_codegen_subtract(1, L_11))<<3))&((int32_t)31)))))))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = V_0;
+		return L_12;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac_Init_mBE144423AEC7379BAD1DD9F404E2425BA5B422E7 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, RuntimeObject* ___0_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_parameters;
+		if (!((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)IsInstClass((RuntimeObject*)L_0, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0066;
+		}
+	}
+	{
+		RuntimeObject* L_1 = __this->___m_cipherMode;
+		RuntimeObject* L_2 = ___0_parameters;
+		NullCheck(L_1);
+		InterfaceActionInvoker2< bool, RuntimeObject* >::Invoke(1, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_1, (bool)1, L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___ZEROES;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)));
+		__this->___L = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___L), (void*)L_4);
+		RuntimeObject* L_5 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___ZEROES;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___L;
+		NullCheck(L_5);
+		int32_t L_8;
+		L_8 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_5, L_6, 0, L_7, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___L;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10;
+		L_10 = CMac_DoubleLu_m3A7ADB04B2D7F3282236BA4CD97E009708586A62(L_9, NULL);
+		__this->___Lu = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Lu), (void*)L_10);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___Lu;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12;
+		L_12 = CMac_DoubleLu_m3A7ADB04B2D7F3282236BA4CD97E009708586A62(L_11, NULL);
+		__this->___Lu2 = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___Lu2), (void*)L_12);
+		goto IL_0079;
+	}
+
+IL_0066:
+	{
+		RuntimeObject* L_13 = ___0_parameters;
+		if (!L_13)
+		{
+			goto IL_0079;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_14 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m8F9D40CE19D19B698A70F9A258640EB52DB39B62(L_14, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral48A6BEF31FBF27712A87AAD8E28D18B07F6E7724)), ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralC611A012636D51B5EBBC7ADEBD3C8631EA8DAF13)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_14, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CMac_Init_mBE144423AEC7379BAD1DD9F404E2425BA5B422E7_RuntimeMethod_var)));
+	}
+
+IL_0079:
+	{
+		CMac_Reset_m3C61FAE90CD595E6B97980D03EE12B8F53F19D75(__this, NULL);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CMac_GetMacSize_m0A5A5EB2895BDEB9118278FBD37E621134904ACE (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___macSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac_Update_m63AC1753C0185A5C425C2F0848C42375AD1CA9E9 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))))
+		{
+			goto IL_0031;
+		}
+	}
+	{
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___mac;
+		NullCheck(L_2);
+		int32_t L_5;
+		L_5 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2, L_3, 0, L_4, 0);
+		__this->___bufOff = 0;
+	}
+
+IL_0031:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___buf;
+		int32_t L_7 = __this->___bufOff;
+		V_0 = L_7;
+		int32_t L_8 = V_0;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_8, 1));
+		int32_t L_9 = V_0;
+		uint8_t L_10 = ___0_input;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_9), (uint8_t)L_10);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac_BlockUpdate_mC2A9DCAEAE6AE15AB26193F2CB46985668AAC2E8 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_inBytes, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = ___2_len;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CMac_BlockUpdate_mC2A9DCAEAE6AE15AB26193F2CB46985668AAC2E8_RuntimeMethod_var)));
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_2);
+		V_0 = L_3;
+		int32_t L_4 = V_0;
+		int32_t L_5 = __this->___bufOff;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_4, L_5));
+		int32_t L_6 = ___2_len;
+		int32_t L_7 = V_1;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_008c;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_inBytes;
+		int32_t L_9 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___buf;
+		int32_t L_11 = __this->___bufOff;
+		int32_t L_12 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, L_9, (RuntimeArray*)L_10, L_11, L_12, NULL);
+		RuntimeObject* L_13 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___mac;
+		NullCheck(L_13);
+		int32_t L_16;
+		L_16 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_13, L_14, 0, L_15, 0);
+		__this->___bufOff = 0;
+		int32_t L_17 = ___2_len;
+		int32_t L_18 = V_1;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_17, L_18));
+		int32_t L_19 = ___1_inOff;
+		int32_t L_20 = V_1;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_19, L_20));
+		goto IL_0088;
+	}
+
+IL_0069:
+	{
+		RuntimeObject* L_21 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_inBytes;
+		int32_t L_23 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = __this->___mac;
+		NullCheck(L_21);
+		int32_t L_25;
+		L_25 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_21, L_22, L_23, L_24, 0);
+		int32_t L_26 = ___2_len;
+		int32_t L_27 = V_0;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_26, L_27));
+		int32_t L_28 = ___1_inOff;
+		int32_t L_29 = V_0;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_28, L_29));
+	}
+
+IL_0088:
+	{
+		int32_t L_30 = ___2_len;
+		int32_t L_31 = V_0;
+		if ((((int32_t)L_30) > ((int32_t)L_31)))
+		{
+			goto IL_0069;
+		}
+	}
+
+IL_008c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_32 = ___0_inBytes;
+		int32_t L_33 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = __this->___buf;
+		int32_t L_35 = __this->___bufOff;
+		int32_t L_36 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_32, L_33, (RuntimeArray*)L_34, L_35, L_36, NULL);
+		int32_t L_37 = __this->___bufOff;
+		int32_t L_38 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_37, L_38));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CMac_DoFinal_m29A3143BDCD7DD338875D62FDA48C897A00F1C00 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_outBytes, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	int32_t V_2 = 0;
+	{
+		RuntimeObject* L_0 = __this->___m_cipherMode;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = InterfaceFuncInvoker0< int32_t >::Invoke(2, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_0);
+		V_0 = L_1;
+		int32_t L_2 = __this->___bufOff;
+		int32_t L_3 = V_0;
+		if ((!(((uint32_t)L_2) == ((uint32_t)L_3))))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___Lu;
+		V_1 = L_4;
+		goto IL_003c;
+	}
+
+IL_001e:
+	{
+		ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD* L_5 = (ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD*)il2cpp_codegen_object_new(ISO7816d4Padding_tA3A3F05DD1D8728B506205D30C5BAD9F5862BFCD_il2cpp_TypeInfo_var);
+		ISO7816d4Padding__ctor_m77D98509D7925D9892119CF1B99B0D32EDBACA08(L_5, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___buf;
+		int32_t L_7 = __this->___bufOff;
+		NullCheck(L_5);
+		int32_t L_8;
+		L_8 = ISO7816d4Padding_AddPadding_mDE5DCB69188D7744131CA659195E6ECE9AA4F383(L_5, L_6, L_7, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___Lu2;
+		V_1 = L_9;
+	}
+
+IL_003c:
+	{
+		V_2 = 0;
+		goto IL_0058;
+	}
+
+IL_0040:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___buf;
+		int32_t L_11 = V_2;
+		NullCheck(L_10);
+		uint8_t* L_12 = ((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_11)));
+		int32_t L_13 = *((uint8_t*)L_12);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = V_1;
+		int32_t L_15 = V_2;
+		NullCheck(L_14);
+		int32_t L_16 = L_15;
+		uint8_t L_17 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_16));
+		*((int8_t*)L_12) = (int8_t)((int32_t)(uint8_t)((int32_t)(L_13^(int32_t)L_17)));
+		int32_t L_18 = V_2;
+		V_2 = ((int32_t)il2cpp_codegen_add(L_18, 1));
+	}
+
+IL_0058:
+	{
+		int32_t L_19 = V_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = __this->___mac;
+		NullCheck(L_20);
+		if ((((int32_t)L_19) < ((int32_t)((int32_t)(((RuntimeArray*)L_20)->max_length)))))
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		RuntimeObject* L_21 = __this->___m_cipherMode;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = __this->___mac;
+		NullCheck(L_21);
+		int32_t L_24;
+		L_24 = InterfaceFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(3, IBlockCipher_tE665095B452452ABA78804BD9DDD438F9062C70F_il2cpp_TypeInfo_var, L_21, L_22, 0, L_23, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = __this->___mac;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = ___0_outBytes;
+		int32_t L_27 = ___1_outOff;
+		int32_t L_28 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_25, 0, (RuntimeArray*)L_26, L_27, L_28, NULL);
+		CMac_Reset_m3C61FAE90CD595E6B97980D03EE12B8F53F19D75(__this, NULL);
+		int32_t L_29 = __this->___macSize;
+		return L_29;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CMac_Reset_m3C61FAE90CD595E6B97980D03EE12B8F53F19D75 (CMac_t3FD8E59067006D7967F8EC7C92D0323D635A188A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_0, 0, ((int32_t)(((RuntimeArray*)L_1)->max_length)), NULL);
+		__this->___bufOff = 0;
+		RuntimeObject* L_2 = __this->___m_cipherMode;
+		NullCheck(L_2);
+		InterfaceActionInvoker0::Invoke(2, IBlockCipherMode_t043D498E0C5651807F10D5CCC10FD6E980E29F68_il2cpp_TypeInfo_var, L_2);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Dstu7564Mac_get_AlgorithmName_m74A6C60E14AF2408F4BEA035032A3351869D3236 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1983E7A90C7F1B994609F90B8C541C307412F740);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		return _stringLiteral1983E7A90C7F1B994609F90B8C541C307412F740;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac__ctor_mBA71AC7B0FF92C1D0EC44B10EFCF3DF658DD7CFD (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, int32_t ___0_macSizeBits, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_macSizeBits;
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_1 = (Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2*)il2cpp_codegen_object_new(Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2_il2cpp_TypeInfo_var);
+		Dstu7564Digest__ctor_m000B56BD48735E5F0305DC181CDD13B8C68C404F(L_1, L_0, NULL);
+		__this->___engine = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___engine), (void*)L_1);
+		int32_t L_2 = ___0_macSizeBits;
+		__this->___macSize = ((int32_t)(L_2/8));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_Init_m4D3362036FE06961058190816632379DFEF5EE7A (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, RuntimeObject* ___0_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		RuntimeObject* L_0 = ___0_parameters;
+		if (!((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)IsInstClass((RuntimeObject*)L_0, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		RuntimeObject* L_1 = ___0_parameters;
+		NullCheck(((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_1, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
+		L_2 = KeyParameter_GetKey_m4CF60D78522E0F608DD02E0C8DADE59E5303FA23(((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_1, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)), NULL);
+		V_0 = L_2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = V_0;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)));
+		__this->___invertedKey = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___invertedKey), (void*)L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Dstu7564Mac_PadKey_m19921451BE50103A93A656C811142DB4574DC040(__this, L_5, NULL);
+		__this->___paddedKey = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___paddedKey), (void*)L_6);
+		V_1 = 0;
+		goto IL_0049;
+	}
+
+IL_0033:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___invertedKey;
+		int32_t L_8 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = V_0;
+		int32_t L_10 = V_1;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		uint8_t L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck(L_7);
+		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(L_8), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_12^((int32_t)255)))));
+		int32_t L_13 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_13, 1));
+	}
+
+IL_0049:
+	{
+		int32_t L_14 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_15 = __this->___invertedKey;
+		NullCheck(L_15);
+		if ((((int32_t)L_14) < ((int32_t)((int32_t)(((RuntimeArray*)L_15)->max_length)))))
+		{
+			goto IL_0033;
+		}
+	}
+	{
+		goto IL_0061;
+	}
+
+IL_0056:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_16 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_16, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral7FFB3CD71BE9EF070986A4E7959BB3A9AD1551EC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_16, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7564Mac_Init_m4D3362036FE06961058190816632379DFEF5EE7A_RuntimeMethod_var)));
+	}
+
+IL_0061:
+	{
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_17 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = __this->___paddedKey;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = __this->___paddedKey;
+		NullCheck(L_19);
+		NullCheck(L_17);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(17, L_17, L_18, 0, ((int32_t)(((RuntimeArray*)L_19)->max_length)));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Dstu7564Mac_GetMacSize_mE5EE9EECD107143288D955F18B63160FF6EF5EE1 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___macSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_BlockUpdate_mA16ACE7757E5614D3C9BA10C811238B0576B508E (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		int32_t L_1 = ___1_inOff;
+		int32_t L_2 = ___2_len;
+		Check_DataLength_mA5DC3F8EEF846867142FFE7FA64C783BE9D20CEF(L_0, L_1, L_2, _stringLiteralB4B7C0DD1031D01D1D525A2AFE11B0C544BA74ED, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___paddedKey;
+		if (L_3)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		String_t* L_4;
+		L_4 = Dstu7564Mac_get_AlgorithmName_m74A6C60E14AF2408F4BEA035032A3351869D3236(__this, NULL);
+		String_t* L_5;
+		L_5 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF54C61EA654A453F853B81CE072DEC048FBB4991)), NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_6 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_6, L_5, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7564Mac_BlockUpdate_mA16ACE7757E5614D3C9BA10C811238B0576B508E_RuntimeMethod_var)));
+	}
+
+IL_002b:
+	{
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_7 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_input;
+		int32_t L_9 = ___1_inOff;
+		int32_t L_10 = ___2_len;
+		NullCheck(L_7);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(17, L_7, L_8, L_9, L_10);
+		uint64_t L_11 = __this->___inputLength;
+		int32_t L_12 = ___2_len;
+		__this->___inputLength = ((int64_t)il2cpp_codegen_add((int64_t)L_11, ((int64_t)L_12)));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_Update_mAA10C7FE1D35F1E97E61477C6FCCF259A11DD657 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	{
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_0 = __this->___engine;
+		uint8_t L_1 = ___0_input;
+		NullCheck(L_0);
+		VirtualActionInvoker1< uint8_t >::Invoke(16, L_0, L_1);
+		uint64_t L_2 = __this->___inputLength;
+		__this->___inputLength = ((int64_t)il2cpp_codegen_add((int64_t)L_2, ((int64_t)1)));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Dstu7564Mac_DoFinal_mB8CC4199A1B25C503BA6F8568D08841BADF65B93 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___paddedKey;
+		if (L_0)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		String_t* L_1;
+		L_1 = Dstu7564Mac_get_AlgorithmName_m74A6C60E14AF2408F4BEA035032A3351869D3236(__this, NULL);
+		String_t* L_2;
+		L_2 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF54C61EA654A453F853B81CE072DEC048FBB4991)), NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_3 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var)));
+		InvalidOperationException__ctor_mE4CB6F4712AB6D99A2358FBAE2E052B3EE976162(L_3, L_2, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7564Mac_DoFinal_mB8CC4199A1B25C503BA6F8568D08841BADF65B93_RuntimeMethod_var)));
+	}
+
+IL_001e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_output;
+		int32_t L_5 = ___1_outOff;
+		int32_t L_6 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_4, L_5, L_6, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		Dstu7564Mac_Pad_mDDC2C17A3F6D3370104D41992C294282246249F4(__this, NULL);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_7 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___invertedKey;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___invertedKey;
+		NullCheck(L_9);
+		NullCheck(L_7);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(17, L_7, L_8, 0, ((int32_t)(((RuntimeArray*)L_9)->max_length)));
+		__this->___inputLength = ((int64_t)0);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_10 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = ___0_output;
+		int32_t L_12 = ___1_outOff;
+		NullCheck(L_10);
+		int32_t L_13;
+		L_13 = VirtualFuncInvoker2< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(18, L_10, L_11, L_12);
+		return L_13;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_Reset_m47B8B8760ABF3303FDFDD4604E84A91AD1DAC15E (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->___inputLength = ((int64_t)0);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_0 = __this->___engine;
+		NullCheck(L_0);
+		VirtualActionInvoker0::Invoke(19, L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___paddedKey;
+		if (!L_1)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_2 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___paddedKey;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___paddedKey;
+		NullCheck(L_4);
+		NullCheck(L_2);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(17, L_2, L_3, 0, ((int32_t)(((RuntimeArray*)L_4)->max_length)));
+	}
+
+IL_0035:
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7564Mac_Pad_mDDC2C17A3F6D3370104D41992C294282246249F4 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	{
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_0 = __this->___engine;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_0);
+		uint64_t L_2 = __this->___inputLength;
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_3 = __this->___engine;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_3);
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_1, ((int32_t)((int64_t)((uint64_t)(int64_t)L_2%(uint64_t)(int64_t)((int64_t)L_4))))));
+		int32_t L_5 = V_0;
+		if ((((int32_t)L_5) >= ((int32_t)((int32_t)13))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_6 = V_0;
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_7 = __this->___engine;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_7);
+		V_0 = ((int32_t)il2cpp_codegen_add(L_6, L_8));
+	}
+
+IL_0034:
+	{
+		int32_t L_9 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_9);
+		V_1 = L_10;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = V_1;
+		NullCheck(L_11);
+		(L_11)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)((int32_t)128));
+		uint64_t L_12 = __this->___inputLength;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = V_1;
+		NullCheck(L_14);
+		Pack_UInt64_To_LE_mB44FF8D75991052CA3DD7E7998CECE06565B9D10(((int64_t)il2cpp_codegen_multiply((int64_t)L_12, ((int64_t)8))), L_13, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_14)->max_length)), ((int32_t)12))), NULL);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_15 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_1;
+		NullCheck(L_17);
+		NullCheck(L_15);
+		VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(17, L_15, L_16, 0, ((int32_t)(((RuntimeArray*)L_17)->max_length)));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Dstu7564Mac_PadKey_m19921451BE50103A93A656C811142DB4574DC040 (Dstu7564Mac_tEC94650734382A704E25E74450EA4540AAD42DC6* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___0_input;
+		NullCheck(L_0);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_1 = __this->___engine;
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_1);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_3 = __this->___engine;
+		NullCheck(L_3);
+		int32_t L_4;
+		L_4 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_3);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_5 = __this->___engine;
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_5);
+		V_0 = ((int32_t)il2cpp_codegen_multiply(((int32_t)(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_add(((int32_t)(((RuntimeArray*)L_0)->max_length)), L_2)), 1))/L_4)), L_6));
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_7 = __this->___engine;
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_7);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___0_input;
+		NullCheck(L_9);
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_10 = __this->___engine;
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_10);
+		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_8, ((int32_t)(((int32_t)(((RuntimeArray*)L_9)->max_length))%L_11))))) >= ((int32_t)((int32_t)13))))
+		{
+			goto IL_0057;
+		}
+	}
+	{
+		int32_t L_12 = V_0;
+		Dstu7564Digest_tFF9869A5DE10AAE6FC9C411F3EB78CA8C9A7BEB2* L_13 = __this->___engine;
+		NullCheck(L_13);
+		int32_t L_14;
+		L_14 = VirtualFuncInvoker0< int32_t >::Invoke(15, L_13);
+		V_0 = ((int32_t)il2cpp_codegen_add(L_12, L_14));
+	}
+
+IL_0057:
+	{
+		int32_t L_15 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_15);
+		V_1 = L_16;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_input;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = ___0_input;
+		NullCheck(L_19);
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_17, 0, (RuntimeArray*)L_18, 0, ((int32_t)(((RuntimeArray*)L_19)->max_length)), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = ___0_input;
+		NullCheck(L_21);
+		NullCheck(L_20);
+		(L_20)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)(((RuntimeArray*)L_21)->max_length))), (uint8_t)((int32_t)128));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_22 = ___0_input;
+		NullCheck(L_22);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = V_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_24 = V_1;
+		NullCheck(L_24);
+		Pack_UInt32_To_LE_m5257D54DB27EC5D905B28543D77303149C0BFD45(((int32_t)il2cpp_codegen_multiply(((int32_t)(((RuntimeArray*)L_22)->max_length)), 8)), L_23, ((int32_t)il2cpp_codegen_subtract(((int32_t)(((RuntimeArray*)L_24)->max_length)), ((int32_t)12))), NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_25 = V_1;
+		return L_25;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac__ctor_mD82520C7B53706E8D0C46FF79AC97E812A3F5037 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, int32_t ___0_blockSizeBits, int32_t ___1_q, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		int32_t L_0 = ___0_blockSizeBits;
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_1 = (Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0*)il2cpp_codegen_object_new(Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0_il2cpp_TypeInfo_var);
+		Dstu7624Engine__ctor_mEDA8F827910C611EAB48776D49144FF29533470D(L_1, L_0, NULL);
+		__this->___engine = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___engine), (void*)L_1);
+		int32_t L_2 = ___0_blockSizeBits;
+		__this->___blockSize = ((int32_t)(L_2/8));
+		int32_t L_3 = ___1_q;
+		__this->___macSize = ((int32_t)(L_3/8));
+		int32_t L_4 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_4);
+		__this->___c = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___c), (void*)L_5);
+		int32_t L_6 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_6);
+		__this->___cTemp = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cTemp), (void*)L_7);
+		int32_t L_8 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_8);
+		__this->___kDelta = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___kDelta), (void*)L_9);
+		int32_t L_10 = __this->___blockSize;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_10);
+		__this->___buf = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___buf), (void*)L_11);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_Init_mD36C9703593F827588D472BF2F9B1902558860F5 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, RuntimeObject* ___0_parameters, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		RuntimeObject* L_0 = ___0_parameters;
+		if (!((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)IsInstClass((RuntimeObject*)L_0, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)))
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_1 = __this->___engine;
+		RuntimeObject* L_2 = ___0_parameters;
+		NullCheck(L_1);
+		VirtualActionInvoker2< bool, RuntimeObject* >::Invoke(8, L_1, (bool)1, ((KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0*)CastclassClass((RuntimeObject*)L_2, KeyParameter_t4BBDB4D04B60FF5A903740E5A9C95E5CA63E40B0_il2cpp_TypeInfo_var)));
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_3 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = __this->___kDelta;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___kDelta;
+		NullCheck(L_3);
+		int32_t L_6;
+		L_6 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(9, L_3, L_4, 0, L_5, 0);
+		return;
+	}
+
+IL_0035:
+	{
+		RuntimeObject* L_7 = ___0_parameters;
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Platform_tF9C23619E5FFFC96AC678CFD78D055CEE9CA411F_il2cpp_TypeInfo_var)));
+		String_t* L_8;
+		L_8 = Platform_GetTypeName_mAE219F38A7A09C7F3B6FC85DDA460C60675F3A9D(L_7, NULL);
+		String_t* L_9;
+		L_9 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral353A6935FCF15C38C7BF3563764BB2295A273832)), L_8, NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_10 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_10, L_9, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_10, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7624Mac_Init_mD36C9703593F827588D472BF2F9B1902558860F5_RuntimeMethod_var)));
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Dstu7624Mac_get_AlgorithmName_mFC2BADC0C3B82AB168147C64E3ECA96698BA9342 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral67B684FF757EC3D9F8FF6AC1E114C05BCB9D0E8E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		return _stringLiteral67B684FF757EC3D9F8FF6AC1E114C05BCB9D0E8E;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Dstu7624Mac_GetMacSize_mEA7D5A0EE3B963FC0803E8324C3F9181955889D2 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___macSize;
+		return L_0;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_Update_mA0805510690E307CAB42E674928F09C709CF6769 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, uint8_t ___0_input, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		if ((!(((uint32_t)L_0) == ((uint32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))))))
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___buf;
+		Dstu7624Mac_ProcessBlock_mD00AF4FA84ECFF1CF41ED2BF4FF756304AF4FF2D(__this, L_2, 0, NULL);
+		__this->___bufOff = 0;
+	}
+
+IL_0024:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___buf;
+		int32_t L_4 = __this->___bufOff;
+		V_0 = L_4;
+		int32_t L_5 = V_0;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		int32_t L_6 = V_0;
+		uint8_t L_7 = ___0_input;
+		NullCheck(L_3);
+		(L_3)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (uint8_t)L_7);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_BlockUpdate_m5775035709774294575CED2126B4B93CDFD03BA2 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, int32_t ___2_len, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = ___2_len;
+		if ((((int32_t)L_0) >= ((int32_t)0)))
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF8E97A2EC91B9BC5BE9457E4364E5C15F95B7FDC)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7624Mac_BlockUpdate_m5775035709774294575CED2126B4B93CDFD03BA2_RuntimeMethod_var)));
+	}
+
+IL_000f:
+	{
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_2 = __this->___engine;
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = VirtualFuncInvoker0< int32_t >::Invoke(11, L_2);
+		V_0 = L_3;
+		int32_t L_4 = V_0;
+		int32_t L_5 = __this->___bufOff;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_4, L_5));
+		int32_t L_6 = ___2_len;
+		int32_t L_7 = V_1;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_0072;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___0_input;
+		int32_t L_9 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___buf;
+		int32_t L_11 = __this->___bufOff;
+		int32_t L_12 = V_1;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_8, L_9, (RuntimeArray*)L_10, L_11, L_12, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___buf;
+		Dstu7624Mac_ProcessBlock_mD00AF4FA84ECFF1CF41ED2BF4FF756304AF4FF2D(__this, L_13, 0, NULL);
+		__this->___bufOff = 0;
+		int32_t L_14 = ___2_len;
+		int32_t L_15 = V_1;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_14, L_15));
+		int32_t L_16 = ___1_inOff;
+		int32_t L_17 = V_1;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_16, L_17));
+		goto IL_006e;
+	}
+
+IL_005c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = ___0_input;
+		int32_t L_19 = ___1_inOff;
+		Dstu7624Mac_ProcessBlock_mD00AF4FA84ECFF1CF41ED2BF4FF756304AF4FF2D(__this, L_18, L_19, NULL);
+		int32_t L_20 = ___2_len;
+		int32_t L_21 = V_0;
+		___2_len = ((int32_t)il2cpp_codegen_subtract(L_20, L_21));
+		int32_t L_22 = ___1_inOff;
+		int32_t L_23 = V_0;
+		___1_inOff = ((int32_t)il2cpp_codegen_add(L_22, L_23));
+	}
+
+IL_006e:
+	{
+		int32_t L_24 = ___2_len;
+		int32_t L_25 = V_0;
+		if ((((int32_t)L_24) > ((int32_t)L_25)))
+		{
+			goto IL_005c;
+		}
+	}
+
+IL_0072:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_26 = ___0_input;
+		int32_t L_27 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = __this->___buf;
+		int32_t L_29 = __this->___bufOff;
+		int32_t L_30 = ___2_len;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_26, L_27, (RuntimeArray*)L_28, L_29, L_30, NULL);
+		int32_t L_31 = __this->___bufOff;
+		int32_t L_32 = ___2_len;
+		__this->___bufOff = ((int32_t)il2cpp_codegen_add(L_31, L_32));
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_ProcessBlock_mD00AF4FA84ECFF1CF41ED2BF4FF756304AF4FF2D (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_input, int32_t ___1_inOff, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___c;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_input;
+		int32_t L_2 = ___1_inOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___cTemp;
+		Dstu7624Mac_Xor_mC11927FF4C9420C5E2870F17C353426E1C15398B(__this, L_0, 0, L_1, L_2, L_3, NULL);
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_4 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___cTemp;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___c;
+		NullCheck(L_4);
+		int32_t L_7;
+		L_7 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(9, L_4, L_5, 0, L_6, 0);
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_Xor_mC11927FF4C9420C5E2870F17C353426E1C15398B (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_c, int32_t ___1_cOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_input, int32_t ___3_inOff, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___4_xorResult, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		V_0 = 0;
+		goto IL_0019;
+	}
+
+IL_0004:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___4_xorResult;
+		int32_t L_1 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___0_c;
+		int32_t L_3 = V_0;
+		int32_t L_4 = ___1_cOff;
+		NullCheck(L_2);
+		int32_t L_5 = ((int32_t)il2cpp_codegen_add(L_3, L_4));
+		uint8_t L_6 = (L_2)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = ___2_input;
+		int32_t L_8 = V_0;
+		int32_t L_9 = ___3_inOff;
+		NullCheck(L_7);
+		int32_t L_10 = ((int32_t)il2cpp_codegen_add(L_8, L_9));
+		uint8_t L_11 = (L_7)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(L_1), (uint8_t)((int32_t)(uint8_t)((int32_t)((int32_t)L_6^(int32_t)L_11))));
+		int32_t L_12 = V_0;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0019:
+	{
+		int32_t L_13 = V_0;
+		int32_t L_14 = __this->___blockSize;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Dstu7624Mac_DoFinal_m990704B9684ECF0DE6B7530B5DAC6214D1F2E16A (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_output, int32_t ___1_outOff, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		int32_t L_0 = __this->___bufOff;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___buf;
+		NullCheck(L_1);
+		if (!((int32_t)(L_0%((int32_t)(((RuntimeArray*)L_1)->max_length)))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3* L_2 = (DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DataLengthException_tCF9122CB37CF1ED59631FF3661977DEA9E0F3BC3_il2cpp_TypeInfo_var)));
+		DataLengthException__ctor_mC41D5E4EE1387D5FBC20928BCEDC48A063C7761E(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral633B32425CF01CC2E1E97B0E9A89A8E20F2503E4)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Dstu7624Mac_DoFinal_m990704B9684ECF0DE6B7530B5DAC6214D1F2E16A_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___0_output;
+		int32_t L_4 = ___1_outOff;
+		int32_t L_5 = __this->___macSize;
+		Check_OutputLength_mE9721C2E284A57CD53D1F6E2525AF21318146178(L_3, L_4, L_5, _stringLiteral2F851A80AFDF46DB1A689F30C8AD9B5960FA47F2, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___c;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_7 = __this->___buf;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = __this->___cTemp;
+		Dstu7624Mac_Xor_mC11927FF4C9420C5E2870F17C353426E1C15398B(__this, L_6, 0, L_7, 0, L_8, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = __this->___cTemp;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_10 = __this->___kDelta;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11 = __this->___c;
+		Dstu7624Mac_Xor_mC11927FF4C9420C5E2870F17C353426E1C15398B(__this, L_9, 0, L_10, 0, L_11, NULL);
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_12 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = __this->___c;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = __this->___c;
+		NullCheck(L_12);
+		int32_t L_15;
+		L_15 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(9, L_12, L_13, 0, L_14, 0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = __this->___c;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___0_output;
+		int32_t L_18 = ___1_outOff;
+		int32_t L_19 = __this->___macSize;
+		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_16, 0, (RuntimeArray*)L_17, L_18, L_19, NULL);
+		int32_t L_20 = __this->___macSize;
+		return L_20;
+	}
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dstu7624Mac_Reset_m3535EA77336B10C4A7D11E2533922645F4F5EB56 (Dstu7624Mac_t8EBD51CF45DAC6E2BBF173BB61BF27F98AC8B875* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___c;
+		il2cpp_codegen_runtime_class_init_inline(Arrays_t6BDC8E78F10D8936A91EDFDBEAB95996D4E94496_il2cpp_TypeInfo_var);
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_0, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = __this->___cTemp;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_1, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = __this->___kDelta;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_2, (uint8_t)0, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = __this->___buf;
+		Arrays_Fill_mFB01B4DA1921896A78617E1C8E0105B52D36814D(L_3, (uint8_t)0, NULL);
+		Dstu7624Engine_t0675A7CE6CB50F0364787323ED4BD766CF0E94A0* L_4 = __this->___engine;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = __this->___kDelta;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = __this->___kDelta;
+		NullCheck(L_4);
+		int32_t L_7;
+		L_7 = VirtualFuncInvoker4< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(9, L_4, L_5, 0, L_6, 0);
+		__this->___bufOff = 0;
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* SicBlockCipher_get_UnderlyingCipher_mC6090F88B181F8B46A3FC9911727816B0B9F6E38_inline (SicBlockCipher_t7EEDF47A0341B79BD8685486D8F8D0D489A60586* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___cipher;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* ParametersWithIV_get_Parameters_mEF1D069E296B40E3A6562D88497CEF4D4071F069_inline (ParametersWithIV_t5F3CF6FEA3FF0BE7A72ECD4BE1DA7270ACDEDA54* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = __this->___m_parameters;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR uint64_t GcmSivHasher_getBytesProcessed_m7CAF6ADEE94C6D4B9F617374309A245F33A9C59D_inline (GcmSivHasher_tE24FFC8C9526FCCA0802C7DC9DA6A28B392CCD58* __this, const RuntimeMethod* method) 
+{
+	{
+		uint64_t L_0 = __this->___numHashed;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____stringLength;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsFieldElement_m275240E4652BEA0C87E3E10043B8A77278EC57F3_inline (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___0_x, FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___1_z, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___1_z;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___0_x;
+		uint64_t L_2;
+		L_2 = Pack_BE_To_UInt64_mBAD65F4F2F56020123C739E646EC1732A5AA1847(L_1, 0, NULL);
+		L_0->___n0 = L_2;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_3 = ___1_z;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___0_x;
+		uint64_t L_5;
+		L_5 = Pack_BE_To_UInt64_mBAD65F4F2F56020123C739E646EC1732A5AA1847(L_4, 8, NULL);
+		L_3->___n1 = L_5;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mD703CB585C371358352A3372DE27DF3ECB02234D_inline (FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* ___0_x, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___1_z, const RuntimeMethod* method) 
+{
+	{
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_0 = ___0_x;
+		uint64_t L_1 = L_0->___n0;
+		FieldElement_tAAC39ED68ED9BA94F827566B5E3AF2E170CEED86* L_2 = ___0_x;
+		uint64_t L_3 = L_2->___n1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___1_z;
+		GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline(L_1, L_3, L_4, NULL);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void GcmUtilities_AsBytes_mF1848B19B5EDBE4074CAADAAFB52C76F69169566_inline (uint64_t ___0_x0, uint64_t ___1_x1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___2_z, const RuntimeMethod* method) 
+{
+	{
+		uint64_t L_0 = ___0_x0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___2_z;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(L_0, L_1, 0, NULL);
+		uint64_t L_2 = ___1_x1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___2_z;
+		Pack_UInt64_To_BE_m3C0CDBB2B9840063391CA223916B3E3536895F63(L_2, L_3, 8, NULL);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t MacCfbBlockCipher_GetBlockSize_m86062173AAEBE954DCDAE4E1B3C72851F13AA0FA_inline (MacCfbBlockCipher_tFEAE05DFE046E31178B65D15AB2D99735EA2E19F* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___blockSize;
+		return L_0;
+	}
+}
